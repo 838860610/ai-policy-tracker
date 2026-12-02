@@ -533,6 +533,15 @@ class TestLayout(unittest.TestCase):
         self.assertIn("个目标本轮未检查", app)
         self.assertIn("本地目标未在 CI 检查", app)
 
+    def test_home_banner_separates_last_run_from_current_queue(self):
+        """last_run 是监控轮次时间，人工核实不改它；文案要区分当前队列与最近核实时间。"""
+        with open(os.path.join(SITE_DIR, "js", "app.js"), encoding="utf-8") as f:
+            app = f.read()
+        self.assertIn("当前无待核实变更", app)
+        self.assertIn("最近核实", app)
+        self.assertIn("resolved_at", app)
+        self.assertNotIn("未检测到政策变更", app)
+
     def test_dynamic_json_fetches_bypass_browser_cache(self):
         with open(os.path.join(SITE_DIR, "js", "app.js"), encoding="utf-8") as f:
             app = f.read()
