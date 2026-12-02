@@ -6,8 +6,8 @@
   <meta name="description" content="AI 用户政策追踪器政策更新监控说明：变化检测、快照留档与本地 skill 核实。">
   <title>政策更新监控 - AI 用户政策追踪器</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9B%A1%EF%B8%8F%3C/text%3E%3C/svg%3E">
-  <script src="../js/theme.js?v=20261128-3"></script>
-  <link rel="stylesheet" href="../css/style.css?v=20261128-3">
+  <script src="../js/theme.js?v=20261202-1"></script>
+  <link rel="stylesheet" href="../css/style.css?v=20261202-1">
 </head>
 <body>
   <button class="theme-toggle theme-toggle-fixed" type="button" data-theme-toggle aria-label="切换到暗色主题" title="切换到暗色主题" aria-pressed="true">
@@ -816,7 +816,7 @@ WantedBy=timers.target
 <p>首页 <code>site/js/app.js</code> 读取 <code>bundle.json</code>（缺失时回退索引与逐产品政策 JSON）、<code>site/generated/update_status.json</code> 与 <code>site/generated/monitor_health.json</code>，<strong>不读取</strong> <code>pending_verification.json</code>：</p>
 <ul>
 <li><strong>文件不存在</strong>（从未运行过监控）：页面不显示任何监控信息</li>
-<li><strong>全部无变化且无异常</strong>：显示监控上次运行时间和“未检测到政策变更”；若有 local 目标，只附“由本地监控负责”，不计作异常</li>
+<li><strong>全部无变化且无异常</strong>：显示监控上次运行时间、“当前无待核实变更”与最近一次人工核实时间（“上次运行”是最近一轮监控的实际执行时间，人工核实不会更新它）；若有 local 目标，只附“由本地监控负责”，不计作异常</li>
 <li><strong>存在异常或非本地未检查目标</strong>：显示失败、正文可疑、未监控产品、本轮未检查目标和抓取降级目标数量，不把异常伪装成正常</li>
 <li><strong>检测到变更</strong>：显示醒目的告警横幅，列出可能已更新的产品（可点击进入详情），对应产品的名称旁也会标注 ⚠️</li>
 <li><strong>存在抓取降级</strong>：横幅下方展开“抓取降级明细”，逐条列出产品、目标、健康类型、失败原因和上次成功抓取时间，并给出建议动作</li>

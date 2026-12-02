@@ -539,6 +539,20 @@
     return counts;
   }
 
+  /* 最近一次人工核实（policy_verify --resolve）时间；人工核实不会更新监控轮次的 last_run */
+  function latestResolvedAt() {
+    var products = (monitorStatus && monitorStatus.products) || {};
+    var best = "";
+    Object.keys(products).forEach(function (id) {
+      var targets = (products[id] && products[id].targets) || {};
+      Object.keys(targets).forEach(function (key) {
+        var at = targets[key] && targets[key].resolved_at;
+        if (at && String(at) > best) best = String(at);
+      });
+    });
+    return best;
+  }
+
   var HEALTH_LABELS = {
     blocked: "被拦截（反爬/限流）",
     no_baseline: "无可用基线",
@@ -603,7 +617,6 @@
     var health = healthItems();
     var healthCount = Object.keys(health).length;
     var when = String(meta.last_run || "").replace("T", " ").slice(0, 16);
-    var total = Number(meta.total_products) || allProducts.length;
     var anomalyParts = [];
     if (counts.failed > 0) anomalyParts.push(counts.failed + " 个产品检查失败");
     if (counts.suspicious > 0) anomalyParts.push(counts.suspicious + " 个产品正文可疑");
@@ -612,13 +625,16 @@
     if (healthCount > 0) anomalyParts.push(healthCount + " 个目标抓取降级");
 
     if (changed.length === 0 && anomalyParts.length === 0) {
+      var verified = latestResolvedAt();
+      var verifyNote = verified
+        ? "（最近核实：" + PT.escapeHtml(formatTime(verified)) + "）"
+        : "";
       var localNote = counts.localUnchecked > 0
-        ? "（" + counts.localUnchecked + " 个本地目标未在 CI 检查，由本地监控负责）"
+        ? "；" + counts.localUnchecked + " 个本地目标未在 CI 检查，由本地监控负责"
         : "";
       box.innerHTML =
         '<div class="monitor-ok">🔍 政策监控上次运行：' + PT.escapeHtml(when) +
-        "，检查 " + PT.escapeHtml(String(total)) + " 个产品，未检测到政策变更" +
-        PT.escapeHtml(localNote) + "。</div>";
+        "；当前无待核实变更" + verifyNote + localNote + "。</div>";
       return;
     }
 
