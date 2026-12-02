@@ -8,7 +8,7 @@
     "local_targets_skipped": 1,
     "total_products": 47,
     "total_targets": 70,
-    "changed": 2,
+    "changed": 0,
     "failed": 0,
     "failed_targets": 0,
     "suspicious": 0,
@@ -115,11 +115,11 @@
     },
     "workbuddy": {
       "name": "WorkBuddy（AI 办公智能体）",
-      "status": "changed",
+      "status": "ok",
       "health": "ok",
       "health_issues": 0,
       "url": "https://rule.tencent.com/rule/202603180001",
-      "message": "⚠️ 政策可能已更新，待核实（个人版条款）",
+      "message": "内容未变化（本次核实后已确认）",
       "last_checked": "2026-11-30T17:29:58.808321+08:00",
       "targets": {
         "main": {
@@ -141,16 +141,17 @@
           "url": "https://privacy.qq.com/document/preview/771d9a58551449e9a7e7445ebfe04966",
           "hash_scheme": "text-v6-bs4",
           "last_checked": "2026-11-30T17:29:58.808293+08:00",
-          "last_changed_date": "2026-11-30T17:29:58.716006+08:00",
+          "last_changed_date": null,
           "last_good_at": "2026-11-30T17:29:58.716006+08:00",
           "health": "ok",
           "monitor_scope": "ci",
           "current_hash": "77aac38d982f2019558d8c7ca99994ce1cf1097d0da7d8b7643702c83d25ee6f",
-          "status": "changed",
-          "message": "⚠️ 政策可能已更新，待核实",
+          "status": "ok",
+          "message": "已人工核实（policy_verify --resolve）",
           "fetch_method": "browser",
           "content_etag": null,
-          "content_last_modified": null
+          "content_last_modified": null,
+          "resolved_at": "2026-12-02T09:48:37.903958"
         }
       }
     },
@@ -647,11 +648,11 @@
     },
     "gemini": {
       "name": "Gemini",
-      "status": "changed",
+      "status": "ok",
       "health": "ok",
       "health_issues": 0,
       "url": "https://policies.google.com/terms?gl=US&hl=zh-CN",
-      "message": "⚠️ 政策可能已更新，待核实（个人版条款）",
+      "message": "内容未变化（本次核实后已确认）",
       "last_checked": "2026-11-30T17:35:10.055426+08:00",
       "targets": {
         "main": {
@@ -673,16 +674,17 @@
           "url": "https://support.google.com/gemini/answer/13594961?hl=zh-CN&gl=US",
           "hash_scheme": "text-v6-bs4",
           "last_checked": "2026-11-30T17:35:03.374092+08:00",
-          "last_changed_date": "2026-11-30T17:35:03.281749+08:00",
+          "last_changed_date": null,
           "last_good_at": "2026-11-30T17:35:03.281749+08:00",
           "health": "ok",
           "monitor_scope": "ci",
           "current_hash": "f56d21a99991d473d748bb52d8cfe1dbe8cad19efe971e99874bafd3943d8147",
-          "status": "changed",
-          "message": "⚠️ 政策可能已更新，待核实",
+          "status": "ok",
+          "message": "已人工核实（policy_verify --resolve）",
           "fetch_method": "browser",
           "content_etag": null,
-          "content_last_modified": null
+          "content_last_modified": null,
+          "resolved_at": "2026-12-02T09:48:38.257531"
         },
         "tob": {
           "url": "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub",
