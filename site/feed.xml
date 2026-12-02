@@ -3,10 +3,77 @@
   <id>https://838860610.github.io/ai-policy-tracker/</id>
   <title>AI 用户政策追踪器 · 政策变更动态</title>
   <subtitle>47 款 AI 产品隐私政策 / 训练条款的变更与核实记录</subtitle>
-  <updated>2026-11-30T00:00:00+08:00</updated>
+  <updated>2026-12-02T22:34:11.091512+08:00</updated>
   <link rel="self" href="https://838860610.github.io/ai-policy-tracker/feed.xml"/>
   <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/"/>
   <generator>ai-policy-tracker gen_feed.py</generator>
+  <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/pending/gemini%3Atoc/2026-12-02T22%3A34%3A11.091512%2B08%3A00</id>
+    <title>待核实：Gemini（个人版条款）检测到政策页面变化</title>
+    <updated>2026-12-02T22:34:11.091512+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/gemini.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Gemini&lt;/strong&gt;（个人版条款）的监控目标检测到正文变化，尚未人工核实。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://support.google.com/gemini/answer/13594961?hl=zh-CN&amp;amp;gl=US&quot;&gt;https://support.google.com/gemini/answer/13594961?hl=zh-CN&amp;amp;gl=US&lt;/a&gt;&lt;/p&gt;&lt;pre&gt;--- 上一版快照（gemini:toc）
++++ 当前快照
+@@ -30,7 +30,7 @@
+ 如何控制 Google 是否使用我的对话内容（包括文本和附件）来训练生成式 AI 模型？
+ 如何控制 Google 是否使用我的音频和 Gemini Live 视频及屏幕共享内容来改进其服务？
+ 如何管理 Gemini 记住的个人信息，并让它以自定义方式提供回答？
+-如何控制是否允许 Gemini 应用根据我的过往对话记录为我提供个性化体验？
++如何控制是否允许 Gemini 应用根据我的过往对话和任务为我提供个性化体验？
+ 如果我在未登录账号的情况下使用 Gemini 应用，Google 会如何处理我的数据？
+ 位置信息权限及其他权限的相关信息
+ Gemini 应用会收集哪些位置信息？为什么收集？又会如何使用这些数据？
+@@ -558,7 +558,7 @@
+ Gemini 应用会使用你的指令（在某些地区称为“已保存的信息”）来为你提供个性化体验，帮你处理各种事务，例如完成定时操作和任务。系统会保存这些数据，直到你选择将其删除。你可以随时停止保存指令。
+ 了解详情
+ 。
+-如何控制是否允许 Gemini 应用根据我的过往对话记录为我提供个性化体验？
++如何控制是否允许 Gemini 应用根据我的过往对话和任务为我提供个性化体验？
+ Gemini 可以参考你在
+ Gemini 历史记录
+ 中的对话内容，并使用这些内容生成个性化数据洞见，为你提供更贴合需求的体验，帮你处理各种事务（例如任务）。
+@@ -888,26 +888,30 @@
+ 。
+ 智能体代拨
+ 使用 Gemini 的智能体代拨功能时，我的数据会被如何处理？
+-在符合条件的 Pixel 设备上，Gemini 移动应用可以代你拨打电话，帮你处理各种琐事，例如预订餐厅或查询商店的商品库存状况。
+-了解如何使用 Gemini 拨打电话
++Gemini 可以代你拨打电话，帮助你完成各项任务，例如预订餐厅或查询商店的商品是否有货。
++了解如何在 Pixel 手机上使用 Gemini 拨打电话
++，以及
++如何通过 Gemini Web 应用和移动应用拨打电话
+ 。
+ 你可以控制 Gemini 在通话中分享哪些信息
+-在拨打电话之前，Gemini 会先确认准备与对方分享的信息。这些信息可能包括你的姓名、邮箱、电话号码，或完成你的要求所需的其他相关信息，具体取决于任务。只有在你查看并确认这些信息后，Gemini 才会发起通话。
+-在通话期间，Gemini 不会分享信用卡号、密码或健康信息等敏感个人信息。
++在拨打电话之前，Gemini 会先确认准备与对方分享的信息。根据任务的不同，这些信息可能包括你的姓名、电子邮箱地址、电话号码，或完成请求所需的其他相关信息。只有在你查看并确认这些信息后，Gemini 才会发起通话。
++通话期间，Gemini 不会分享信用卡号、密码或健康信息等敏感个人信息。Gemini 可能会代表你完成任务，例如预约时间或预订餐厅。你仍需承担由此产生的费用，例如取消费用。
+ 数据使用方式
+-Google 会利用这些通话的转写内容来生成通话摘要，并在 Gemini 应用中显示你过往的通话记录。我们不会使用这些录音或转写内容来训练 Google 的 AI 模型。
+-数据的存储方式
+-在 Google 服务器上
+-：转写内容会发送到 Google 服务器并安全地存储在那里。Google 不会在其服务器上存储你的录音。
+-在你的设备上：
+-通话转写内容和录音的副本会保存在设备上的“Google 电话”应用的通话记录中。
++Google 会利用这些通话的转写内容来生成通话摘要，并在 Gemini 中显示你的过往通话记录，以及用于
++《Gemini 应用隐私权声明》
++中所述的其他用途。我们不会使用这些录音或转写内容来训练 Google 的 AI 模型。
++数据存储方式
++在 Google 服务器上：
++转写内容会发送到 Google 服务器并安全地存储在那里。当 Gemini 使用 Google 虚拟号码拨打电话时，通话录音也会存储在 Google 服务器上。除此情况外，Google 不会在其服务器上存储你的通话录音。
++在你的设备上（对于使用 Google 电话应用拨打的电话）：
++通话转写内容和通话录音的副本会保存在 Google 电话应用的本地通话记录中。
+ 一切由你掌控
+ 你的通话记录会保存在你的 Gemini 历史记录中，并会按照
+ 《Gemini 应用隐私权声明》
+ 进行使用。你可以随时查找和删除这些数据。
+ 了解如何删除 Gemini 历史记录
+ 。
+-你也可以直接在“Google 电话”应用中删除通话记录、转写内容和录音。
++对于使用 Google 电话应用拨打的电话，你还可以直接在该应用中删除通话记录、转写内容和通话录音。
+ 购物
+…（共 62 行 diff，已截断；完整对比本地运行 policy_verify.py）&lt;/pre&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/gemini.html&quot;&gt;Gemini 详情页&lt;/a&gt; · 来源：自动监控（待核实队列）&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://838860610.github.io/ai-policy-tracker/timeline/workbuddy/2026-11-30/1</id>
     <title>WorkBuddy（AI 办公智能体）：隐私指引更新：新增3.19个性化推荐——开关开启时使用输入信息（文本、图片、操作指令等）及使用行为信息（点击、浏览、采纳…</title>
