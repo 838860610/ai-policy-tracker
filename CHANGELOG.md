@@ -11,6 +11,7 @@
 
 ### Added
 
+- **ESA Pages 部署文档**：补充阿里云 ESA Pages 线上地址 <https://aipolicy.solocraft.top/>、`main` 生产分支、`site` 静态资源目录与空安装/构建配置，并明确与 GitHub Pages 共用 `site/` 产物及 OG 图片更新方式
 - **数据结构化与机器可读 API（/api/v1）**：新增 `scripts/gen_api.py` 生成 `site/generated/api/v1/{products,summary}.json` 只读 API——全量政策数据 + 风险/训练状态汇总，`schema_version` 固定 "1.0"（承诺只增字段不删字段不改语义），`generated_at` 取数据内最新核实日期保证输出确定性；外部可直接把本项目当数据源引用，CI 接入生成与 `--check`
 - **risk_level 推导交叉校验 + criteria 显式化**：新增共享推导模块 `scripts/policy_logic.py`（唯一权威实现），`infer_training_status` 从 gen_data_bundle / gen_readme_table / validate_data 三份副本收编；绿色标准核对与**红色条件交叉校验**（训练且未明示退出机制、训练场景下未去标识化——命中却未标红则提示，可写 `risk_override_reason` 说明分歧）。联系式退出在既有校准里黄/红先例并存（keling/tongyi/xunfei/qoder 黄 vs codebuddy 红），不做机械判定。新增 `criteria` 字段（绿色③④留存/版权的显式布尔判定）随迁移全量填写（63/63），前端推导卡与校验脚本统一读显式值
 - **training_status 全量显式化**：一次性迁移把 48 个依赖启发式推断的版本写回显式 `training_status`（值来自推导函数，与 bundle 输出零变化，语义对比确认），前端 detail.js 的推断逻辑降级为兜底；新增回归测试锁定"显式值 == 推导值"不变量
@@ -54,7 +55,7 @@
 - **本地专属监控（`monitor_scope: local`）**：新增目标级 `monitor_scope` 字段与 `--scope {all,ci,local}` 参数。用于 GitHub runner **连不上**的站点——`trae` 被 Cloudflare 拒绝数据中心 IP（`describe_shell()` 显示"实际拿到：空文档"，Chromium 根本没拿到响应 HTML），而同一 URL 在本地可正常抓到 12272 字符正文。现标记为 `local`，由 `./scripts/local_monitor.sh` 在本地跑并以本地结果为准；`monitor.yml` 改用 `--scope ci` 跳过它们
   - 被跳过的目标**沿用上次结果**（含快照引用与 `last_checked`）而非写成 `skipped`——否则监控覆盖率会在状态文件里缩水，快照还会被 `prune_orphan_snapshots` 当成"不再监控"删掉
   - 健康队列里这类目标的 `consecutive_runs` 与 `last_seen` 不因未检查而虚增，并标 `checked_this_run: false`；否则"每周查一次却从不上手"会让轮数一路涨到吓人
-  - `local_monitor.sh` 只暂存并路径限定提交四个监控产物，不夹带其他已暂存改动；**不 push**（`git push origin main` 会触发 CI 与 Pages 真实发布，留给人工确认）
+  - `local_monitor.sh` 只暂存并路径限定提交四个监控产物，不夹带其他已暂存改动；**不 push**（`git push origin main` 会触发 CI 与 GitHub Pages / ESA Pages 线上部署，留给人工确认）
 - **长文档站等待"内容不再增长"而非固定等待**：SPA 文档站分批注入正文，固定 `wait_for_timeout(600)` 会**稳定地**停在半截内容上——不再波动，却把不完整版本固化成基线，看起来"从未变化"实则漏掉后半段条款。新增 `wait_until_text_stable()`（连续两次采样增长不足 5% 才返回）与 `measure_rendered_text()`（按 `content_selector` 而非 `body` 测长度，避免侧栏展开导致 body 长而正文未填充完时选错渲染）
 - **`content_selector` 命中多个时取文本最长的**：文档站选择器常同时命中正文容器与页脚/侧栏小容器，`select_one` 只取第一个会因 DOM 顺序变化抓到页脚（实测 `trae` 的 `[class*=content]` 命中 3 个 1.2 万字符正文容器 + 3 个 0～217 字符小容器）
 

@@ -4,7 +4,7 @@
 生成只读数据 API：site/generated/api/v1/{products.json, summary.json}（脚本产物，勿手改）。
 
 定位：让第三方（评测文章、研究、工具）把本项目的数据当**数据源**引用，
-而不是爬 HTML。零后端成本——产物由 CI 生成并提交，GitHub Pages 直接伺服。
+而不是爬 HTML。零后端成本——产物由 CI 生成并提交，由 GitHub Pages / ESA Pages 静态托管。
 
 兼容承诺（v1）：
   - schema_version 固定 "1.0"，只增字段不删字段、不改已有字段语义；

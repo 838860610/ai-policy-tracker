@@ -277,6 +277,8 @@ python3 -m venv .venv
 - 首页读 `bundle.json`、`update_status.json`、`monitor_health.json`，不读 pending；详情页额外读 `policies/{id}.json`、`pending_verification.json` 与 `monitor_health.json`（缺失时从状态兜底）。
 - local 目标在 CI 中沿用旧状态，仅标 `skipped_this_run`；本地 `--scope local` 沿用非 local 目标且不重置其 checked 标记，只更新 `meta.last_local_run`。`--products` / `--only` 合并未检查目标并跳过孤儿快照清理；`--no-browser` 混合产品只查 requests 目标，被跳过的 browser 目标沿用旧状态；整产品全 browser 且无旧状态时才产品级 `skipped`。这些都不是完整监控轮次。
 - 单目标 `changed` 只与 `health=ok` 同现；`rebaselined` 只与 `ok` / `suspicious` 同现，不存在 `changed + rebaselined`。
+- 线上有两个入口：GitHub Pages <https://838860610.github.io/ai-policy-tracker/> 由 `deploy.yml` 发布；阿里云 ESA Pages <https://aipolicy.solocraft.top/> 直接导入本仓库，生产分支 `main`，根目录 `/`，静态资源目录 `site`，安装与构建命令留空。ESA 不执行构建，OG 图片需本地生成后提交。
+- ESA Pages 的静态资源目录不要填仓库根目录 `/`，也不要把 `site` 写成 `.site`；否则要么找不到资源，要么会暴露内部工程文件。
 
 > **文档约定**：`site/docs/` 下的 `methodology` / `update-monitoring` 是线上站点与 `sitemap.xml` 直接引用的页面，**必须入库**。
 > - **`.md` 是唯一源，`.html` 由 `scripts/gen_docs.py` 渲染生成，不要手工编辑 html**（此前两份手工维护导致 html 长期停留在旧版本）；CI 会跑 `--check`，不一致即失败

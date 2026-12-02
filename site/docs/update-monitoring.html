@@ -705,7 +705,7 @@ WantedBy=timers.target
 # 只跑一个目标
 ./scripts/local_monitor.sh --only trae:main --timeout 60
 </code></pre>
-<p><code>local_monitor.sh</code> 只 <code>git add</code> 四个监控产物（<code>update_status.json</code>、<code>monitor_health.json</code>、<code>pending_verification.json</code>、<code>snapshots/</code>），不会捎带工作区里其他未提交的改动；<strong>push 留给你手动确认</strong>——<code>git push origin main</code> 会触发 CI 与 Pages 真实发布。</p>
+<p><code>local_monitor.sh</code> 只暂存并用路径限定提交四个监控产物（<code>update_status.json</code>、<code>monitor_health.json</code>、<code>pending_verification.json</code>、<code>snapshots/</code>），不会夹带其他已暂存改动；<strong>push 留给你手动确认</strong>——<code>git push origin main</code> 会触发 CI、GitHub Pages 与 ESA Pages 线上部署。</p>
 <h3>CI 跳过时必须沿用上次结果</h3>
 <p>被 <code>--scope ci</code> 跳过的目标，会带着 <code>skipped_this_run: true</code> 和 <code>monitor_scope: "local"</code> <strong>原样保留上次的状态</strong>，包括快照引用和 <code>last_checked</code>。</p>
 <p>这一点很关键：若像 <code>monitor: false</code> 那样把跳过写成 <code>status: "skipped"</code>，监控覆盖率会在状态文件里凭空缩水，而 <code>prune_orphan_snapshots</code> 还会把这些目标的快照当成"不再监控"删掉——正是早期版本踩过的坑。</p>
@@ -825,7 +825,7 @@ WantedBy=timers.target
 <blockquote>
 <p>详情页 <code>site/js/detail.js</code> 额外读取 <code>data/policies/{id}.json</code>、<code>generated/pending_verification.json</code> 与 <code>generated/monitor_health.json</code>（缺失时从 <code>update_status.json</code> 兜底），分别渲染政策正文、待核实 diff 卡片和抓取异常卡片；文件缺失或请求失败时静默隐藏。pending 队列同时供本地核实、feed 与 webhook 使用。</p>
 <p>注意：<code>site/generated/update_status.json</code>、<code>site/generated/monitor_health.json</code> 与 <code>site/generated/snapshots/</code> 都由监控流程生成并<strong>入库</strong>——前两者供首页与 Pages 直接读取展示监控状态与健康队列，后者作为跨环境共享的持久历史供本地 agent 做 diff。<code>monitor.yml</code> 每次运行后自动提交这三者、<code>pending_verification.json</code> 与本轮生成的 <code>feed.xml</code>。</p>
-<p><strong>部署与监控失败解耦</strong>：<code>deploy.yml</code> 只在数据校验失败时拒绝部署；"政策更新监控"即使因单个目标超时变红，也会部署本轮已提交的结果。否则一次网络抖动就会让线上数据冻结到下一周。</p>
+<p><strong>部署与监控失败解耦</strong>：GitHub Pages 的 <code>deploy.yml</code> 只在数据校验失败时拒绝部署；"政策更新监控"即使因单个目标超时变红，也会部署本轮已提交的结果。ESA Pages 直接监听 main 推送，因此监控 bot 提交后也会自动更新。否则一次网络抖动会让线上数据冻结到下一周。</p>
 </blockquote>
 <h2>订阅变更动态</h2>
 <p>不必每周翻仓库也可以跟进变更，两个入口都是自动维护的脚本产物：</p>

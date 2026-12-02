@@ -2,7 +2,7 @@
 
 ## 概述
 
-本项目的运转是一条**端到端闭环**：人工维护的政策数据 → 两条共用写入并发组的 GitHub Actions 工作流（每周监控检测变化、每次 push 校验构建）→ 部署到 GitHub Pages → 页面展示并提示"待核实" → 本地核实后回写数据 → 重新进入下一轮。
+本项目的运转是一条**端到端闭环**：人工维护的政策数据 → 两条共用写入并发组的 GitHub Actions 工作流（每周监控检测变化、每次 push 校验构建）→ 部署到 GitHub Pages 与阿里云 ESA Pages → 页面展示并提示"待核实" → 本地核实后回写数据 → 重新进入下一轮。
 
 ```
  ① 数据层（人工唯一真源，一切展示与比对的源头）
@@ -30,10 +30,12 @@
      全绿且为 main push → publish：先同步最新 main → 生成五类产物 → 复验 → 按最终差异 bot 提交
      （bot 的 GITHUB_TOKEN 提交不再触发 push 事件，不会死循环）
 
- ②③ 完成后 ──▶ ④ 部署 deploy.yml（workflow_run 触发，限 main）
-     校验失败不部署（数据可能不合法）；
-     监控失败仍部署（结果与快照已提交，跳过会让线上停更一周）；
-     现场生成 OG 社交卡片 → 发布 site/ 到 GitHub Pages
+ ②③ 完成后 ──▶ ④ 部署
+      GitHub Pages：deploy.yml 在 workflow_run 完成后发布 site/（限 main）
+      ESA Pages：导入同一 GitHub 仓库，main 推送后直接静态托管 site/
+      校验失败不部署（数据可能不合法）；
+      监控失败仍部署（结果与快照已提交，跳过会让线上停更一周）；
+      GitHub Pages 现场生成 OG 社交卡片；ESA Pages 使用仓库已提交的 OG 图片
        │
        ▼
  ⑤ 展示层
@@ -125,10 +127,24 @@
 - `scripts/gen_feed.py` → `site/feed.xml`
 - `scripts/gen_api.py` → `site/generated/api/v1/`
 
-## ④ 部署：`.github/workflows/deploy.yml` → GitHub Pages
+## ④ 部署：GitHub Pages + 阿里云 ESA Pages
+
+两个平台发布同一个 `site/` 目录，线上地址分别为：
+
+- GitHub Pages：<https://838860610.github.io/ai-policy-tracker/>
+- 阿里云 ESA Pages：<https://aipolicy.solocraft.top/>
+
+### GitHub Pages
 
 - 采用 `workflow_run` 监听「数据校验」「政策更新监控」完成，而**不是**监听 push —— 因为 bot 使用 `GITHUB_TOKEN` 提交不会触发 push 事件，改用 `workflow_run` 才能覆盖 bot 提交的产物。
 - 部署时现场生成社交分享卡片（`gen_og_image.py`，并显式安装 Noto CJK 字体以免中文变豆腐块），然后只上传 `site/` 作为站点根。
+
+### 阿里云 ESA Pages
+
+- 直接导入本 GitHub 仓库，生产分支为 `main`，推送后自动部署。
+- 根目录填 `/`，静态资源目录填 `site`（或 `./site`，不要写成 `.site`）；安装命令与构建命令留空，函数文件路径留空。
+- ESA Pages 不执行 Node/Python 构建，直接使用仓库已提交的 `site/`。OG 图片不会在 ESA 构建时重新生成，需先运行 `.venv/bin/python scripts/gen_og_image.py` 并提交 `site/generated/og-card.png`。
+- 静态资源目录不要填仓库根目录 `/`，否则会把 `docs/`、`scripts/`、`tests/`、`.github/` 等内部工程文件一起公开。
 
 ## ⑤ 展示层：前端读取什么
 

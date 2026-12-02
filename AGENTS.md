@@ -126,7 +126,7 @@
 ```bash
 ./scripts/local_monitor.sh                    # 跑全部 local 目标，自动 commit 不 push
 ./scripts/local_monitor.sh --only trae:main   # 只跑一个
-git push origin main                          # 想让首页更新再手动推（触发 Pages 发布）
+git push origin main                          # 想让首页更新再手动推（触发 CI 与线上部署）
 ```
 
 CI 跑 `--scope ci` 不检查它们，但**沿用上次目标结果**（含快照引用与 `last_checked`），
@@ -161,7 +161,10 @@ CI 跑 `--scope ci` 不检查它们，但**沿用上次目标结果**（含快�
 |--------|------|------|
 | `ci.yml`（数据校验） | push main / PR / 手动 | 全量回归测试 + 数据校验 + README / docs / product / feed / API 五项 `--check` → main 全绿后先同步最新 main，再生成五类产物、复验、按差异提交；若同步后又有新推送导致 push 失败，不部署旧产物 |
 | `monitor.yml`（政策更新监控） | 每周一 09:00 北京时间 / 手动 | `--scope ci` 跑监控 → 生成 feed.xml → webhook 通知（仅本轮新状态，未配置静默跳过，continue-on-error）→ rebase 后 bot 提交状态/快照/队列/feed |
-| `deploy.yml`（部署 Pages） | 数据校验成功即部署；政策更新监控成功或失败均部署（校验失败不部署；限 main） | 发布 `site/` 到 GitHub Pages |
+| `deploy.yml`（部署 GitHub Pages） | 数据校验成功即部署；政策更新监控成功或失败均部署（校验失败不部署；限 main） | 发布 `site/` 到 GitHub Pages |
+| 阿里云 ESA Pages | 导入同一 GitHub 仓库，生产分支 `main` | 直接静态托管 `site/`；根目录 `/`，静态资源目录 `site`，安装/构建命令留空 |
+
+ESA Pages 线上地址：<https://aipolicy.solocraft.top/>。它不执行 Node/Python 构建，直接使用仓库已提交的 `site/`；OG 图片需先用 `.venv/bin/python scripts/gen_og_image.py` 生成并提交。**静态资源目录必须是 `site`，不要用仓库根目录 `/`**，否则会公开内部工程文件。
 
 常用触发方式：
 

@@ -10,7 +10,7 @@
 #   ./scripts/local_monitor.sh --only trae:main --timeout 60   # 只跑一个目标
 #
 # 只提交监控产物（状态/队列/快照），不会捎带上工作区里其他未提交改动；
-# push 留给你手动确认——push 到 main 会触发 CI 与 Pages 真实发布。
+# push 留给你手动确认——push 到 main 会触发 CI 与线上部署。
 set -euo pipefail
 
 cd "$(dirname "$0")/.."
@@ -46,4 +46,4 @@ git -c user.name="$(git config user.name)" \
 
 echo "已提交。查看与推送："
 echo "  git show --stat HEAD"
-echo "  git push origin main    # 会触发 CI 与 Pages 发布"
+echo "  git push origin main    # 会触发 CI 与线上部署"
