@@ -19,7 +19,7 @@ The rest of this guide is in Chinese. The essentials:
    .venv/bin/python scripts/gen_product_pages.py --check
    .venv/bin/python scripts/gen_feed.py --check
    .venv/bin/python scripts/gen_api.py --check
-   .venv/bin/python -m unittest discover -s tests         # 170 regression tests
+   .venv/bin/python -m unittest discover -s tests         # 全量回归测试
    ```
 
 4. **Commit message**: `update: ...` / `add: ...` / `fix: ...` / `docs: ...` / `feat: ...`
@@ -180,7 +180,7 @@ git push origin update/xxx-policy
 | `wait_for_selector` | 同上 | 浏览器抓取时等待该节点出现即视为已渲染，缩短 SPA 页耗时 |
 | `min_body_chars` | 同上 | 该目标的正文下限，覆盖默认 500 字符 |
 | `targets` | 顶层（只含 `main` 键） | 顶层 `policy_url` 对应 `main` 目标的配置载体。`toc`/`tob` 写进 `versions.*`，补充来源写进 `sources[]` 条目——不要在 `targets` 里重复定义，避免两处配置歧义 |
-| `monitor_scope` | 顶层 / `targets.main` / `versions.*` / `sources[]` 条目 | `ci`（默认，两边都跑）或 `local`（**仅本地跑**）。用于 GitHub runner 连不上的站点（如 `trae`——Cloudflare 拒绝数据中心 IP）。CI 不检查 local 目标，但沿用旧目标状态，仅标 `skipped_this_run`，健康轮次与 `last_seen` 不虚增；本地 `--scope local` 沿用非 local 目标且不重置其 checked 标记，只更新 `last_local_run`；改由 `./scripts/local_monitor.sh` 在本地跑，以本地结果为准 |
+| `monitor_scope` | 顶层 / `targets.main` / `versions.*` / `sources[]` 条目 | `ci`（默认，两边都跑）或 `local`（**仅本地跑**）。用于 GitHub runner 连接层不可达的站点（备用机制；**当前无在用 local 目标**）。CI 不检查 local 目标，但沿用旧目标状态，仅标 `skipped_this_run`，健康轮次与 `last_seen` 不虚增；本地 `--scope local` 沿用非 local 目标且不重置其 checked 标记，只更新 `last_local_run`；改由 `./scripts/local_monitor.sh` 在本地跑，以本地结果为准。**注意**：连接失败时先排查能否换源（如 trae 于 2026-12-02 换源后回归 CI），403 无 `cf-ray` 通常不是 Cloudflare 挑战 |
 
 四个载体的优先级是 **目标级 > 产品级 > 全局默认**，所以 `targets.main.fetch_method` 会覆盖顶层 `fetch_method`，而顶层仍对其余目标生效（既有数据文件无需迁移）。
 

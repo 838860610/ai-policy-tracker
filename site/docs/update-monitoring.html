@@ -666,8 +666,9 @@ WantedBy=timers.target
 </tbody>
 </table>
 <h2>本地专属监控（<code>monitor_scope: local</code>）</h2>
-<p>有些站点在 GitHub runner 上<strong>根本连不上</strong>——不是反爬挑战，是连接层就失败。<code>trae</code> 就是典型：Cloudflare 拒绝数据中心 IP，<code>describe_shell()</code> 显示"实际拿到：空文档"（Chromium 没拿到任何响应 HTML），而同一 URL 在本地（中国 IP）可正常抓到 1.2 万字符正文。</p>
-<p>这类目标用 <code>targets.&lt;key&gt;.monitor_scope: "local"</code> 标记，表示<strong>只能在本地跑，以本地结果为准</strong>：</p>
+<p>有些站点在 GitHub runner 上<strong>根本连不上</strong>——不是反爬挑战，是连接层就失败（<code>describe_shell()</code> 显示"实际拿到：空文档"，Chromium 没拿到任何响应 HTML）。这类目标用 <code>targets.&lt;key&gt;.monitor_scope: "local"</code> 标记，表示<strong>只能在本地跑，以本地结果为准</strong>。</p>
+<p><strong>当前仓库没有任何在用 local 目标</strong>（<code>local_only_targets=0</code>，47 款产品的 70 个目标全部在 CI 监控）。曾经 <code>trae</code> 的个人版入口 <code>www.trae.cn/privacy-policy</code> 对美国 runner 返回 403，被标为 local；实测那是字节自有 CDN 拒绝数据中心 IP（响应无 <code>cf-ray</code>，并非 Cloudflare 挑战页），且该 URL 会 302 重定向至 <code>docs.trae.cn/ide_privacy-policy</code>——后者在 runner 上 <code>requests</code> 即可抓到完整正文。2026-12-02 已换源并取消 local 标记，回归 CI。<strong>这是备用机制</strong>：若将来遇到连接层失败，先排查能否换到静态可读的等价入口，再考虑 local。</p>
+<p>配置示例（仅示意，当前无在用目标）：</p>
 <pre><code class="language-json">"targets": {
   "main": {
     "fetch_method": "browser",
@@ -702,8 +703,8 @@ WantedBy=timers.target
 <pre><code class="language-bash"># 本地跑全部本地专属目标，并自动 commit 结果（不 push）
 ./scripts/local_monitor.sh
 
-# 只跑一个目标
-./scripts/local_monitor.sh --only trae:main --timeout 60
+# 只跑一个目标（换为实际的 pid:key）
+./scripts/local_monitor.sh --only &lt;pid&gt;:&lt;key&gt; --timeout 60
 </code></pre>
 <p><code>local_monitor.sh</code> 只暂存并用路径限定提交四个监控产物（<code>update_status.json</code>、<code>monitor_health.json</code>、<code>pending_verification.json</code>、<code>snapshots/</code>），不会夹带其他已暂存改动；<strong>push 留给你手动确认</strong>——<code>git push origin main</code> 会触发 CI、GitHub Pages 与 ESA Pages 线上部署。</p>
 <h3>CI 跳过时必须沿用上次结果</h3>
@@ -713,9 +714,10 @@ WantedBy=timers.target
 <p>本地 <code>--scope local</code> 验证只更新 local 目标：非 local 目标保持最近 CI 的 checked 状态，不重新标 <code>skipped_this_run</code>；状态文件只更新 <code>meta.last_local_run</code>，<code>meta.last_run</code> 仍是最近完整 CI 时间。页面因此不会因为一次本地单目标验证而显示“69 个目标本轮未检查”，只会把 local 目标说明为“由本地监控负责”。</p>
 <h3>什么时候该用这个机制</h3>
 <ul>
-<li>✅ 连接层失败：CI 环境根本连不上（Cloudflare 拒绝数据中心 IP、境内/境外网络隔离）</li>
-<li>✅ 站点对渲染环境敏感：CI 上需要额外前置条件（特定 cookie、代理、特定地区）</li>
+<li>✅ 连接层失败：CI 环境根本连不上，且<strong>没有等价的可读入口可换源</strong>（Cloudflare 拒绝数据中心 IP、境内/境外网络隔离等）</li>
+<li>✅ 站点对渲染环境敏感：CI 上需要额外前置条件（如特定 cookie；注意脚本只支持 <code>OPENAI_CF_CLEARANCE</code> 且 cookie 域名硬编码为 <code>.openai.com</code>，无通用代理配置）</li>
 <li>❌ 不要用来掩盖"CI 抓不到但本地能抓到"以外的问题——比如静态 HTML 是空壳、选择器没配好，那些属于抓取配置问题，应先修配置</li>
+<li>❌ 403 但响应无 <code>cf-ray</code> 时，多半是源站/自有 CDN 拒绝数据中心 IP，<code>browser</code> 也拿不到正文；优先找 302 重定向目标或静态等价页换源（trae 案例），换源成功就不要用 local</li>
 </ul>
 <pre><code>1. 读取 site/data/products.json（ID 索引）
 2. 逐个加载 site/data/policies/{id}.json，展开 main / versions / sources[] 监控目标及其抓取配置
@@ -771,8 +773,9 @@ WantedBy=timers.target
 <p>优先用稳定 <code>id</code> 或属性包含选择器（<code>[class*=content]</code>），<strong>不要用带构建 hash 的 class</strong>（<code>content-KzCsn4</code>、<code>contentFlex-Gj6M</code>）——站点每次重新构建都会变。</p>
 <p><code>wait_for_selector</code> 还能顺带解决 Cloudflare 挑战：挑战页过掉之前正文容器不会出现，以"正文容器出现"为渲染完成标志比单纯等 <code>innerText</code> 长度更精确（挑战页自身也可能超过阈值）。</p>
 <h4>但环境差异导致的失败无法靠配置消除</h4>
-<p><code>trae</code> 在 CI（GitHub 美国 runner）上连续多轮抓取失败，<code>describe_shell()</code> 显示<strong>实际拿到：空文档</strong>——Chromium 根本没拿到响应 HTML，属连接层失败而非渲染问题（Cloudflare 对数据中心 IP 的常见行为）。同一目标在本地（中国 IP）可正常抓到 12272 字符正文。</p>
-<p>这类情况<strong>不要试图用配置修</strong>：<code>content_selector</code> / <code>wait_for_selector</code> / 超时都只影响渲染，而连接根本没建立。<code>degraded</code> 语义在这里的价值是——快照仍然有效、页面继续展示上次正文、站点恢复可达后监控自愈。真要根治只能换源（找静态可读的等价页面）或申请 Cloudflare 放行。</p>
+<p>连接层失败（<code>describe_shell()</code> 显示<strong>实际拿到：空文档</strong>，Chromium 根本没拿到响应 HTML）不是渲染问题，<code>content_selector</code> / <code>wait_for_selector</code> / 超时都只影响渲染，改这些配置无效。</p>
+<p><strong>先判断 403 的来源</strong>：响应头有 <code>cf-ray</code> 才是 Cloudflare 挑战；无 <code>cf-ray</code> 的 403 多半是源站或自有 CDN 拒绝数据中心 IP，<code>browser</code> 同样拿不到正文。真实案例：<code>trae</code> 原入口 <code>www.trae.cn/privacy-policy</code> 在美国 runner 上返回 403（字节自有 CDN，无 <code>cf-ray</code>），但会 302 重定向到 <code>docs.trae.cn/ide_privacy-policy</code>——2026-12-02 换源到该地址后 CI 直接 <code>requests</code> 200、正文 14077 字符，随即取消 local 标记回归 CI。</p>
+<p><strong>处置顺序</strong>：找 302 重定向目标或静态等价入口换源 → 无等价页且确属连接层失败才用 <code>monitor_scope: "local"</code>。<code>degraded</code> 语义的价值是——修配置期间快照仍有效、页面继续展示上次正文、站点恢复可达后监控自愈。</p>
 <h3>不要给构建产物 class 配 content_selector</h3>
 <p>文档站（SPA + CSS-in-JS）的正文容器 class 常带构建 hash（如 <code>contentFlex-Gj6M</code>、<code>content-KzCsn4</code>），站点每次重新构建都会变。把它写进 <code>content_selector</code> 看似精确，实际会在下次构建后静默失效——<code>extract_text</code> 对未命中的选择器会回退到默认启发式，噪声又回来了。判断标准：class 名里带随机 hash 就不配。</p>
 <p><strong>优先配稳定的 <code>id</code> 或属性包含选择器</strong>：<code>doubao-api</code> 用 <code>#app-content</code>（id 由站点保证稳定），<code>trae</code> 用 <code>[class*=content]</code>（属性包含，不受 hash 影响）。<code>trae</code> 配完后正文从"导航+正文"变成纯正文（<code>TraeCode</code>/<code>定价</code>/<code>登录</code> 等导航词消失，"隐私政策"×33、"个人信息"×81 等正文计数零差异）。</p>

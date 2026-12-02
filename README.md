@@ -10,7 +10,7 @@
 
 ## 功能特性
 
-- **对比表格**：一目了然地查看 48 款主流 AI 产品（国内 44 + 海外 4）的数据使用政策
+- **对比表格**：一目了然地查看 47 款主流 AI 产品（国内 43 + 海外 4）的数据使用政策
 - **ToC/ToB 对比**：首页同时展示个人版和企业版，详情页可在两个版本间切换
 - **风险等级标注**：绿色（低风险）、黄色（中风险）、红色（高风险）直观标注，支持按风险筛选
 - **搜索**：支持按产品名称或公司搜索
@@ -238,7 +238,8 @@ python3 -m venv .venv
 # 只重试某几个产品/目标（其余沿用上次状态，不重跑全量）
 .venv/bin/python scripts/check_updates.py --only gemini:main
 .venv/bin/python scripts/check_updates.py --products minimax
-# 本地专属监控：跑 monitor_scope=local 的目标（如 CI 连不上的 trae），自动 commit 不 push
+# 本地专属监控（备用机制）：跑 monitor_scope=local 的目标，自动 commit 不 push
+# 当前无在用 local 目标（全部 70 个目标在 CI 监控），仅当将来出现 runner 连不上的站点时使用
 ./scripts/local_monitor.sh
 ```
 
@@ -255,7 +256,9 @@ python3 -m venv .venv
 
 正文过短（默认 < 500 字符）或抓取失败时脚本**不会覆盖已有基线**，只把 `health` 标成降级/无基线/被拦截。这类目标进入独立队列 `site/generated/monitor_health.json`（记录失败原因、连续不健康轮次与建议动作，恢复后自动消失），首页 banner 下方可展开"抓取降级明细"。单个目标的 `changed` 只与 `health=ok` 同现；`rebaselined` 只与 `ok`（哈希方案升级）或 `suspicious`（缺基线后完整抓取重建）同现，不存在 `changed + rebaselined`。同一产品的不同目标可同时需要内容核实与抓取修复。
 
-有些站点在 GitHub runner 上**根本连不上**（如 `trae`：Cloudflare 拒绝数据中心 IP，抓取时"实际拿到：空文档"，而本地能正常抓到完整正文）。这类目标用 `monitor_scope: "local"` 标记，改由 `./scripts/local_monitor.sh` 在本地跑并以本地结果为准；CI 用 `--scope ci` 跳过它们，但会**沿用上次目标状态**（含快照引用与 `last_checked`），仅加 `skipped_this_run`。本地 `--scope local` 反过来沿用所有非 local 目标，不把 CI 已检查目标重新标为本轮未检查；本地轮次只更新 `meta.last_local_run`，保留 `meta.last_run` 作为最近完整 CI 时间。两个方向都不会清空状态或 pending，健康连续轮次与 `last_seen` 不虚增，也不会把覆盖率写缩水或误删快照。页面把 local 目标的 CI 跳过显示为“由本地监控负责”，不再计作监控异常。
+站点若在 GitHub runner 上**根本连不上**（连接层失败，而非 JS 挑战），可用 `monitor_scope: "local"` 标记，改由 `./scripts/local_monitor.sh` 在本地跑并以本地结果为准；CI 用 `--scope ci` 跳过它们，但会**沿用上次目标状态**（含快照引用与 `last_checked`），仅加 `skipped_this_run`。本地 `--scope local` 反过来沿用所有非 local 目标，不把 CI 已检查目标重新标为本轮未检查；本地轮次只更新 `meta.last_local_run`，保留 `meta.last_run` 作为最近完整 CI 时间。两个方向都不会清空状态或 pending，健康连续轮次与 `last_seen` 不虚增，也不会把覆盖率写缩水或误删快照。页面把 local 目标的 CI 跳过显示为“由本地监控负责”，不再计作监控异常。
+
+**当前无任何在用 local 目标**（`local_only_targets=0`，47 款产品的 70 个目标全部在 CI 监控）。原 `trae:main`（个人版隐私政策）曾因入口 `www.trae.cn/privacy-policy` 对美国 runner 出口 IP 返回 403 而标为 local；实测该 403 来自字节自有 CDN（无 `cf-ray`、非 Cloudflare 挑战页），但该 URL 会 302 重定向到 `https://docs.trae.cn/ide_privacy-policy`，后者在 runner 上 `requests` 即可正常抓取完整正文。2026-12-02 已换源至新 URL 并取消 local 标记，回归 CI——**遇连接层失败时，先排查能否换到静态可读的等价入口，再考虑 local**。`monitor_scope: local` 作为备用机制保留。
 
 抓取方式支持按目标配置：`targets.main` / `versions.*` / `sources[]` 条目可单独设置 `fetch_method`（`requests` / `browser`）、`content_selector`、`wait_for_selector`、`min_body_chars`、`monitor_scope`，不需要为一个站点把整产品都切成浏览器抓取。默认使用 `requests`，仅配置为 `browser` 的目标启用 Playwright，不会自动兜底，也不承诺零漏报。`--no-browser` 混合产品只检查 requests 目标，被跳过的 browser 目标沿用旧状态；整产品全 browser 时也沿用旧目标状态，只有从未检查过时才产品级 `skipped`。`--products` / `--only` 局部重试合并旧状态、标记未检查目标且不清理孤儿快照，不等于完成全量监控。处置流程：
 

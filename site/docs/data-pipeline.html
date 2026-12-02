@@ -45,6 +45,7 @@
        ├─ 抓取失败/空壳 ───▶ 绝不覆盖基线（保住历史正文，也不误报为变更）
        └─ monitor_scope=local ▶ CI 不检查，沿用旧状态且仅标 skipped_this_run
                               → 本地 local_monitor.sh 跑（commit 不 push，手动 push）
+                              （当前 0 个 local 目标，仅作备用机制；trae 已换源回 CI）
     生成 feed.xml → 可选 webhook（未配置静默跳过，失败不阻断）
     → rebase 后 bot 提交状态 / 快照 / 两个队列 / feed
 
