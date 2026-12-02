@@ -7,8 +7,8 @@
   "icon": "💻",
   "description": "字节 AI IDE。个人版（引力弹弓运营）默认参与去标识化训练（可按官方指引限制），代码库支持本地/云端模式，本地索引可能上传服务器；2026-12-02生效版新增豆包飞书统一账号、豆包会员联动与TRAE宝云端同步。企业版（火山引擎运营）默认不训练",
   "product_url": "https://www.trae.cn/",
-  "policy_url": "https://www.trae.cn/privacy-policy",
-  "last_verified": "2026-11-28",
+  "policy_url": "https://docs.trae.cn/ide_privacy-policy",
+  "last_verified": "2026-12-02",
   "versions": {
     "toc": {
       "label": "个人版",
@@ -35,10 +35,11 @@
         "当你使用TRAE宝时，我们可能会读取并同步你的对话数据、设备信息及记忆信息等相关数据至云端按用户隔离存储并加密保存。（隐私政策1.2(17)，2026/11/25更新、2026/12/2生效）",
         "在你和我们之间，在不违反法律法规的前提下，你的输入的知识产权归属于你或原始权利人所有……我们不主张你的输出的所有权。（用户协议'你的内容'）"
       ],
-      "policy_link": "https://www.trae.cn/privacy-policy",
-      "last_verified": "2026-11-28",
+      "policy_link": "https://docs.trae.cn/ide_privacy-policy",
+      "last_verified": "2026-12-02",
       "verification_notes": [
-        "2026-11-28 本地浏览器核实 trae:main：源站可正常访问，页面为2026-11-25更新、2026-12-02生效的个人版隐私政策。训练条款(11)未变；新增豆包飞书统一账号/实名、豆包会员联动、TRAE宝云端同步及注销入口；本地代码库索引可能上传服务器，仅服务器收到的明文处理后永久删除，嵌入/元数据保留。新版尚未生效，页面字段已明确标注生效日期"
+        "2026-11-28 本地浏览器核实 trae:main：源站可正常访问，页面为2026-11-25更新、2026-12-02生效的个人版隐私政策。训练条款(11)未变；新增豆包飞书统一账号/实名、豆包会员联动、TRAE宝云端同步及注销入口；本地代码库索引可能上传服务器，仅服务器收到的明文处理后永久删除，嵌入/元数据保留。新版尚未生效，页面字段已明确标注生效日期",
+        "2026-12-02 换源核实：原入口 www.trae.cn/privacy-policy 在美国 GitHub runner 出口 IP 返回 403（字节自有 CDN，无 cf-ray，非 Cloudflare 挑战页），browser 渲染为空文档；该 URL 实际 302 重定向至 docs.trae.cn/ide_privacy-policy（Tengine）。实测新 URL 在 runner 上 requests 200、正文 14077 字符，browser 14084 字符，标题《TRAE 隐私政策》，正文条款与旧基线一致。故将顶层 policy_url 与 toc.policy_link 同步改为新 URL，并取消 targets.main 的 monitor_scope: local，回归 CI 监控。"
       ]
     },
     "tob": {
@@ -110,8 +111,7 @@
     "main": {
       "fetch_method": "browser",
       "content_selector": "[class*=content]",
-      "wait_for_selector": "[class*=content]",
-      "monitor_scope": "local"
+      "wait_for_selector": "[class*=content]"
     }
   }
 }
