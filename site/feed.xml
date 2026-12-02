@@ -3,129 +3,16 @@
   <id>https://838860610.github.io/ai-policy-tracker/</id>
   <title>AI 用户政策追踪器 · 政策变更动态</title>
   <subtitle>47 款 AI 产品隐私政策 / 训练条款的变更与核实记录</subtitle>
-  <updated>2026-11-30T17:39:38.827152+08:00</updated>
+  <updated>2026-11-30T00:00:00+08:00</updated>
   <link rel="self" href="https://838860610.github.io/ai-policy-tracker/feed.xml"/>
   <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/"/>
   <generator>ai-policy-tracker gen_feed.py</generator>
   <entry>
-    <id>https://838860610.github.io/ai-policy-tracker/pending/workbuddy%3Atoc/2026-11-30T17%3A39%3A38.827152%2B08%3A00</id>
-    <title>待核实：WorkBuddy（AI 办公智能体）（个人版条款）检测到政策页面变化</title>
-    <updated>2026-11-30T17:39:38.827152+08:00</updated>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/workbuddy/2026-11-30/1</id>
+    <title>WorkBuddy（AI 办公智能体）：隐私指引更新：新增3.19个性化推荐——开关开启时使用输入信息（文本、图片、操作指令等）及使用行为信息（点击、浏览、采纳…</title>
+    <updated>2026-11-30T00:00:00+08:00</updated>
     <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/workbuddy.html"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;WorkBuddy（AI 办公智能体）&lt;/strong&gt;（个人版条款）的监控目标检测到正文变化，尚未人工核实。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://privacy.qq.com/document/preview/771d9a58551449e9a7e7445ebfe04966&quot;&gt;https://privacy.qq.com/document/preview/771d9a58551449e9a7e7445ebfe04966&lt;/a&gt;&lt;/p&gt;&lt;pre&gt;--- 上一版快照（workbuddy:toc）
-+++ 当前快照
-@@ -13,17 +13,13 @@
- 十、指引的修订
- 十一、未成年人保护
- 十二、联系我们
--更新日期：2026-11-13
--生效日期：2026-11-13
-+更新日期：2026-11-30
-+生效日期：2026-11-30
- 下载
- 更新提示
- 为更好的保障您的权利，我们对《WorkBuddy隐私保护指引（PC端）》进行了更新，本版本的主要更新内容如下：
- 根据产品及功能调整情况，补充和完善相关个人信息收集、使用及管理规则，如新增
--&amp;quot;
--电脑操控
--&amp;quot;
--、&amp;quot;
--跨设备数据迁移
-+&amp;quot;个性化推荐
- &amp;quot;
- 功能相关规则。
- 为了更好地保护您的相关权利，建议您仔细阅读更新后的隐私保护指引。如果您对本指引内容有任何疑问和建议，您可以通过本指引“联系我们”章节中公布的方式联系我们。
-@@ -76,7 +72,7 @@
- 3.6 为提供持续服务、保证服务质量所需，在用户使用本服务期间，我们将记录、保存用户登录和使用服务的相关信息，例如：
- 3.6.1 操作记录。我们会接收并记录用户使用本服务的操作记录及相关信息，例如身份 ID、操作时间、操作内容、IP 地址等。
- 3.6.2 日志数据。包括用户的浏览器信息和类型、设备信息（例如Linux: /var/lib/dbus/machine-id，macOS: IOPlatformUUID，Windows: 注册表MachineGuid/wmic UUID）、
--浏览器指纹信息（用于个性化推荐），用户输入、模型输出的日期和时间
-+浏览器指纹信息，用户输入、模型输出的日期和时间
- 。
- 3.6.3 智能对话。智能对话功能旨在理解用户的输入内容，形成可供执行任务的输出。根据用户使用的模型不同，数据处理方式如下：
- 1）使用默认模型：当用户使用本软件默认提供的大模型时
-@@ -356,6 +352,13 @@
- 当您主动发起设备数据迁移功能时，为核验同账号设备、建立配对并维持迁移，我们会处理您的账号标识、设备标识、设备名称与类型、客户端版本、会话标识、连接状态及故障信息等必要信息。
- 迁移范围以您在功能页面勾选并确认的内容为限。
- 我们将通过安全加密的方式提供传输服务。传输完成、失败终止或您主动中止后即删除临时数据及缓存，不再存储。
-+3.19 个性化推荐
-+3.19.1 为帮助您发现可能感兴趣的任务，提供更契合您需求的服务，我们会为您提供个性化的任务推荐服务。
-+3.19.2 当您保持个性化推荐开关开启时，我们会在您授权同意的范围内，收集、使用您的
-+输入信息（包括您以文本、图片、操作指令等方式主动提交或授权本服务获取的内容）及使用行为信息（包括您的点击、浏览、采纳以及反馈记录等）
-+通过算法匹配和排序，生成个性化任务建议。
-+3.19.3
-+如果您不希望收到个性化推荐的内容，您可通过“设置-个性化（首页任务推荐/对话后续推荐）”开启或关闭该功能。关闭后，我们将不再提供个性化任务推荐，您仍可以浏览通用推荐内容，不影响本服务其他功能正常使用。
- 四、我们如何使用Cookie及相关技术
- 4.1 我们可能会通过 Cookie 和其他相关技术收集和使用用户的信息。我们使用 Cookie 的具体用途包括：
- 4.1.1 记住用户的身份。例如Cookie 有助于我们辨认注册用户的身份。
-@@ -477,17 +480,13 @@
- 邮编：518057
- 我们将尽快审核所涉问题，并在接到您的需求之日起十五个工作日内予以回复。
- WorkBuddy隐私保护指引（PC端）
--更新日期：2026-11-13
--生效日期：2026-11-13
-+更新日期：2026-11-30
-+生效日期：2026-11-30
- 下载
- 更新提示
- 为更好的保障您的权利，我们对《WorkBuddy隐私保护指引（PC端）》进行了更新，本版本的主要更新内容如下：
- 根据产品及功能调整情况，补充和完善相关个人信息收集、使用及管理规则，如新增
--&amp;quot;
--电脑操控
-…（共 90 行 diff，已截断；完整对比本地运行 policy_verify.py）&lt;/pre&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/workbuddy.html&quot;&gt;WorkBuddy（AI 办公智能体） 详情页&lt;/a&gt; · 来源：自动监控（待核实队列）&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://838860610.github.io/ai-policy-tracker/pending/gemini%3Atoc/2026-11-30T17%3A39%3A38.827152%2B08%3A00</id>
-    <title>待核实：Gemini（个人版条款）检测到政策页面变化</title>
-    <updated>2026-11-30T17:39:38.827152+08:00</updated>
-    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/gemini.html"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Gemini&lt;/strong&gt;（个人版条款）的监控目标检测到正文变化，尚未人工核实。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://support.google.com/gemini/answer/13594961?hl=zh-CN&amp;amp;gl=US&quot;&gt;https://support.google.com/gemini/answer/13594961?hl=zh-CN&amp;amp;gl=US&lt;/a&gt;&lt;/p&gt;&lt;pre&gt;--- 上一版快照（gemini:toc）
-+++ 当前快照
-@@ -1,6 +1,6 @@
- Gemini 应用隐私信息中心
- 上次更新日期：
--2026 年 11 月 23 日
-+2026 年 11 月 19 日
- 目录
- Gemini 应用隐私权声明
- Google 会收集哪些数据
-@@ -263,7 +263,7 @@
- 。在 Live 实时对话中进行录制，或在 Gemini 中使用他人面孔或声音时，需先征得相关人员的同意。请仅上传、生成和修改你拥有相关权利和权限的内容。
- 问题
- 上次更新日期：
--2026 年 11 月 23 日
-+2026 年 11 月 19 日
- 全部展开
- 全部收起
- 一般
-@@ -492,7 +492,7 @@
- Gemini 历史记录
- 中控制 Google 是否使用你的对话内容（包括文本和附件）来训练生成式 AI 模型。
- 如果此设置处于开启状态：
--Google 会使用你日后对话的内容来训练生成式 AI 模型。
-+Google 会使用你的对话内容来训练生成式 AI 模型。
- 这类内容包括：
- 你对 Gemini 应用说的话，包括你的提示词和音频转写内容
- 你与 Gemini 应用共享的内容，例如照片、文件、音频或视频
-@@ -832,14 +832,10 @@
- Gemini 会自动恢复已暂停的任务和定时计划。
- Gemini Live
- Google 如何使用 Gemini Live 数据？
--我们将按照
--《Gemini 应用隐私权声明》
--处理你与 Gemini Live 互动时产生的录制和转写内容，以及你与 Gemini Live 共享的其他内容；如果你开启了
--历史记录
--设置，我们还会将这些内容存储到
--Gemini 历史记录
--中。你可以随时
--管理和删除 Gemini 历史记录
-+如果你开启了
-+“历史记录”
-+设置，以下内容会保存到历史记录中：你的 Gemini Live 音频、转写内容和附件，以及你在移动应用中的
-+视频和屏幕共享内容
- 。
- 如果你关闭了“历史记录”设置，你的 Gemini Live 实时对话内容将存储在你的 Google 账号中并保留大约两个月，以便 Google 提供服务、处理反馈，以及保护 Google、Google 用户和公众。
- 了解详情&lt;/pre&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/gemini.html&quot;&gt;Gemini 详情页&lt;/a&gt; · 来源：自动监控（待核实队列）&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;strong&gt;WorkBuddy（AI 办公智能体）&lt;/strong&gt; · 2026-11-30&lt;/p&gt;&lt;p&gt;隐私指引更新：新增3.19个性化推荐——开关开启时使用输入信息（文本、图片、操作指令等）及使用行为信息（点击、浏览、采纳、反馈），经算法匹配排序生成个性化任务建议，可在“设置-个性化（首页任务推荐/对话后续推荐）”关闭；训练与留存条款未变&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/workbuddy.html&quot;&gt;WorkBuddy（AI 办公智能体） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://838860610.github.io/ai-policy-tracker/timeline/qoder-cn/2026-11-27/0</id>
