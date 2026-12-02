@@ -476,7 +476,7 @@ sudo systemctl enable --now ai-policy-check.timer
 ./scripts/local_monitor.sh --only trae:main --timeout 60
 ```
 
-`local_monitor.sh` 只 `git add` 四个监控产物（`update_status.json`、`monitor_health.json`、`pending_verification.json`、`snapshots/`），不会捎带工作区里其他未提交的改动；**push 留给你手动确认**——`git push origin main` 会触发 CI 与 Pages 真实发布。
+`local_monitor.sh` 只暂存并用路径限定提交四个监控产物（`update_status.json`、`monitor_health.json`、`pending_verification.json`、`snapshots/`），不会夹带其他已暂存改动；**push 留给你手动确认**——`git push origin main` 会触发 CI、GitHub Pages 与 ESA Pages 线上部署。
 
 ### CI 跳过时必须沿用上次结果
 
@@ -618,7 +618,7 @@ SPA 文档站常把正文**分批注入**。用固定等待（原来 `wait_for_t
 
 > 注意：`site/generated/update_status.json`、`site/generated/monitor_health.json` 与 `site/generated/snapshots/` 都由监控流程生成并**入库**——前两者供首页与 Pages 直接读取展示监控状态与健康队列，后者作为跨环境共享的持久历史供本地 agent 做 diff。`monitor.yml` 每次运行后自动提交这三者、`pending_verification.json` 与本轮生成的 `feed.xml`。
 
-> **部署与监控失败解耦**：`deploy.yml` 只在数据校验失败时拒绝部署；"政策更新监控"即使因单个目标超时变红，也会部署本轮已提交的结果。否则一次网络抖动就会让线上数据冻结到下一周。
+> **部署与监控失败解耦**：GitHub Pages 的 `deploy.yml` 只在数据校验失败时拒绝部署；"政策更新监控"即使因单个目标超时变红，也会部署本轮已提交的结果。ESA Pages 直接监听 main 推送，因此监控 bot 提交后也会自动更新。否则一次网络抖动会让线上数据冻结到下一周。
 
 
 ## 订阅变更动态

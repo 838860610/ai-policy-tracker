@@ -22,7 +22,7 @@ flowchart TD
     B3["抓取失败 / 空壳 → 绝不覆盖基线<br/>保住历史正文，不误报"]
     B4["monitor_scope=local → CI 不检查<br/>沿用旧状态，仅标 skipped_this_run<br/>本地验证只更新 local 目标与 last_local_run<br/>页面显示由本地监控负责，不计异常"]
 
-    DEPLOY["④ 部署 deploy.yml · workflow_run 触发（限 main）<br/>校验失败不部署 · 监控失败仍部署<br/>OG 社交卡片现场生成 → 发布 site/"]
+    DEPLOY["④ 部署 · GitHub Pages + 阿里云 ESA Pages<br/>deploy.yml 发布 site/；ESA Pages 直接托管 site/<br/>校验失败不部署 · 监控失败仍部署<br/>GitHub Pages 现场生成 OG；ESA 使用已提交 OG"]
     SITE["⑤ 展示层<br/>首页读 bundle + update_status + monitor_health<br/>详情页额外读 policies/{id}.json + pending_verification.json + monitor_health.json"]
     VERIFY["⑥ 核实层 · 本地 skill + 人工<br/>skills/policy-change-verify<br/>policy_verify.py diff → 判断 → 改数据 → --resolve"]
 
@@ -49,6 +49,11 @@ flowchart TD
     style ACTIONS fill:none
 ```
 
+## 部署入口
+
+- GitHub Pages：<https://838860610.github.io/ai-policy-tracker/>，由 `deploy.yml` 在 CI/监控完成后发布 `site/`。
+- 阿里云 ESA Pages：<https://aipolicy.solocraft.top/>，导入同一仓库，生产分支 `main`，根目录 `/`，静态资源目录 `site`，安装与构建命令留空。ESA 不执行构建，OG 图片需本地生成后提交；静态资源目录不要使用仓库根目录，避免暴露内部工程文件。
+
 ## 分层速览
 
 | 层 | 载体 | 触发 | 详见 |
@@ -56,7 +61,7 @@ flowchart TD
 | ① 数据层 | `site/data/policies/{id}.json` | 人工 / 核实回写 | 对外版《数据流水线》 |
 | ② 监控线 | `.github/workflows/monitor.yml` → `check_updates.py` | 每周一 09:00 北京 / 手动 | `site/docs/update-monitoring.md` |
 | ③ 校验线 | `.github/workflows/ci.yml` | push / PR / 手动 | 对外版《数据流水线》③ |
-| ④ 部署 | `.github/workflows/deploy.yml` | workflow_run（两条线完成后） | 对外版《数据流水线》④ |
+| ④ 部署 | `deploy.yml` → GitHub Pages；ESA Pages 导入仓库 | GitHub Actions / main push | 对外版《数据流水线》④ |
 | ⑤ 展示层 | `site/index.html`、`site/p/{id}.html` | — | 对外版《数据流水线》⑤ |
 | ⑥ 核实层 | `skills/policy-change-verify/` | 队列非空 / 人工发起 | 对外版《数据流水线》⑥ |
 

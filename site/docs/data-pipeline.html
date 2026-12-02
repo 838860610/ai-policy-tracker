@@ -27,7 +27,7 @@
   <div class="docs-body">
 <h1>数据流水线：从数据到页面的完整闭环</h1>
 <h2>概述</h2>
-<p>本项目的运转是一条<strong>端到端闭环</strong>：人工维护的政策数据 → 两条共用写入并发组的 GitHub Actions 工作流（每周监控检测变化、每次 push 校验构建）→ 部署到 GitHub Pages → 页面展示并提示"待核实" → 本地核实后回写数据 → 重新进入下一轮。</p>
+<p>本项目的运转是一条<strong>端到端闭环</strong>：人工维护的政策数据 → 两条共用写入并发组的 GitHub Actions 工作流（每周监控检测变化、每次 push 校验构建）→ 部署到 GitHub Pages 与阿里云 ESA Pages → 页面展示并提示"待核实" → 本地核实后回写数据 → 重新进入下一轮。</p>
 <pre><code> ① 数据层（人工唯一真源，一切展示与比对的源头）
      site/data/policies/{id}.json · products.json
        │
@@ -53,10 +53,12 @@
      全绿且为 main push → publish：先同步最新 main → 生成五类产物 → 复验 → 按最终差异 bot 提交
      （bot 的 GITHUB_TOKEN 提交不再触发 push 事件，不会死循环）
 
- ②③ 完成后 ──▶ ④ 部署 deploy.yml（workflow_run 触发，限 main）
-     校验失败不部署（数据可能不合法）；
-     监控失败仍部署（结果与快照已提交，跳过会让线上停更一周）；
-     现场生成 OG 社交卡片 → 发布 site/ 到 GitHub Pages
+ ②③ 完成后 ──▶ ④ 部署
+      GitHub Pages：deploy.yml 在 workflow_run 完成后发布 site/（限 main）
+      ESA Pages：导入同一 GitHub 仓库，main 推送后直接静态托管 site/
+      校验失败不部署（数据可能不合法）；
+      监控失败仍部署（结果与快照已提交，跳过会让线上停更一周）；
+      GitHub Pages 现场生成 OG 社交卡片；ESA Pages 使用仓库已提交的 OG 图片
        │
        ▼
  ⑤ 展示层
@@ -231,10 +233,23 @@
 <li><code>scripts/gen_feed.py</code> → <code>site/feed.xml</code></li>
 <li><code>scripts/gen_api.py</code> → <code>site/generated/api/v1/</code></li>
 </ul>
-<h2>④ 部署：<code>.github/workflows/deploy.yml</code> → GitHub Pages</h2>
+<h2>④ 部署：GitHub Pages + 阿里云 ESA Pages</h2>
+<p>两个平台发布同一个 <code>site/</code> 目录，线上地址分别为：</p>
+<ul>
+<li>GitHub Pages：<a href="https://838860610.github.io/ai-policy-tracker/">https://838860610.github.io/ai-policy-tracker/</a></li>
+<li>阿里云 ESA Pages：<a href="https://aipolicy.solocraft.top/">https://aipolicy.solocraft.top/</a></li>
+</ul>
+<h3>GitHub Pages</h3>
 <ul>
 <li>采用 <code>workflow_run</code> 监听「数据校验」「政策更新监控」完成，而<strong>不是</strong>监听 push —— 因为 bot 使用 <code>GITHUB_TOKEN</code> 提交不会触发 push 事件，改用 <code>workflow_run</code> 才能覆盖 bot 提交的产物。</li>
 <li>部署时现场生成社交分享卡片（<code>gen_og_image.py</code>，并显式安装 Noto CJK 字体以免中文变豆腐块），然后只上传 <code>site/</code> 作为站点根。</li>
+</ul>
+<h3>阿里云 ESA Pages</h3>
+<ul>
+<li>直接导入本 GitHub 仓库，生产分支为 <code>main</code>，推送后自动部署。</li>
+<li>根目录填 <code>/</code>，静态资源目录填 <code>site</code>（或 <code>./site</code>，不要写成 <code>.site</code>）；安装命令与构建命令留空，函数文件路径留空。</li>
+<li>ESA Pages 不执行 Node/Python 构建，直接使用仓库已提交的 <code>site/</code>。OG 图片不会在 ESA 构建时重新生成，需先运行 <code>.venv/bin/python scripts/gen_og_image.py</code> 并提交 <code>site/generated/og-card.png</code>。</li>
+<li>静态资源目录不要填仓库根目录 <code>/</code>，否则会把 <code>docs/</code>、<code>scripts/</code>、<code>tests/</code>、<code>.github/</code> 等内部工程文件一起公开。</li>
 </ul>
 <h2>⑤ 展示层：前端读取什么</h2>
 <table>

@@ -40,18 +40,39 @@ cd ai-policy-tracker
 > 手动方式：`python3 -m http.server 8080 --directory site` 后访问 `http://localhost:8080`（静态页面本身不依赖 Python 包；`--directory site` 是因为站点文件都在 `site/` 下）。
 > 注意：直接双击 index.html 无法使用——浏览器禁止 file:// 协议下的 fetch 请求，数据加载不出来，必须通过 HTTP 服务访问。
 
-### 部署到 GitHub Pages
+### 部署站点
 
-站点文件集中在 `site/` 目录，由 GitHub Actions 部署：
+站点文件统一集中在 `site/`，目前有两个线上入口：
+
+| 平台 | 地址 | 部署方式 |
+| --- | --- | --- |
+| GitHub Pages | <https://838860610.github.io/ai-policy-tracker/> | GitHub Actions 部署 `site/` |
+| 阿里云 ESA Pages | <https://aipolicy.solocraft.top/> | 导入同一 GitHub 仓库，直接静态托管 `site/` |
+
+#### GitHub Pages
 
 1. **一次性设置**：仓库 **Settings → Pages → Build and deployment → Source 选 "GitHub Actions"**
 2. `.github/workflows/deploy.yml` 在「数据校验」或「政策更新监控」工作流跑完后自动重新部署（也可在 Actions 页手动触发）
 
-访问地址不变：**<https://838860610.github.io/ai-policy-tracker/>** —— `site/` 即站点根，所以 `site/index.html` → `/`、`site/robots.txt` → `/robots.txt`。
-
 > **为什么不用 "Deploy from a branch"**：Pages 的分支发布只认 `/(root)` 和 `/docs` 两个目录，指定不了 `site/`。要用自定义目录就必须走 Actions 部署，代价是多一个部署工作流 + 一次性切换设置。
 >
 > **为什么用 `workflow_run` 而不是 `push` 触发**：CI/监控用 `GITHUB_TOKEN` 提交的 commit 不会再触发 `push` 事件，那样自动生成的 `bundle.json`、`update_status.json` 就发布不出去；`workflow_run` 在上游工作流结束后触发，人和 bot 的提交都能覆盖到。
+
+#### 阿里云 ESA Pages
+
+ESA Pages 直接导入本仓库，生产分支选择 `main`，无需 Node 依赖或构建步骤：
+
+| 配置项 | 值 |
+| --- | --- |
+| 根目录 | `/` |
+| 静态资源目录 | `site`（或 `./site`，不要写成 `.site`） |
+| 安装命令 | 留空 |
+| 构建命令 | 留空 |
+| 函数文件路径 | 留空 |
+
+ESA Pages 会直接发布仓库中已提交的 `site/` 目录，因此推送 main 后会自动更新。OG 图片不会在 ESA 构建时重新生成；如需更新，先本地运行 `.venv/bin/python scripts/gen_og_image.py` 并提交 `site/generated/og-card.png`。
+
+> **隐私边界**：静态资源目录必须指向 `site/`，不要使用仓库根目录 `/`，否则会把 `docs/`、`scripts/`、`tests/`、`.github/` 等内部工程文件一起公开。
 
 页面内资源与数据全部为相对路径引用，项目页子路径下可正常工作。
 
@@ -63,7 +84,7 @@ ai-policy-tracker/
 │   │                       #   （site/index.html → /，site/robots.txt → /robots.txt）
 │   ├── index.html          # 首页 - 对比表格
 │   ├── detail.html         # 产品详情页
-│   ├── 404.html            # GitHub Pages 404 页面
+│   ├── 404.html            # 静态站点 404 页面
 │   ├── robots.txt
 │   ├── sitemap.xml
 │   ├── .nojekyll           # 禁止 Jekyll 处理，原样发布
@@ -277,6 +298,7 @@ skill 提取新旧快照 diff、判断是实质性条款变化还是噪声，并
 - `.github/workflows/monitor.yml`——每周一北京时间 09:00 自动运行 `check_updates.py`：检测变化 → 生成 `feed.xml` → 可选 webhook 通知（未配置静默跳过、失败不阻断）→ rebase 后提交 `update_status.json` + `monitor_health.json` + 快照 + 待核实队列 + feed。**不含** AI 分析 / 建 Issue 步骤；检查失败会以非零状态结束 job，但已提交结果仍会部署
 - `.github/workflows/ci.yml`——PR、主分支推送或手动触发时运行全量回归测试、数据校验及 README / 文档 / 产品页 / feed / API 五项一致性检查；main 推送全绿后先同步最新 main，再生成 `bundle.json`、文档页、产品页 / sitemap、feed 与 API 并复验，按差异提交（OG 图片由部署阶段生成）
 - `.github/workflows/deploy.yml`——在上述工作流跑完后把 `site/` 目录部署到 GitHub Pages（也可手动触发）
+- 阿里云 ESA Pages——导入同一仓库，生产分支 `main`，根目录 `/`，静态资源目录 `site`，安装与构建命令留空；访问地址 <https://aipolicy.solocraft.top/>
 - 依赖目前不做自动 PR 更新；升级依赖时需人工运行校验并审阅变更
 
 ## 更新日志
