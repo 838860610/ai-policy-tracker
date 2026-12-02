@@ -9,6 +9,12 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- **trae 换源并回归 CI 监控**：原入口 `www.trae.cn/privacy-policy` 在美国 GitHub runner 出口 IP 返回 403——实测为字节自有 CDN 拒绝数据中心 IP（无 `cf-ray`，非 Cloudflare 挑战页），`browser` 同样拿到空文档；该 URL 会 302 重定向至 `https://docs.trae.cn/ide_privacy-policy`，后者在 runner 上 `requests` 即可抓到 14077 字符完整正文。将 `policy_url` 与 `versions.toc.policy_link` 同步改为新地址，`targets.main` 删除 `monitor_scope: local`，`local_only_targets` 由 1 归零；换源触发的 `changed` 经 diff 核实（旧基线为 08/18 版、实质条款已在 11-28 入库）后 `--resolve` 收尾
+- **Gemini 智能体代拨条款核实入库**：2026-12-02 监控发现 `gemini:toc` 实质变更——适用范围由符合条件的 Pixel 设备扩至 Web/移动应用、Google 虚拟号码代拨时通话录音存服务器、代拨费用用户承担、转写内容用途扩展；`other_uses`/`data_retention` 补充，新增 4 条逐字引文，timeline 追加 2026-11-19 条目后 `--resolve`
+- **全项目文档与代码同步**：README（中/英）、CONTRIBUTING、AGENTS.md、`docs/architecture.*`、对外文档 `site/docs/*`、技能文档与交接用流程图统一更新——去掉"trae 由 Cloudflare 拦截、只能本地监控"的过时表述，说明 local 为备用机制（当前 0 个在用目标），并补上"403 无 `cf-ray` 时优先换源"的处置顺序；产品数 48→47、回归测试数不再硬编码
+
 ### Added
 
 - **ESA Pages 部署文档**：补充阿里云 ESA Pages 线上地址 <https://aipolicy.solocraft.top/>、`main` 生产分支、`site` 静态资源目录与空安装/构建配置，并明确与 GitHub Pages 共用 `site/` 产物及 OG 图片更新方式
@@ -53,7 +59,7 @@
 - **修复 `--only` 未真正筛选**：`--only gemini:main` 过去会重跑全部 48 个产品（局部重试形同虚设）。现在只检查选中目标，其余继承上次状态
 - **修复被跳过产品的快照被误删**：孤儿快照清理过去按"本轮状态里的 targets"判定活跃目标，`--no-browser` 跳过或 `monitor: false` 的产品会被当成已下线，快照目录（含 `latest.txt` / `prev.txt` / 日期存档）整片删除——快照是检测→核实回路唯一的持久历史。改为按**配置**（`policies/{id}.json` 展开的监控目标）判定；`--no-browser` 跳过整产品时改为沿用上次目标结果（标 `skipped_this_run`），不再抹掉 CI 建立的覆盖
 - **目标级配置补齐 `main` 载体**：`main` 的 URL（`policy_url`）在顶层，天然没有内层对象可挂配置——此前"同一产品 main 需 browser、toc 是静态页"配不出来。新增 `targets.main`（只含 `main` 键；`toc`/`tob` 仍写 `versions.*`、补充来源仍写 `sources[]`，避免两处配置歧义），顶层字段继续生效，既有数据文件无需迁移。`validate_data.py` 抽出 `check_fetch_config()` 统一校验四处载体的 `fetch_method` 取值、选择器类型与正文下限类型，`targets.main` 额外检查拼写错误
-- **本地专属监控（`monitor_scope: local`）**：新增目标级 `monitor_scope` 字段与 `--scope {all,ci,local}` 参数。用于 GitHub runner **连不上**的站点——`trae` 被 Cloudflare 拒绝数据中心 IP（`describe_shell()` 显示"实际拿到：空文档"，Chromium 根本没拿到响应 HTML），而同一 URL 在本地可正常抓到 12272 字符正文。现标记为 `local`，由 `./scripts/local_monitor.sh` 在本地跑并以本地结果为准；`monitor.yml` 改用 `--scope ci` 跳过它们
+- **本地专属监控（`monitor_scope: local`）**：新增目标级 `monitor_scope` 字段与 `--scope {all,ci,local}` 参数。用于 GitHub runner **连不上**的站点——`trae` 被 Cloudflare 拒绝数据中心 IP（`describe_shell()` 显示"实际拿到：空文档"，Chromium 根本没拿到响应 HTML），而同一 URL 在本地可正常抓到 12272 字符正文。现标记为 `local`，由 `./scripts/local_monitor.sh` 在本地跑并以本地结果为准；`monitor.yml` 改用 `--scope ci` 跳过它们（**后续状态**：trae 已于 2026-12-02 换源回归 CI，当前无在用 local 目标，见本文件 Unreleased）
   - 被跳过的目标**沿用上次结果**（含快照引用与 `last_checked`）而非写成 `skipped`——否则监控覆盖率会在状态文件里缩水，快照还会被 `prune_orphan_snapshots` 当成"不再监控"删掉
   - 健康队列里这类目标的 `consecutive_runs` 与 `last_seen` 不因未检查而虚增，并标 `checked_this_run: false`；否则"每周查一次却从不上手"会让轮数一路涨到吓人
   - `local_monitor.sh` 只暂存并路径限定提交四个监控产物，不夹带其他已暂存改动；**不 push**（`git push origin main` 会触发 CI 与 GitHub Pages / ESA Pages 线上部署，留给人工确认）

@@ -14,6 +14,7 @@
 | `description` | string | 一句话概述训练/隐私要点 |
 | `policy_url` | string | 顶层监控页 URL（对应监测目标 `main`） |
 | `fetch_method` | string | `requests` 或 `browser`；产品级默认值，被目标级配置覆盖 |
+| `monitor_scope` | string | `ci`（默认）或 `local`（仅本地跑）。目标级可写在 `targets.main` / `versions.*` / `sources[]` 条目；当前仓库 0 个在用 local 目标 |
 | `monitor` | boolean | 是否纳入自动监控 |
 | `targets` | object | 目标级抓取配置。当前只支持 `main` 键（顶层 `policy_url` 对应的监控目标）；`toc`/`tob` 写进 `versions.*`，补充来源写进 `sources[]` 条目 |
 | `sources` | array | 补充来源注册表；每项含 `id`、`role`、`url`、`monitored`，对应 `source_*` 监测目标 |
@@ -49,6 +50,7 @@
 | `key_clauses` | array<string> | 原文引文清单（带出处与日期） |
 | `policy_link` | string | 该版本的监测 URL（对应 `toc`/`tob` 目标） |
 | `fetch_method` | string | 该目标级抓取方式，覆盖产品级；`sources[]` 条目同理 |
+| `monitor_scope` | string | （可选）`ci`（默认）或 `local`；该目标是否仅本地监控 |
 | `last_verified` | string | 该版本最近核实日期 `YYYY-MM-DD` |
 | `label` | string | 版本中文名，如 `个人版` / `Claude for Work` |
 | `verification_notes` | array<string> | （可选）复核记录，格式 `YYYY-MM-DD 逐字复核：...` |

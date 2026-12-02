@@ -446,9 +446,11 @@ sudo systemctl enable --now ai-policy-check.timer
 
 ## 本地专属监控（`monitor_scope: local`）
 
-有些站点在 GitHub runner 上**根本连不上**——不是反爬挑战，是连接层就失败。`trae` 就是典型：Cloudflare 拒绝数据中心 IP，`describe_shell()` 显示"实际拿到：空文档"（Chromium 没拿到任何响应 HTML），而同一 URL 在本地（中国 IP）可正常抓到 1.2 万字符正文。
+有些站点在 GitHub runner 上**根本连不上**——不是反爬挑战，是连接层就失败（`describe_shell()` 显示"实际拿到：空文档"，Chromium 没拿到任何响应 HTML）。这类目标用 `targets.<key>.monitor_scope: "local"` 标记，表示**只能在本地跑，以本地结果为准**。
 
-这类目标用 `targets.<key>.monitor_scope: "local"` 标记，表示**只能在本地跑，以本地结果为准**：
+**当前仓库没有任何在用 local 目标**（`local_only_targets=0`，47 款产品的 70 个目标全部在 CI 监控）。曾经 `trae` 的个人版入口 `www.trae.cn/privacy-policy` 对美国 runner 返回 403，被标为 local；实测那是字节自有 CDN 拒绝数据中心 IP（响应无 `cf-ray`，并非 Cloudflare 挑战页），且该 URL 会 302 重定向至 `docs.trae.cn/ide_privacy-policy`——后者在 runner 上 `requests` 即可抓到完整正文。2026-12-02 已换源并取消 local 标记，回归 CI。**这是备用机制**：若将来遇到连接层失败，先排查能否换到静态可读的等价入口，再考虑 local。
+
+配置示例（仅示意，当前无在用目标）：
 
 ```json
 "targets": {
@@ -472,8 +474,8 @@ sudo systemctl enable --now ai-policy-check.timer
 # 本地跑全部本地专属目标，并自动 commit 结果（不 push）
 ./scripts/local_monitor.sh
 
-# 只跑一个目标
-./scripts/local_monitor.sh --only trae:main --timeout 60
+# 只跑一个目标（换为实际的 pid:key）
+./scripts/local_monitor.sh --only <pid>:<key> --timeout 60
 ```
 
 `local_monitor.sh` 只暂存并用路径限定提交四个监控产物（`update_status.json`、`monitor_health.json`、`pending_verification.json`、`snapshots/`），不会夹带其他已暂存改动；**push 留给你手动确认**——`git push origin main` 会触发 CI、GitHub Pages 与 ESA Pages 线上部署。
@@ -490,9 +492,10 @@ sudo systemctl enable --now ai-policy-check.timer
 
 ### 什么时候该用这个机制
 
-- ✅ 连接层失败：CI 环境根本连不上（Cloudflare 拒绝数据中心 IP、境内/境外网络隔离）
-- ✅ 站点对渲染环境敏感：CI 上需要额外前置条件（特定 cookie、代理、特定地区）
+- ✅ 连接层失败：CI 环境根本连不上，且**没有等价的可读入口可换源**（Cloudflare 拒绝数据中心 IP、境内/境外网络隔离等）
+- ✅ 站点对渲染环境敏感：CI 上需要额外前置条件（如特定 cookie；注意脚本只支持 `OPENAI_CF_CLEARANCE` 且 cookie 域名硬编码为 `.openai.com`，无通用代理配置）
 - ❌ 不要用来掩盖"CI 抓不到但本地能抓到"以外的问题——比如静态 HTML 是空壳、选择器没配好，那些属于抓取配置问题，应先修配置
+- ❌ 403 但响应无 `cf-ray` 时，多半是源站/自有 CDN 拒绝数据中心 IP，`browser` 也拿不到正文；优先找 302 重定向目标或静态等价页换源（trae 案例），换源成功就不要用 local
 
 
 ```
@@ -567,9 +570,11 @@ SPA 文档站常把正文**分批注入**。用固定等待（原来 `wait_for_t
 
 #### 但环境差异导致的失败无法靠配置消除
 
-`trae` 在 CI（GitHub 美国 runner）上连续多轮抓取失败，`describe_shell()` 显示**实际拿到：空文档**——Chromium 根本没拿到响应 HTML，属连接层失败而非渲染问题（Cloudflare 对数据中心 IP 的常见行为）。同一目标在本地（中国 IP）可正常抓到 12272 字符正文。
+连接层失败（`describe_shell()` 显示**实际拿到：空文档**，Chromium 根本没拿到响应 HTML）不是渲染问题，`content_selector` / `wait_for_selector` / 超时都只影响渲染，改这些配置无效。
 
-这类情况**不要试图用配置修**：`content_selector` / `wait_for_selector` / 超时都只影响渲染，而连接根本没建立。`degraded` 语义在这里的价值是——快照仍然有效、页面继续展示上次正文、站点恢复可达后监控自愈。真要根治只能换源（找静态可读的等价页面）或申请 Cloudflare 放行。
+**先判断 403 的来源**：响应头有 `cf-ray` 才是 Cloudflare 挑战；无 `cf-ray` 的 403 多半是源站或自有 CDN 拒绝数据中心 IP，`browser` 同样拿不到正文。真实案例：`trae` 原入口 `www.trae.cn/privacy-policy` 在美国 runner 上返回 403（字节自有 CDN，无 `cf-ray`），但会 302 重定向到 `docs.trae.cn/ide_privacy-policy`——2026-12-02 换源到该地址后 CI 直接 `requests` 200、正文 14077 字符，随即取消 local 标记回归 CI。
+
+**处置顺序**：找 302 重定向目标或静态等价入口换源 → 无等价页且确属连接层失败才用 `monitor_scope: "local"`。`degraded` 语义的价值是——修配置期间快照仍有效、页面继续展示上次正文、站点恢复可达后监控自愈。
 
 ### 不要给构建产物 class 配 content_selector
 

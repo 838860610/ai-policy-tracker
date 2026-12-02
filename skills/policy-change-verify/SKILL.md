@@ -43,11 +43,11 @@ agent 调用本 skill 时，读取监控检测结果（`update_status.json` / �
 对每个（产品, 目标）运行本 skill 附带的脚本（**从仓库根目录运行**）：
 ```bash
 # 一次列出所有被标记项（推荐先看这个）
-python3 skills/policy-change-verify/scripts/policy_verify.py --list
+.venv/bin/python skills/policy-change-verify/scripts/policy_verify.py --list
 # 查看单个产品的某个目标
-python3 skills/policy-change-verify/scripts/policy_verify.py <product_id> [main|toc|tob|source_*]
+.venv/bin/python skills/policy-change-verify/scripts/policy_verify.py <product_id> [main|toc|tob|source_*]
 # 查看单个产品的全部目标
-python3 skills/policy-change-verify/scripts/policy_verify.py <product_id> --all-targets
+.venv/bin/python skills/policy-change-verify/scripts/policy_verify.py <product_id> --all-targets
 ```
 脚本输出：目标 URL、旧快照来源（`prev.txt` / `dated:YYYY-MM-DD` / `git:<sha>`）、
 旧→新 unified diff（超长截断）、以及该产品当前的 `site/data/policies/{id}.json` 全文。
@@ -90,10 +90,15 @@ python3 skills/policy-change-verify/scripts/policy_verify.py <product_id> --all-
    `main` → `targets.main`；`toc`/`tob` → `versions.toc`/`versions.tob`；`source_*` → `sources[]` 那个条目。
    正文在非标准容器时加 `content_selector`，页面需 JS 渲染时设 `fetch_method: "browser"`
    （必要时加 `wait_for_selector`）。四个载体优先级为 目标级 > 产品级 > 全局默认。
-  3. 再跑 `--only <pid>:<key>`，确认 `health` 回到 `ok` / `initialized`、
+  3. 403 先看响应头有无 `cf-ray`：有则是 Cloudflare 挑战，可换 `browser`；
+     无 `cf-ray` 的 403 多半是源站/自有 CDN 拒绝数据中心 IP，`browser` 也拿不到正文，
+     **优先找 302 重定向目标或静态等价入口换源**（trae 于 2026-12-02 换源案例），
+     改 `policy_url` 会按设计触发 `changed`，确认新来源后 `--resolve`；无等价页才考虑
+     `monitor_scope: "local"`（当前仓库 0 个在用 local 目标）。
+  4. 再跑 `--only <pid>:<key>`，确认 `health` 回到 `ok` / `initialized`、
      `site/generated/monitor_health.json` 里对应条目消失。
 - 某项已核实并更新数据后，运行
-   `python3 skills/policy-change-verify/scripts/policy_verify.py --resolve <product_id> [target]`
+   `.venv/bin/python skills/policy-change-verify/scripts/policy_verify.py --resolve <product_id> [target]`
    同时清除待核实队列和页面告警（这是检测→核实跨轮持久交接的收尾）。
    **收尾前自查**：若本次为实质性变更，`timeline` 必须已有对应条目（见步骤 4），
    否则 `--resolve` 之后队列清空、diff 只留在 CHANGELOG，变更叙事就断了。

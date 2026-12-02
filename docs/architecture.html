@@ -385,7 +385,7 @@
       title: 'monitor.yml 政策更新监控（每周一 09:00 北京时间）',
       desc: 'cron "0 1 * * 1"（UTC 01:00 = 北京 09:00），也支持 Actions 页面手动触发。按 policies/{id}.json 展开全部监控目标（pid:key）：main 主监控页、toc 个人版条款、tob 企业版条款、sources[] 补充来源。配置优先级：目标级 > 产品级 > 全局默认。',
       files: ['.github/workflows/monitor.yml', 'scripts/check_updates.py'],
-      cmds: ['gh workflow run "政策更新监控" --ref main   # 手动触发\npython scripts/check_updates.py --scope ci --delay 0.5 --timeout 20 --fail-on-error'],
+      cmds: ['gh workflow run "政策更新监控" --ref main   # 手动触发\n.venv/bin/python scripts/check_updates.py --scope ci --delay 0.5 --timeout 20 --fail-on-error'],
       notes: ['--scope ci 跳过 monitor_scope=local 的目标，沿用上次结果并加 skipped_this_run；页面将其计为本地监控责任，不算监控异常',
               'timeout-minutes: 45——70 个监控目标、部分站点需无头浏览器渲染，留足余量',
               '抓取失败只把 job 标红提醒，状态与快照已照常提交，Pages 也会照常发布']
@@ -476,7 +476,7 @@
     'br-health': {
       stage: '02 · 监控线 · 四路分流',
       title: 'health 异常 → 健康队列（修抓取，不当变更）',
-      desc: '网络超时、空壳页、被拦截等抓取层问题进 monitor_health.json，附 last_good_at / consecutive_runs 与 next_action 提示。修复顺序：看 diff 是不是噪声 → 加长超时单点重试 → 配 content_selector / fetch_method → 仍不通转 monitor_scope=local。',
+      desc: '网络超时、空壳页、被拦截等抓取层问题进 monitor_health.json，附 last_good_at / consecutive_runs 与 next_action 提示。修复顺序：看 diff 是不是噪声 → 加长超时单点重试 → 配 content_selector / fetch_method → 403 无 cf-ray 先排查换源 → 最后才考虑 monitor_scope=local（当前 0 个目标）。',
       files: ['site/generated/monitor_health.json', 'site/docs/update-monitoring.md'],
       cmds: ['.venv/bin/python scripts/check_updates.py --only <pid>:<key> --timeout 60'],
       notes: ['队列每轮由状态完全重建：目标恢复正常或下线监控后条目自动消失，无需手工清理',
@@ -493,13 +493,14 @@
               '收到 304 但本地无有效基线 → 拒绝接受条件响应，标 suspicious，防基线缺失时假"未变化"']
     },
     'local-mon': {
-      stage: '02 · 监控线 · 四路分流',
-      title: 'monitor_scope=local → 本地专属监控',
-      desc: 'GitHub runner 连不上的站点（trae：Cloudflare 拒绝数据中心 IP，describe_shell 显示"实际拿到：空文档"）标记 monitor_scope: "local"，由本地跑并以本地结果为准。脚本自动提交但不 push——push 与否由人决定，push 到 main 会触发 CI 与 GitHub Pages / ESA Pages 线上部署。',
+      stage: '02 · 监控线 · 四路分流（备用机制）',
+      title: 'monitor_scope=local → 本地专属监控（当前 0 个目标）',
+      desc: 'GitHub runner 连接层连不上、且找不到等价可读入口的站点，才标记 monitor_scope: "local"，由本地跑并以本地结果为准。脚本自动提交但不 push——push 与否由人决定，push 到 main 会触发 CI 与线上部署。当前仓库无在用 local 目标：原 trae:main 因入口 www.trae.cn 对美国 runner 返回 403（字节自有 CDN，无 cf-ray，非 Cloudflare 挑战页），2026-12-02 已换源到 docs.trae.cn/ide_privacy-policy 回归 CI。遇连接层失败应先排查能否换源，再考虑 local。',
       files: ['scripts/local_monitor.sh'],
-      cmds: ['./scripts/local_monitor.sh                    # 跑全部 local 目标，自动 commit 不 push\n./scripts/local_monitor.sh --only trae:main   # 只跑一个\ngit push origin main                          # 想让首页更新再手动推'],
+      cmds: ['./scripts/local_monitor.sh                     # 跑全部 local 目标，自动 commit 不 push\n./scripts/local_monitor.sh --only <pid>:<key>  # 只跑一个（当前无在用 local 目标）\ngit push origin main                           # 想让首页更新再手动推'],
       notes: ['CI 侧沿用 local 目标结果并加 skipped_this_run；本地 --scope local 沿用非 local 目标且不重置 checked 标记，只更新 last_local_run，任何方向都不能清空 targets 或 pending',
-              'local_monitor.sh 只暂存并用 git commit -- 路径限定四个监控产物，不会夹带其他已暂存改动']
+              'local_monitor.sh 只暂存并用 git commit -- 路径限定四个监控产物，不会夹带其他已暂存改动',
+              '403 无 cf-ray 通常不是 Cloudflare 挑战，而是源站/CDN 拒绝数据中心 IP；browser 也拿不到正文，优先换源']
     },
 
     /* ---------- 03 校验线 ---------- */

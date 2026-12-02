@@ -106,7 +106,7 @@
 - `content_selector`：CSS 选择器，正文不在 `<main>`/`<article>` 内时指定；命中多个时自动取文本最长的
 - `wait_for_selector`：browser 抓取时等该节点出现视为已渲染
 - `min_body_chars`：该目标正文下限（默认 500）
-- `monitor_scope`：`ci`（默认）/ `local`（仅本地跑，见下）
+- `monitor_scope`：`ci`（默认）/ `local`（仅本地跑，见下；**当前无在用 local 目标**，仅作备用机制）
 
 默认使用 `requests`；**仅配置为 `browser` 的目标**才启用 Playwright，不会在请求失败时
 自动兜底。提取、去噪与渲染策略只能降低漏抓 / 误报概率，**不承诺零漏报**。
@@ -119,13 +119,15 @@
 
 ## 5. 本地专属监控（`monitor_scope: local`）
 
-有些站点 GitHub runner **根本连不上**（`trae`：Cloudflare 拒绝数据中心 IP，
-`describe_shell()` 显示"实际拿到：空文档"）。这类目标标记 `monitor_scope: "local"`，
-由本地跑、以本地结果为准：
+有些站点 GitHub runner **连接层根本连不上**（`describe_shell()` 显示"实际拿到：空文档"），
+且找不到静态可读的等价入口时，可标记 `monitor_scope: "local"`，由本地跑、以本地结果为准。
+**当前无在用 local 目标**：原 `trae:main` 曾因入口 `www.trae.cn/privacy-policy` 对美国 runner
+返回 403 而标 local，2026-12-02 换源到 `docs.trae.cn/ide_privacy-policy` 后已取消 local 回归 CI；
+那段 403 来自字节自有 CDN（无 `cf-ray`、非 Cloudflare 挑战页）。local 机制作为备用保留。
 
 ```bash
 ./scripts/local_monitor.sh                    # 跑全部 local 目标，自动 commit 不 push
-./scripts/local_monitor.sh --only trae:main   # 只跑一个
+./scripts/local_monitor.sh --only <pid>:<key> # 只跑一个（如将来出现 local 目标）
 git push origin main                          # 想让首页更新再手动推（触发 CI 与线上部署）
 ```
 
@@ -196,12 +198,16 @@ main，生成/复验后不再 rebase；若同步后又有新推送导致 push �
    只有协议条款文字本身变化才是政策变更。
 3. **加长超时试跑**：`--only <pid>:<key> --timeout 60` 排除网络抖动。
 4. **配抓取配置**：正文在非标准容器 → `content_selector`；JS 渲染 → `fetch_method: "browser"`
-   （可加 `wait_for_selector`）；403/429 → 换 `browser`。
-5. **CI 连不上但本地能抓** → `monitor_scope: "local"`（见第 5 节）。
+   （可加 `wait_for_selector`）；403/429 → 先判断来源：有 `cf-ray` 多为 Cloudflare 挑战，可换 `browser`；
+   **无 `cf-ray` 的 403 多半是源站/CDN 拒绝数据中心 IP**，browser 也拿不到正文，优先换源。
+5. **连接层失败且换源无等价页** → 才考虑 `monitor_scope: "local"`（见第 5 节）。
+   trae 于 2026-12-02 换源到 302 重定向目标 `docs.trae.cn/ide_privacy-policy` 后已取消 local，回归 CI。
 6. 改完配置**第一轮可能报 `changed`**（旧 baseline 是噪声/空壳），看 diff 确认后 `--resolve`；只有条款文字变化才改政策数据。
 
 正文过短时 `message` 会附上"实际拿到：标题《…》页面首段「…」"，据此区分
 Cloudflare 挑战页 / 登录墙 / 404 / 纯空壳 / 空文档（空文档 = 连接层失败）。
+**注意**：空文档/403 不一定来自 Cloudflare——字节等自有 CDN 也会拒绝数据中心 IP，
+判据是响应头有无 `cf-ray`，不要默认套用 Cloudflare 处置。
 
 ---
 
