@@ -1,6 +1,6 @@
 TRAE 概览
+重磅升级：TraeCode 与 TraeWork 已融合为全新的 TRAE
 重要通知：TRAE 账号体系融合升级
-重磅更新：TraeCode 与 TraeWork 已融合为全新的 TRAE
 入门
 教程 & 最佳实践
 AI 编程核心
