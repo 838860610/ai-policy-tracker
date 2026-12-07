@@ -283,9 +283,9 @@ Gemini 应用
 ，Gemini 仍然内置在 Google 应用中。
 iOS 版
 Gemini 应用
-。
+，包括 Apple CarPlay 中的 Gemini。
 MacOS 版 Gemini 应用。
-Windows 版 Gemini 应用
+Windows 版 Gemini 应用。
 Google 信息应用中的 Gemini（在
 特定国家/地区
 提供）。
@@ -295,12 +295,13 @@ Google 预装
 Google TV 中的 Gemini（在
 已更新到全新 Gemini 体验的设备
 上）。
-Navigation 中的 Gemini。
+导航模式中的 Gemini。
 Chrome 中的 Gemini
 功能。
-详细了解其可用情况
+详细了解支持范围
 。
-Android XR 上的 Gemini。
+Android XR 中的 Gemini
+。
 “Gemini 应用”有时也称为“Gemini”。如果通过工作/学校 Google 账号使用 Gemini 应用，则可能适用不同的数据处理条款。
 详情请参阅“Google Workspace 隐私信息中心：生成式 AI”一文。
 我该如何要求 Gemini 应用不处理我的数据，或要求更正 Gemini 应用回答中不准确的数据？
@@ -628,7 +629,7 @@ Android 设备上的 Gemini 移动应用
 iPhone 或 iPad 上的 Gemini 移动应用
 WearOS 设备上的手表版 Gemini
 Chrome 中的 Gemini
-Google 预装
+Google 预装服务中的 Gemini
 即使上述精确位置信息设置处于关闭状态，Gemini 仍可能会从 Android Auto 等其他 Google 服务接收你的精确位置数据，以便响应你的请求。
 了解如何在 Android Auto 中关闭精确位置信息设置
 。
