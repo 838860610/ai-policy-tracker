@@ -11,6 +11,7 @@
 
 ### Fixed
 
+- **部署偶发失败自动重试**：`actions/upload-pages-artifact` 上传成功后，Actions 产物后端（Twirp results service）可能尚未列出该产物，约 0.4 秒后查询的 `actions/deploy-pages` 拿到 0 条并报 `No artifacts named "github-pages" were found`——2026-11-28、2026-12-07 各失败一次，手动重跑即成功，非配置问题（同一份配置其余部署均正常）。`deploy.yml` 部署步骤改为首次 `continue-on-error: true`、失败则等 20 秒后自动重试一次，`environment.url` 回退到重试步骤的 `page_url`；补回归测试锁定"两次 deploy-pages + 仅首次失败时重试"
 - **trae 换源并回归 CI 监控**：原入口 `www.trae.cn/privacy-policy` 在美国 GitHub runner 出口 IP 返回 403——实测为字节自有 CDN 拒绝数据中心 IP（无 `cf-ray`，非 Cloudflare 挑战页），`browser` 同样拿到空文档；该 URL 会 302 重定向至 `https://docs.trae.cn/ide_privacy-policy`，后者在 runner 上 `requests` 即可抓到 14077 字符完整正文。将 `policy_url` 与 `versions.toc.policy_link` 同步改为新地址，`targets.main` 删除 `monitor_scope: local`，`local_only_targets` 由 1 归零；换源触发的 `changed` 经 diff 核实（旧基线为 08/18 版、实质条款已在 11-28 入库）后 `--resolve` 收尾
 - **Gemini 智能体代拨条款核实入库**：2026-12-02 监控发现 `gemini:toc` 实质变更——适用范围由符合条件的 Pixel 设备扩至 Web/移动应用、Google 虚拟号码代拨时通话录音存服务器、代拨费用用户承担、转写内容用途扩展；`other_uses`/`data_retention` 补充，新增 4 条逐字引文，timeline 追加 2026-11-19 条目后 `--resolve`
 - **全项目文档与代码同步**：README（中/英）、CONTRIBUTING、AGENTS.md、`docs/architecture.*`、对外文档 `site/docs/*`、技能文档与交接用流程图统一更新——去掉"trae 由 Cloudflare 拦截、只能本地监控"的过时表述，说明 local 为备用机制（当前 0 个在用目标），并补上"403 无 `cf-ray` 时优先换源"的处置顺序；产品数 48→47、回归测试数不再硬编码
