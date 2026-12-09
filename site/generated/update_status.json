@@ -8,7 +8,7 @@
     "local_targets_skipped": 0,
     "total_products": 47,
     "total_targets": 70,
-    "changed": 5,
+    "changed": 0,
     "failed": 0,
     "failed_targets": 0,
     "suspicious": 0,
@@ -156,68 +156,71 @@
     },
     "codebuddy": {
       "name": "CodeBuddy（AI 编程助手）",
-      "status": "changed",
+      "status": "ok",
       "health": "ok",
       "health_issues": 0,
       "url": "https://privacy.qq.com/document/preview/284d799a07164d09bfc7cedd0ec3e089",
-      "message": "⚠️ 政策可能已更新，待核实（主监控页）",
+      "message": "内容未变化（本次核实后已确认）",
       "last_checked": "2026-12-07T17:29:56.957885+08:00",
       "targets": {
         "main": {
           "url": "https://privacy.qq.com/document/preview/284d799a07164d09bfc7cedd0ec3e089",
           "hash_scheme": "text-v6-bs4",
           "last_checked": "2026-12-07T17:29:56.957860+08:00",
-          "last_changed_date": "2026-12-07T17:29:56.909077+08:00",
+          "last_changed_date": null,
           "last_good_at": "2026-12-07T17:29:56.909077+08:00",
           "health": "ok",
           "monitor_scope": "ci",
           "current_hash": "4c3a46b9e0a7362c0129a7f358f96d2a0af3a067acd2b37fead8503deb2f584b",
-          "status": "changed",
-          "message": "⚠️ 政策可能已更新，待核实",
+          "status": "ok",
+          "message": "已人工核实（policy_verify --resolve）",
           "fetch_method": "browser",
           "content_etag": null,
-          "content_last_modified": null
+          "content_last_modified": null,
+          "resolved_at": "2026-12-09T09:52:41.375824"
         }
       }
     },
     "doubao": {
       "name": "豆包",
-      "status": "changed",
+      "status": "ok",
       "health": "ok",
       "health_issues": 0,
       "url": "https://www.doubao.com/legal/terms",
-      "message": "⚠️ 政策可能已更新，待核实（主监控页、企业版条款）",
+      "message": "内容未变化（本次核实后已确认）",
       "last_checked": "2026-12-07T17:30:01.910963+08:00",
       "targets": {
         "main": {
           "url": "https://www.doubao.com/legal/terms",
           "hash_scheme": "text-v6-bs4",
           "last_checked": "2026-12-07T17:29:58.541741+08:00",
-          "last_changed_date": "2026-12-07T17:29:57.458742+08:00",
+          "last_changed_date": null,
           "last_good_at": "2026-12-07T17:29:57.458742+08:00",
           "health": "ok",
           "monitor_scope": "ci",
           "current_hash": "0413efc9710a91fabaa7b4df54ee15f1735fe5b6e991adf531022baded22b4e9",
-          "status": "changed",
-          "message": "⚠️ 政策可能已更新，待核实",
+          "status": "ok",
+          "message": "已人工核实（policy_verify --resolve）",
           "fetch_method": "requests",
           "content_etag": "W/\"30db636d0ae2f65c9e6fd881635e088b\"",
-          "content_last_modified": "Mon, 07 Dec 2026 07:51:42 GMT"
+          "content_last_modified": "Mon, 07 Dec 2026 07:51:42 GMT",
+          "resolved_at": "2026-12-09T09:52:41.601804"
         },
         "tob": {
           "url": "https://www.doubao.com/legal/privacy",
           "hash_scheme": "text-v6-bs4",
           "last_checked": "2026-12-07T17:29:59.554607+08:00",
-          "last_changed_date": "2026-12-07T17:29:59.043319+08:00",
+          "last_changed_date": null,
           "last_good_at": "2026-12-07T17:29:59.043319+08:00",
           "health": "ok",
           "monitor_scope": "ci",
           "current_hash": "f85711025a9f2a9a82dce758038dc52e89f3ebf8f34e3efd7dd9f9d61fa4af71",
-          "status": "changed",
-          "message": "⚠️ 政策可能已更新，待核实",
+          "status": "ok",
+          "message": "已人工核实（policy_verify --resolve）",
           "fetch_method": "requests",
           "content_etag": "W/\"1c6dcbf470278d2b0e513f352c963265\"",
-          "content_last_modified": "Fri, 04 Dec 2026 11:47:55 GMT"
+          "content_last_modified": "Fri, 04 Dec 2026 11:47:55 GMT",
+          "resolved_at": "2026-12-09T09:52:41.838465"
         },
         "source_training_faq": {
           "url": "https://doubao.com/legal/model_training_faq",
@@ -264,27 +267,28 @@
     },
     "trae": {
       "name": "Trae（AI IDE）",
-      "status": "changed",
+      "status": "ok",
       "health": "ok",
       "health_issues": 0,
       "url": "https://docs.trae.cn/ide_privacy-policy",
-      "message": "⚠️ 政策可能已更新，待核实（主监控页）",
+      "message": "内容未变化（本次核实后已确认）",
       "last_checked": "2026-12-07T17:31:05.883259+08:00",
       "targets": {
         "main": {
           "url": "https://docs.trae.cn/ide_privacy-policy",
           "hash_scheme": "text-v6-bs4",
           "last_checked": "2026-12-07T17:30:59.492512+08:00",
-          "last_changed_date": "2026-12-07T17:30:59.402035+08:00",
+          "last_changed_date": null,
           "last_good_at": "2026-12-07T17:30:59.402035+08:00",
           "health": "ok",
           "monitor_scope": "ci",
           "current_hash": "46fab733324e3dca86099cf1b514ca0cb0b607a533e20b37364212931672ce4e",
-          "status": "changed",
-          "message": "⚠️ 政策可能已更新，待核实",
+          "status": "ok",
+          "message": "已人工核实（policy_verify --resolve）",
           "fetch_method": "browser",
           "content_etag": null,
-          "content_last_modified": null
+          "content_last_modified": null,
+          "resolved_at": "2026-12-09T09:52:42.718937"
         },
         "tob": {
           "url": "https://docs.trae.cn/enterprise_privacy-policy-for-trae-enterprise",
@@ -305,27 +309,28 @@
     },
     "jimeng": {
       "name": "即梦 AI（Dreamina）",
-      "status": "changed",
+      "status": "ok",
       "health": "ok",
       "health_issues": 0,
       "url": "https://lf9-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/vco/17620dba-f821-4a18-85f9-b8b11f73304a.html",
-      "message": "⚠️ 政策可能已更新，待核实（主监控页）",
+      "message": "内容未变化（本次核实后已确认）",
       "last_checked": "2026-12-07T17:31:09.991948+08:00",
       "targets": {
         "main": {
           "url": "https://lf9-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/vco/17620dba-f821-4a18-85f9-b8b11f73304a.html",
           "hash_scheme": "text-v6-bs4",
           "last_checked": "2026-12-07T17:31:08.386670+08:00",
-          "last_changed_date": "2026-12-07T17:31:06.384034+08:00",
+          "last_changed_date": null,
           "last_good_at": "2026-12-07T17:31:06.384034+08:00",
           "health": "ok",
           "monitor_scope": "ci",
           "current_hash": "26350ef4e58c98ab2b9fb618635dfed09a49e2d682ee19227ec877873ea9b42c",
-          "status": "changed",
-          "message": "⚠️ 政策可能已更新，待核实",
+          "status": "ok",
+          "message": "已人工核实（policy_verify --resolve）",
           "fetch_method": "requests",
           "content_etag": "W/\"f65ec900dd8711904b1f384e22f51511\"",
-          "content_last_modified": "Thu, 03 Dec 2026 14:13:02 GMT"
+          "content_last_modified": "Thu, 03 Dec 2026 14:13:02 GMT",
+          "resolved_at": "2026-12-09T09:52:42.444718"
         },
         "tob": {
           "url": "https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/dreamina/b966ce40-d931-4397-8def-38fe5d03c729.html",
@@ -644,11 +649,11 @@
     },
     "gemini": {
       "name": "Gemini",
-      "status": "changed",
+      "status": "ok",
       "health": "ok",
       "health_issues": 0,
       "url": "https://policies.google.com/terms?gl=US&hl=zh-CN",
-      "message": "⚠️ 政策可能已更新，待核实（个人版条款）",
+      "message": "内容未变化（本次核实后已确认）",
       "last_checked": "2026-12-07T17:35:07.995795+08:00",
       "targets": {
         "main": {
@@ -670,16 +675,17 @@
           "url": "https://support.google.com/gemini/answer/13594961?hl=zh-CN&gl=US",
           "hash_scheme": "text-v6-bs4",
           "last_checked": "2026-12-07T17:35:02.088238+08:00",
-          "last_changed_date": "2026-12-07T17:35:02.027313+08:00",
+          "last_changed_date": null,
           "last_good_at": "2026-12-07T17:35:02.027313+08:00",
           "health": "ok",
           "monitor_scope": "ci",
           "current_hash": "b7588217aba5a41677b41d6122b2be024a7d140a908b5b34c57e89a55759a678",
-          "status": "changed",
-          "message": "⚠️ 政策可能已更新，待核实",
+          "status": "ok",
+          "message": "已人工核实（policy_verify --resolve）",
           "fetch_method": "browser",
           "content_etag": null,
-          "content_last_modified": null
+          "content_last_modified": null,
+          "resolved_at": "2026-12-09T09:52:42.164353"
         },
         "tob": {
           "url": "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub",
