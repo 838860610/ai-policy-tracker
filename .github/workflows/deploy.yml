@@ -38,7 +38,8 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages # 不存在时 GitHub 会自动创建
-      url: ${{ steps.deployment.outputs.page_url }}
+      # 首次尝试失败时 page_url 由重试步骤产出，两个输出取先非空的那个
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     permissions:
       contents: read
       pages: write # 部署到 GitHub Pages
@@ -73,5 +74,19 @@ jobs:
           path: site/
           include-hidden-files: true
 
+      # 产物刚上传完，Actions 产物后端（Twirp results service）可能还没把它列出来，
+      # 紧接着查询的 deploy-pages 会拿到 0 条并报
+      # "No artifacts named github-pages were found"（2026-11-28、2026-12-07 各一次，
+      # 手动重跑即成功；同一份配置其余部署均正常）。首次尝试允许失败，等后端同步后重试一次。
       - id: deployment
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+
+      - name: 等待产物元数据同步
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 20
+
+      - name: 重试部署到 GitHub Pages
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v5

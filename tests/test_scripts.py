@@ -2705,6 +2705,29 @@ class TestSiteConsistency(unittest.TestCase):
         # 数据校验失败仍不能部署
         self.assertIn("github.event.workflow_run.conclusion == 'success'", deploy)
 
+    def test_deploy_retries_when_artifact_listing_lags(self):
+        """回归：upload-pages-artifact 上传成功后，Actions 产物后端（Twirp results
+        service）可能尚未列出该产物，紧随其后查询的 deploy-pages 会拿到 0 条并报
+        "No artifacts named github-pages were found"（2026-11-28、2026-12-07 各一次，
+        手动重跑即成功）。部署必须允许首次失败后自动重试，否则整轮部署失败、
+        线上数据停留在上一轮监控结果。"""
+        with open(os.path.join(BASE_DIR, ".github", "workflows", "deploy.yml"),
+                  encoding="utf-8") as f:
+            deploy = f.read()
+        self.assertEqual(deploy.count("uses: actions/deploy-pages@v5"), 2,
+                         "deploy.yml 应有首次部署 + 重试两次 deploy-pages")
+        first_pos = deploy.index("- id: deployment\n")
+        retry_pos = deploy.index("id: deployment_retry")
+        self.assertLess(first_pos, retry_pos, "重试步骤必须排在首次部署之后")
+        # 首次部署不 continue-on-error 的话，步骤失败会直接终止 job，重试永远不会执行
+        self.assertIn("continue-on-error: true", deploy[first_pos:retry_pos],
+                      "首次部署必须 continue-on-error: true 才能走到重试步骤")
+        self.assertIn("if: steps.deployment.outcome == 'failure'", deploy,
+                      "重试必须只在首次部署失败时执行（用 outcome 而非 conclusion）")
+        # 首次失败时 page_url 为空，环境 URL 要能回退到重试步骤的输出
+        self.assertIn("steps.deployment_retry.outputs.page_url", deploy,
+                      "environment.url 必须能回退到重试步骤的 page_url")
+
     def test_bundle_is_slim_and_complete(self):
         """bundle 只服务首页，不应携带长条款原文；但产品数必须与索引一致。"""
         with open(os.path.join(BASE_DIR, "site", "generated", "bundle.json"), encoding="utf-8") as f:
