@@ -2,7 +2,6 @@ Updated: 2025年12月1日
 OpenAI 服务协议
 下载 PDF
 （在新窗口中打开）
-查看之前的商业条款
 生效日期：2026 年 1 月 1 日
 本 OpenAI 服务协议仅适用于企业及开发者客户使用 OpenAI API、ChatGPT Enterprise、ChatGPT Business、ChatGPT for Clinicians 及其他配套服务；除非上文另行说明，否则不适用于普通个人消费者使用的 OpenAI 服务。
 本 OpenAI 服务协议（下称“

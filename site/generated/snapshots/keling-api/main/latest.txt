@@ -1,5 +1,5 @@
 Kling AI API Guides Protocols Paid Service
-Kling 4.0 系列，视频与图片创作全能之选
+Kling 4.5 Preview API 正式发布！
 查看详情
 前往购买
 控制台
