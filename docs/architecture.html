@@ -387,7 +387,7 @@
       files: ['.github/workflows/monitor.yml', 'scripts/check_updates.py'],
       cmds: ['gh workflow run "政策更新监控" --ref main   # 手动触发\n.venv/bin/python scripts/check_updates.py --scope ci --delay 0.5 --timeout 20 --fail-on-error'],
       notes: ['--scope ci 跳过 monitor_scope=local 的目标，沿用上次结果并加 skipped_this_run；页面将其计为本地监控责任，不算监控异常',
-              'timeout-minutes: 45——70 个监控目标、部分站点需无头浏览器渲染，留足余量',
+              'timeout-minutes: 45——71 个监控目标、部分站点需无头浏览器渲染，留足余量',
               '抓取失败只把 job 标红提醒，状态与快照已照常提交，Pages 也会照常发布']
     },
     'mon-fetch': {

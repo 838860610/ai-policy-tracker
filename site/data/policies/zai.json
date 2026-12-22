@@ -4,76 +4,89 @@
   "company": "智谱AI",
   "region": "全球",
   "icon": "🌐",
-  "description": "智谱全球版 AI 助手与 API 平台（GLM 系列，主体 JINGSHENG HENGXING TECHNOLOGY PTE.LTD，新加坡）。条款已定位核实：chat.z.ai/legal-agreement/terms-of-service（2026-04-14 更新）+ 隐私政策（docs.z.ai，2025-09-29 更新）。个人版明示授权将用户内容用于'开发和改进机器学习与人工智能技术'；API 企业版明示'除非明确同意，不将内容用于开发或改进服务'",
+  "description": "智谱全球版 AI 助手与 API 平台（GLM 系列，主体 JINGSHENG HENGXING TECHNOLOGY PTE.LTD，新加坡）。条款已定位核实：docs.z.ai/legal-agreement/terms-of-use（2026-12-05 更新）+ docs.z.ai/legal-agreement/privacy-policy（2026-12-05 更新）。Consumer Services 明示可去标识化后将输入/回答/文件及使用信息用于改进功能与训练优化模型，可随时在设置中退出或邮件 user_feedback@z.ai；Business Services/API 明示不训练（仅防滥用、安全、反馈排障等例外）",
   "product_url": "https://z.ai/",
-  "policy_url": "https://chat.z.ai/legal-agreement/terms-of-service",
+  "policy_url": "https://docs.z.ai/legal-agreement/terms-of-use",
   "toc_note": null,
   "tob_note": null,
-  "last_verified": "2026-08-30",
+  "last_verified": "2026-12-22",
   "versions": {
     "toc": {
       "label": "个人版",
       "used_for_training": true,
       "training_status": "default_on_opt_out",
-      "training_note": "条款 IV.3.a：个人用户明示授权将'不构成个人数据'的用户内容用于'开发和改进我们的机器学习与人工智能技术'（同意条款即授权，未载明退出机制）；隐私政策第3节：匿名化后用于'训练和改进我们的模型'且承诺不尝试再识别，另可从公开互联网获取公开信息训练模型（第2节）。处理与存储可在用户所在司法辖区之外（IV.3.a(ii)）",
-      "default_state": "默认开启（同意条款即授权；训练使用限'不构成个人数据'的用户内容，匿名化路径另见隐私政策）",
-      "opt_out": "未明示退出机制",
-      "opt_out_method": "条款仅载 'Contact us with any concerns about our use of User Content'（IV.5），无产品内开关或标准退出路径",
+      "training_note": "《Z.ai Terms of Use》与《Z.ai Privacy Policy》（均 2026-12-05 更新）：Consumer Services 可将输入、生成回答、读取/处理的文件及使用信息去标识化后用于改进产品功能与训练优化模型（隐私政策3.1.1），可随时通过 Z.ai 设置或邮件 user_feedback@z.ai 退出，退出不影响继续使用 Consumer Services；Terms IV.3.a 约定可处理非个人数据的用户内容用于开发改进机器学习与人工智能技术。Business Services/API 不适用消费者训练条款（IV.7、附加条款2.b/3.b）：仅防滥用、维护服务安全、改进安全机制、处理反馈排障等例外可训练；聚合/去标识化统计不属于用户内容",
+      "default_state": "默认开启（Consumer Services 去标识化后用于改进产品功能与训练优化模型）",
+      "opt_out": "设置开关",
+      "opt_out_method": "可在 Z.ai 设置中随时退出，或发送邮件至 user_feedback@z.ai；退出不影响继续使用 Consumer Services（隐私政策3.1.1）",
       "deidentified": true,
-      "data_retention": "未明确具体期限（'为提供服务所必需'，隐私政策第7节；删除单条对话后'立即从对话历史移除并从后端自动删除'——隐私政策第5节 Your Rights；原标注'账号存续期间'未见于原文，2026-08-30 修正）",
-      "copyright": "用户保留 Prompts 与 Outputs 的全部权利（IV.4），但授予公司及关联方无条件、不可撤销、非排他、免版税、可完全转让、可再许可、永久的全球许可，并可授权他人（IV.5）；另授予用户名与头像使用许可；放弃精神权利（IV.6，新加坡版权法/Berne 6bis）",
-      "other_uses": "公开互联网信息训练模型（隐私政策第2节）；公共分享功能下接收方可无限制使用内容（IV.3.c）；营销材料相关隐私/公开权放弃（IV.6）",
-      "risk_level": "red",
-      "criteria": {
-        "retention_clear_30": false,
-        "copyright_user": true
-      },
-      "key_clauses": [
-        "Service Improvement and Development. For individual users... You hereby explicitly authorize and consent to our: (i) utilization and storage of User Content that does not constitute personal data for the purpose of developing and improving our machine learning and artificial intelligence technologies.（Z.ai 条款 IV.3.a，2026-04-14 更新）",
-        "You grant us and our affiliates an unconditional, irrevocable, non-exclusive, royalty-free, fully transferable, sub-licensable, perpetual, worldwide license to access, use, host, modify, communicate, reproduce, adapt, create derivative works from, publish, perform, and distribute your User Content, and to authorize others to do so, in any format and on any platform.（Z.ai 条款 IV.5）",
-        "We may also aggregate or anonymize Personal Data in such a way that it no longer identifies you and use this data for the purposes mentioned above, such as analyzing how our Services are being utilized, enhancing and adding new features, and conducting research. We will keep and use the anonymized data in its de-identified form and will not attempt to re-identify it, unless required by law.（Z.ai 隐私政策，2025-09-29 更新；原引文为跨句拼合节选，2026-08-30 换为原文）",
-        "Where necessary for our legitimate interests and those of third parties and broader society, including in developing, improving, or promoting our Services, such as when we train and improve our models.（Z.ai 隐私政策，2025-09-29 更新；2026-08-30 复核逐字命中）",
-        "you retain all rights, title, and interest in the Prompts you submit and the Outputs generated specifically at your request.（Z.ai 条款 IV.4）"
-      ],
-      "policy_link": "https://chat.z.ai/legal-agreement/terms-of-service",
-      "last_verified": "2026-08-30"
-    },
-    "tob": {
-      "label": "企业版（API）",
-      "used_for_training": false,
-      "training_status": "default_off_opt_in",
-      "training_note": "条款 IV.7：企业与开发者使用 API 服务时'除非您明确同意，我们不会将您的用户内容用于开发或改进服务'（加入式 opt-in）；API 附加条款 3.b 同款且方括号强调；DPA 约定内容处理（附加条款 2.a）",
-      "default_state": "默认不用于开发/改进服务（加入式：需明确同意才参与）",
-      "opt_out": "无需退出（默认不使用）",
-      "opt_out_method": "保持默认即不参与；如需参与数据用于改进须明确同意",
-      "deidentified": false,
-      "data_retention": "API 内容不存储（隐私政策·API 数据处理附录 4(b)：'The Company do not store any of the content the Customer or its End Users provide or generate'，实时处理）；其他数据在条款终止后删除（4(c)）",
-      "copyright": "公司不主张对 Input 与 End User Content 的所有权（附加条款 3.a）；输出权利归用户（IV.4）；API 附加条款不授予公司对用户内容的知识产权（4.a）",
-      "other_uses": "提供服务、合规、执行政策与防止滥用所必需的使用（附加条款 3.b）；禁止用平台模型/提示词/生成内容开发训练外部或竞争模型（附加条款 1.f.xii；条款 III.4.f）",
+      "data_retention": "未明确具体期限（按数据量、类型、敏感度、用途及法律要求确定；删除单条对话后立即从对话历史移除并从后端自动删除）（隐私政策第7节/Your Rights，2026-12-05更新）",
+      "copyright": "用户保留 Prompts 与 Outputs 的全部权利（IV.4）；授予用户名与头像使用许可并可能向第三方披露身份（IV.5）；放弃营销材料事先审核权、隐私/公开权及精神权利（IV.6，新加坡版权法2021/Berne 6bis）",
+      "other_uses": "Consumer Services 输入、回答、读取/处理文件及使用信息用于改进产品功能与训练优化模型（去标识化；隐私政策3.1.1）；公开互联网信息训练模型（隐私政策2）；公共分享内容接收方可无限制使用（IV.3.c）；营销材料隐私/公开权与精神权利放弃（IV.6）",
       "risk_level": "yellow",
       "criteria": {
         "retention_clear_30": false,
         "copyright_user": true
       },
       "key_clauses": [
-        "For enterprises and developers using API Services, we will not use your User Content for developing or improving Services unless you explicitly agree to such use.（Z.ai 条款 IV.7，2026-04-14 更新）",
-        "[We will not use End User Content to develop or improve Services, unless you explicitly agree to such use.]（Z.ai API 附加条款 3.b）",
-        "We won't claim ownership over your Input and End User Content.（Z.ai API 附加条款 3.a）",
-        "The Company do not store any of the content the Customer or its End Users provide or generate.（Z.ai 隐私政策·API 数据处理附录 4(b)，2025-09-29 更新）"
+        "3.1.1 Consumer Services. When you use Consumer Services as a Consumer User, we may use some of your inputs, responses generated for you, files you ask us to read or process, and information about how you use Consumer Services to improve product features and train and refine our models. Before using this data for these purposes, we apply de-identification measures to reduce the risk of identifying individuals.（Z.ai Privacy Policy 3.1.1，2026-12-05 更新）",
+        "You can opt out of this use at any time through your Z.ai settings or by emailing user_feedback@z.ai. Opting out does not affect your ability to use Consumer Services.（Z.ai Privacy Policy 3.1.1，2026-12-05 更新）",
+        "you retain all rights, title, and interest in the Prompts you submit and the Outputs generated specifically at your request and provided to you as a response to your submitted Prompts.（Z.ai Terms of Use IV.4，2026-12-05 更新）",
+        "For Business Users using API Services, we will only use User Content submitted through API Services as necessary to provide the API Services, comply with applicable law, enforce our policies, prevent abuse, operate, maintain and improve the Services. We will not train models on such User Content, except as necessary to prevent abuse, maintain the safety and security of the Services, improve our safety mechanisms, or address feedback and troubleshooting requests you submit. Aggregated or de-identified statistics that are not associated with you or your End Users are not User Content.（Z.ai Terms of Use IV.7，2026-12-05 更新）",
+        "We will only use End User Content as necessary to provide you with the API Services, comply with applicable law, enforce our policies, prevent abuse, and operate, maintain, improve the Services. We will not train models on End User Content, except as necessary to prevent abuse, maintain the safety and security of the Services, improve our safety mechanisms, or address feedback or troubleshooting requests you submit. Aggregated or de-identified statistics that cannot reasonably be linked to you or your end users are not End User Content.（Z.ai Privacy Policy 3.1.2，2026-12-05 更新）",
+        "you waive any rights to prior review or approval of marketing materials related to User Content, and all privacy and publicity rights. You also waive any moral rights under the Copyright Act 2021 of Singapore, the rights described in Article 6bis of the Berne Convention for Protection of Literary and Artistic Works 1886, or any other rights of a similar laws.（Z.ai Terms of Use IV.6，2026-12-05 更新）"
       ],
-      "policy_link": "https://chat.z.ai/legal-agreement/terms-of-service",
-      "last_verified": "2026-08-30"
+      "policy_link": "https://docs.z.ai/legal-agreement/terms-of-use",
+      "last_verified": "2026-12-22",
+      "verification_notes": [
+        "2026-12-22 核实抓取修复：原 chat.z.ai/legal-agreement/terms-of-service 已为 SPA 空壳（0 字符，health=degraded），真实条款位于 docs.z.ai/legal-agreement/terms-of-use（requests 可读，2026-12-05 更新）与 docs.z.ai/legal-agreement/privacy-policy（2026-12-05 更新）。新版拆分 Consumer/Business Services：Consumer 去标识化后训练/优化，提供设置退出与邮件 user_feedback@z.ai；API 明示不训练（防滥用/安全/反馈排障例外），单独书面协议含零数据保留优先；原 2026-04-14 版永久不可撤销许可及无退出机制已改写。风险由红改黄"
+      ]
+    },
+    "tob": {
+      "label": "企业版（API）",
+      "used_for_training": false,
+      "training_status": "explicit_no",
+      "training_note": "《Z.ai Terms of Use》（2026-12-05更新）IV.7：Business Users 使用 API 服务时仅在提供/合规/执行政策/防滥用/运营维护改进所必需范围内使用用户内容，且不会就该等内容训练模型，例外为防滥用、维护服务安全、改进安全机制、处理反馈与排障请求；附加条款2.b 同旨并允许单独书面协议（含零数据保留）优先；附加条款3.b 与隐私政策3.1.2 对 End User Content 同旨；聚合/去标识化统计不属于用户内容。原 2026-04-14 版“除非明确同意不用于开发或改进服务”的加入式表述已改为“不训练+例外”",
+      "default_state": "默认不用于训练（API 仅在防滥用/安全/反馈排障等例外情形可训练）",
+      "opt_out": "无需退出（默认不训练）",
+      "opt_out_method": "API 条款明示不训练（例外：防滥用、维护服务安全、改进安全机制、处理用户提交的反馈与排障请求）；默认即不训练，无需退出",
+      "deidentified": false,
+      "data_retention": "API Inputs/Outputs 仅在提供 API 服务、防滥用/欺诈/安全事件/合规或处理反馈排障所必需范围内保留，且保留至实现目的所需的最短程度；单独书面协议（含零数据保留）另有约定从其约定（附加条款2.b）；其他 Business User Data 在实现保留目的所需最短期限后删除（附加条款2.c）；隐私政策第7节未明确统一期限",
+      "copyright": "公司不主张对 Input 与 End User Content 的所有权（附加条款3.a）；输出权利归用户（IV.4）；API 附加条款不授予公司对用户内容的知识产权（4.a）；用户授予用户名与头像使用许可并可向第三方披露身份（IV.5）；放弃精神权利（IV.6）",
+      "other_uses": "提供服务、合规、执行政策与防止滥用所必需的使用（附加条款3.b）；禁止用平台模型/提示词/生成内容开发训练外部或竞争模型（附加条款1.f.xii；条款III.4.f）；聚合/去标识化且无法合理关联用户或最终用户的统计不属于 End User Content，可用于运营、维护和改进服务（附加条款3.b；IV.7）",
+      "risk_level": "yellow",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": true
+      },
+      "key_clauses": [
+        "For Business Users using API Services, we will only use User Content submitted through API Services as necessary to provide the API Services, comply with applicable law, enforce our policies, prevent abuse, operate, maintain and improve the Services. We will not train models on such User Content, except as necessary to prevent abuse, maintain the safety and security of the Services, improve our safety mechanisms, or address feedback and troubleshooting requests you submit. Aggregated or de-identified statistics that are not associated with you or your End Users are not User Content.（Z.ai Terms of Use IV.7，2026-12-05 更新）",
+        "We will only use End User Content as necessary to provide you with the API Services, comply with applicable law, enforce our policies, prevent abuse, and operate, maintain, improve the Services. We will not train models on End User Content, except as necessary to prevent abuse, maintain the safety and security of the Services, improve our safety mechanisms, or address feedback or troubleshooting requests you submit. Aggregated or de-identified statistics that cannot reasonably be linked to you or your end users are not End User Content.（Z.ai Privacy Policy 3.1.2，2026-12-05 更新）",
+        "We won't claim ownership over your Input and End User Content.（Z.ai Additional Terms for API Services 3.a，2026-12-05 更新）",
+        "Unless you have entered into a separate written agreement with us that provides otherwise, we may retain such Inputs and Outputs solely as necessary to provide the API Services, to detect, prevent, and address abuse, fraud, security incidents, and violations of our policies, to comply with applicable law or a valid legal process, or to address feedback or troubleshooting requests you submit. Retained content is kept only to the minimum extent necessary for the purpose that justified its retention and is not used to train models except as provided in these Additional Terms. If you have entered into a separate written agreement with us that sets out different storage or retention terms (including zero data retention), that agreement prevails over this Section 2.（Z.ai Additional Terms for API Services 2.b，2026-12-05 更新）"
+      ],
+      "policy_link": "https://docs.z.ai/legal-agreement/terms-of-use",
+      "last_verified": "2026-12-22",
+      "verification_notes": [
+        "2026-12-22 核实抓取修复：条款入口改为 docs.z.ai/legal-agreement/terms-of-use（2026-12-05更新）；Business/API 训练条款由旧版“除非明确同意不用于开发或改进服务”改为“不训练+防滥用/安全/反馈排障例外”，单独书面协议（含零数据保留）优先；聚合/去标识化统计不属于用户内容；数据保留改为“仅在必要范围与最短期限保留”。风险维持 yellow"
+      ]
     }
   },
-  "analysis_summary": "Z.ai 为智谱全球版品牌（GLM 系列，新加坡主体 Jingsheng Hengxing）。个人版明示授权将非个人数据内容用于'开发和改进机器学习与人工智能技术'且无退出机制，匿名化数据用于训练模型；API 企业版为加入式默认不训练且内容不存储。判定黄/黄（同智谱系口径）。",
+  "analysis_summary": "Z.ai 为智谱全球版品牌（GLM 系列，新加坡主体 Jingsheng Hengxing）。2026-12-05 新版将 Consumer Services 与 Business Services 拆分：Consumer 明示去标识化后用于改进产品功能与训练优化模型，提供设置内退出及邮件退出（user_feedback@z.ai），退出不影响继续使用；API/Business 明示不训练，仅防滥用、维护服务安全、改进安全机制、处理反馈排障等例外，单独书面协议（含零数据保留）优先；聚合/去标识化统计不属于用户内容。原 2026-04-14 版无退出机制与永久不可撤销许可条款已改写，风险由红改黄。",
   "key_findings": [
-    "条款入口已定位：chat.z.ai/legal-agreement/terms-of-service（/terms 路径 404 为入口变更，2026-08-30 核实）",
-    "个人版默认授权 ML/AI 技术改进（IV.3.a），无退出机制",
-    "API 企业版加入式默认不训练 + 内容不存储（IV.7、附加条款 3.b、DPA 4b）",
-    "个人版授予不可撤销、可再许可、永久全球许可且可授权他人（IV.5）"
+    "条款入口迁移至 docs.z.ai/legal-agreement/terms-of-use（2026-12-05更新；chat.z.ai 为 SPA 空壳）",
+    "Consumer Services 去标识化后用于模型训练/优化，可设置内退出或邮件 user_feedback@z.ai（隐私政策3.1.1）",
+    "Business/API 明示不训练（防滥用/安全/反馈排障例外），零数据保留单独协议优先（IV.7、附加条款2.b/3.b）",
+    "用户保留 Prompts 与 Outputs 权利（IV.4），但授予用户名/头像许可并放弃精神权利（IV.5/IV.6）"
   ],
   "recommendations": [
-    "个人用户如不接受内容用于模型改进，注意同意条款即授权、无产品内开关",
-    "企业/开发者走 API 附加条款：默认不训练、内容不存储，竞品训练被明文禁止"
+    "个人用户如不接受内容用于模型训练，可在 Z.ai 设置中关闭或邮件 user_feedback@z.ai 退出（退出不影响继续使用）",
+    "企业/开发者走 API 附加条款：默认不训练、单独零数据保留协议优先"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-05",
+      "event": "Z.ai 条款迁移与更新：docs.z.ai/legal-agreement/terms-of-use 与 privacy-policy（2026-12-05更新）拆分 Consumer/Business Services；Consumer 去标识化后用于训练/优化并新增设置内退出与邮件 user_feedback@z.ai；API/Business 明示不训练（防滥用/安全/反馈排障例外），零数据保留单独协议优先；原 chat.z.ai 条款页变为 SPA 空壳"
+    }
   ]
 }

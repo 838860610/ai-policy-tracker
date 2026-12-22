@@ -192,7 +192,7 @@ cd /path/to/ai-policy-tracker
 
 ### 局部重试：不重跑全量也能验证修复
 
-`--products` / `--only` 属于**局部重试**：只请求被选中的目标，其余产品/目标直接继承上次状态（`partial_run: true`），并自动跳过孤儿快照清理。这样修完一个站点的抓取配置后，验证成本从"全量 70 个目标十几分钟"降到"单目标几十秒"。
+`--products` / `--only` 属于**局部重试**：只请求被选中的目标，其余产品/目标直接继承上次状态（`partial_run: true`），并自动跳过孤儿快照清理。这样修完一个站点的抓取配置后，验证成本从"全量 71 个目标十几分钟"降到"单目标几十秒"。
 
 局部重试同样会重算 `update_status.json`、待核实队列和健康队列，因此适合"抓取修好了/改 URL 了"这类收尾动作。未被选中的产品/目标会沿用旧状态并标 `skipped_this_run`，健康队列的 `consecutive_runs` 与 `last_seen` 不会因为重试其他目标而虚增。局部重试**不等于完成全量监控**；`meta.partial_run=true`，且自动跳过孤儿快照清理。`--scope local` 是例外：它只更新 local 目标，非 local 目标保持最近 CI 的 checked 状态，不重置 `skipped_this_run`；同时只更新 `meta.last_local_run`，保留 `meta.last_run` 作为最近完整 CI 时间。
 
@@ -217,7 +217,7 @@ AI 政策更新监控脚本
 
 ============================================================
 检查完成
-  产品: 47，监控目标: 70
+  产品: 47，监控目标: 71
   未变化: 30
   已变更: 0
   待核实队列: 0 项（详见 site/generated/pending_verification.json）
@@ -326,7 +326,7 @@ sudo systemctl enable --now ai-policy-check.timer
     "last_run": "2026-09-21T06:00:00",
     "hash_scheme": "text-v6-bs4",
     "total_products": 47,
-    "total_targets": 70,
+    "total_targets": 71,
     "changed": 0,
     "failed": 1,
     "suspicious": 16,
@@ -448,7 +448,7 @@ sudo systemctl enable --now ai-policy-check.timer
 
 有些站点在 GitHub runner 上**根本连不上**——不是反爬挑战，是连接层就失败（`describe_shell()` 显示"实际拿到：空文档"，Chromium 没拿到任何响应 HTML）。这类目标用 `targets.<key>.monitor_scope: "local"` 标记，表示**只能在本地跑，以本地结果为准**。
 
-**当前仓库没有任何在用 local 目标**（`local_only_targets=0`，47 款产品的 70 个目标全部在 CI 监控）。曾经 `trae` 的个人版入口 `www.trae.cn/privacy-policy` 对美国 runner 返回 403，被标为 local；实测那是字节自有 CDN 拒绝数据中心 IP（响应无 `cf-ray`，并非 Cloudflare 挑战页），且该 URL 会 302 重定向至 `docs.trae.cn/ide_privacy-policy`——后者在 runner 上 `requests` 即可抓到完整正文。2026-12-02 已换源并取消 local 标记，回归 CI。**这是备用机制**：若将来遇到连接层失败，先排查能否换到静态可读的等价入口，再考虑 local。
+**当前仓库没有任何在用 local 目标**（`local_only_targets=0`，47 款产品的 71 个目标全部在 CI 监控）。曾经 `trae` 的个人版入口 `www.trae.cn/privacy-policy` 对美国 runner 返回 403，被标为 local；实测那是字节自有 CDN 拒绝数据中心 IP（响应无 `cf-ray`，并非 Cloudflare 挑战页），且该 URL 会 302 重定向至 `docs.trae.cn/ide_privacy-policy`——后者在 runner 上 `requests` 即可抓到完整正文。2026-12-02 已换源并取消 local 标记，回归 CI。**这是备用机制**：若将来遇到连接层失败，先排查能否换到静态可读的等价入口，再考虑 local。
 
 配置示例（仅示意，当前无在用目标）：
 

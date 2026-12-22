@@ -5,19 +5,19 @@
   "region": "美国",
   "description": "用户对话数据可能用于训练；对话训练与音频/Gemini Live 改进已拆为独立设置，可分别关闭。临时对话及关闭历史记录后的对话约保留两个月",
   "policy_url": "https://policies.google.com/terms?gl=US&hl=zh-CN",
-  "last_verified": "2026-12-03",
+  "last_verified": "2026-12-22",
   "versions": {
     "toc": {
       "used_for_training": true,
       "training_status": "default_on_opt_out",
-      "training_note": "对话内容训练与音频/Gemini Live 视频及屏幕共享改进已拆成两个独立设置。对话训练设置开启时，Google 使用你的对话内容训练生成式 AI 模型；关闭后，除非提交反馈，否则不会使用日后对话训练，但日后对话仍会经过审核，并以其他方式用于改进 Google 服务及保护 Google、用户和公众。临时对话以及关闭历史记录后的对话不用于训练（反馈除外），保留约两个月。音频/Live 改进设置关闭后，相关内容不用于改进服务（反馈除外），但仍用于回复、处理反馈与安全目的，期间有人工审核。设置不控制匿名化数据的处理。",
+      "training_note": "对话内容训练与音频/Gemini Live 视频及屏幕共享改进已拆成两个独立设置。对话训练设置开启时，Google 使用你的对话内容训练生成式 AI 模型；关闭后，除非提交反馈，否则不会使用日后对话训练，但日后对话仍会经过审核，并以其他方式用于改进 Google 服务及保护 Google、用户和公众。临时对话以及关闭历史记录后的对话不用于训练（反馈除外），保留约两个月。音频/Live 改进设置关闭后，相关内容不用于改进服务（反馈除外），但仍用于回复、处理反馈与安全目的，期间有人工审核。设置不控制匿名化数据的处理。；2026-12-14 更新新增“Google 信息”关联应用与“主动帮助”两项说明：关联“Google 信息”默认关闭，消息端到端加密并同步至私密 AI 计算系统，未使用消息不用于训练且人工审核员不可见；共享到 Gemini 的消息信息按 Gemini 历史记录保存处理，并依设置用于训练。主动帮助需开启历史记录与“任务”，后台检查使用对话/任务、记忆及关联应用信息，主动更新保存到 Gemini 历史记录并按隐私声明使用",
       "default_state": "对话训练默认开启；音频/Live 改进默认关闭",
       "opt_out": "设置开关（对话训练、音频/Live 改进分设）",
       "opt_out_method": "在 Gemini 历史记录中分别关闭“对话内容”训练设置与“音频和 Gemini Live 视频及屏幕共享内容”改进设置；主动提交反馈仍可能被用于改进。关闭后未来对话仍保留约两个月用于响应、处理反馈与安全目的，并可能经人工审核、以其他方式改进服务。自动删除默认 18 个月，可改 3/36 个月或不自动删除",
       "deidentified": true,
-      "data_retention": "临时对话及关闭历史记录后的后续对话保留约两个月；活动记录自动删除默认18个月，可改为3个月或36个月（或不自动删除）；经人工审核的对话及相关数据即使删除仍最长保留3年。删除历史记录不会删除远程浏览器数据、远程代码执行数据，也不会删除短信应用或运营商保存的与 Gemini 互发的短信。智能体代拨：通话转写内容发送到 Google 服务器并安全存储；当 Gemini 使用 Google 虚拟号码拨打电话时，通话录音也会存储在 Google 服务器上，除此情况外 Google 不在其服务器存储通话录音",
+      "data_retention": "临时对话及关闭历史记录后的后续对话保留约两个月；活动记录自动删除默认18个月，可改为3个月或36个月（或不自动删除）；经人工审核的对话及相关数据即使删除仍最长保留3年。删除历史记录不会删除远程浏览器数据、远程代码执行数据，也不会删除短信应用或运营商保存的与 Gemini 互发的短信。智能体代拨：通话转写内容发送到 Google 服务器并安全存储；当 Gemini 使用 Google 虚拟号码拨打电话时，通话录音也会存储在 Google 服务器上，除此情况外 Google 不在其服务器存储通话录音；“Google 信息”：未使用的消息在私密 AI 计算系统中保持加密，解除关联后同步副本进入删除队列；已共享到 Gemini 对话中的消息信息按 Gemini 历史记录规则保存，解除关联/在 Google 信息中删除不会删除 Gemini 历史记录中的已共享信息，反之亦然；主动帮助：主动更新保存在 Gemini 历史记录中，关闭主动帮助仅停止更新并清除后台检查时间表，不删除历史记录",
       "copyright": "用户所有",
-      "other_uses": "模型训练、服务改进；智能体代拨的通话转写内容用于生成通话摘要、展示过往通话记录及《Gemini 应用隐私权声明》所述其他用途（不用于训练 Google AI 模型），Gemini 可代表用户完成预约、订餐等任务",
+      "other_uses": "模型训练、服务改进；智能体代拨的通话转写内容用于生成通话摘要、展示过往通话记录及《Gemini 应用隐私权声明》所述其他用途（不用于训练 Google AI 模型），Gemini 可代表用户完成预约、订餐等任务；“Google 信息”关联应用：同步 Android 短信消息至私密 AI 计算系统，Gemini 接收基于消息生成的数据（相关摘要或用户指定的实际消息）以回答问题，可能涉及敏感主题；可与关联的其他 Google 服务及第三方服务共享消息数据；主动帮助：基于历史记录、记忆与关联应用提供晨间简报、适时跟进和建议，后台定期检查并生成主动更新",
       "risk_level": "yellow",
       "criteria": {
         "retention_clear_30": false,
@@ -35,47 +35,55 @@
         "Gemini 可以代你拨打电话，帮助你完成各项任务，例如预订餐厅或查询商店的商品是否有货。了解如何在 Pixel 手机上使用 Gemini 拨打电话，以及如何通过 Gemini Web 应用和移动应用拨打电话。（Gemini 应用隐私权声明·智能体代拨，页面上次更新 2026-11-19）",
         "在拨打电话之前，Gemini 会先确认准备与对方分享的信息。根据任务的不同，这些信息可能包括你的姓名、电子邮箱地址、电话号码，或完成请求所需的其他相关信息。只有在你查看并确认这些信息后，Gemini 才会发起通话。通话期间，Gemini 不会分享信用卡号、密码或健康信息等敏感个人信息。Gemini 可能会代表你完成任务，例如预约时间或预订餐厅。你仍需承担由此产生的费用，例如取消费用。（Gemini 应用隐私权声明·智能体代拨，页面上次更新 2026-11-19）",
         "Google 会利用这些通话的转写内容来生成通话摘要，并在 Gemini 中显示你的过往通话记录，以及用于《Gemini 应用隐私权声明》中所述的其他用途。我们不会使用这些录音或转写内容来训练 Google 的 AI 模型。（Gemini 应用隐私权声明·智能体代拨，页面上次更新 2026-11-19）",
-        "转写内容会发送到 Google 服务器并安全地存储在那里。当 Gemini 使用 Google 虚拟号码拨打电话时，通话录音也会存储在 Google 服务器上。除此情况外，Google 不会在其服务器上存储你的通话录音。在你的设备上（对于使用 Google 电话应用拨打的电话）：通话转写内容和通话录音的副本会保存在 Google 电话应用的本地通话记录中。（Gemini 应用隐私权声明·智能体代拨，页面上次更新 2026-11-19）"
+        "转写内容会发送到 Google 服务器并安全地存储在那里。当 Gemini 使用 Google 虚拟号码拨打电话时，通话录音也会存储在 Google 服务器上。除此情况外，Google 不会在其服务器上存储你的通话录音。在你的设备上（对于使用 Google 电话应用拨打的电话）：通话转写内容和通话录音的副本会保存在 Google 电话应用的本地通话记录中。（Gemini 应用隐私权声明·智能体代拨，页面上次更新 2026-11-19）",
+        "模型训练和人工审核：我们不会将私密 AI 计算系统中未使用的消息用于训练生成式 AI 模型，人工审核员也看不到这类消息。关联“Google 信息”后，Google 并不会直接将完整消息记录用于训练生成式 AI 模型。传输到私密 AI 计算系统之外并与 Gemini 共享的消息信息会像其他 Gemini 历史记录一样，按照《Gemini 应用隐私权声明》保存和处理。这意味着，Google 会根据你的设置，将你的对话内容（包括其中包含的消息信息）用于训练生成式 AI 模型。（Gemini 应用隐私信息中心·Google 信息，2026-12-14）",
+        "开启主动帮助功能后，Gemini 会定期在后台检查是否有实用的更新信息。检查时会用到你的对话和任务中的信息、Gemini 记住的关于你的信息（取决于你的设置），以及关联的应用（例如 Gmail、Google 日历、云端硬盘和你关联的其他应用）中的信息。……你在 Gemini 中收到的主动更新会保存在 Gemini 历史记录中。我们会按照《Gemini 应用隐私权声明》使用这类信息。（Gemini 应用隐私信息中心·主动帮助，2026-12-14）"
       ],
       "policy_link": "https://support.google.com/gemini/answer/13594961?hl=zh-CN&gl=US",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-22",
       "label": "个人版",
       "verification_notes": [
         "2026-09-19 逐字复核：引文出自 Gemini Apps Privacy Hub（support.google.com/gemini/answer/13594961，最后更新 2026-08-10），非 13278892（该页为活动记录管理操作页）。toc 第 1 条原为截断句，已补全 unless you choose to send Google feedback 与 72 小时保留句；第 3 条原为意译，已替换为原文整句。tob 两条与 Generative AI in Google Workspace Privacy Hub 逐字一致，无需修改。",
         "2026-09-26 监控稳定性：两个 URL 加 gl=US&hl=zh-CN 锁定地区与语言。起因是 Google 按访问来源 IP 切换版本——本地（中国 IP）取到新加坡版、CI（美国 runner）取到美国版，导致每次换网络环境都报 changed 且 --resolve 只能掩盖。锁定 US 是因为监控实际运行在 GitHub 美国 runner 上（monitor.yml），锁定 zh-CN 是为与中文读者定位一致（hl 影响远大于 gl：toc 英文版 56422 字符 vs 中文版 24854 字符）。锁定前实测三地区对比结论：main 的 CN 与 SG 版仅差页面上的「国家/地区版本」标签、正文一字不差；toc 的 CN 与 SG 版哈希完全相同（地区不敏感），CN/SG 与 US 版的核心政策表述逐条一致（默认 18 个月留存、3/36 个月选项、人工审核、训练新模型均相同），US 版与 CN/SG 版的差异为翻译措辞（实测 55 处 1562 字符，非政策实质差异）。故锁任一地区均不改变本表记录的政策结论。",
         "2026-11-28 复核2026-11-17更新版：72小时保留改为约两个月，对话训练与音频/Live改进拆分为两项设置，关闭对话训练后仍可能审核并以其他方式改进服务；新增远程浏览器/代码执行数据及短信不随历史删除、短信任务未经端到端加密等说明。8条个人版引文均与本地最新快照逐字匹配",
         "2026-12-02 核实2026-11-30监控差异：zh-CN 页面「上次更新日期」由 2026-11-23 回退为 2026-11-19（线上复核一致，疑为翻译版本回退/同步）；训练设置开启分支由「日后对话」改为「你的对话」，Gemini Live 数据说明改为直接陈述历史记录保存的内容；8 条引文仍与最新快照逐字匹配，训练与留存结论不变，按非条款变化处理，不新增 timeline",
-        "2026-12-03 核实2026-12-02监控差异：智能体代拨段落实质更新——适用范围由「符合条件的 Pixel 设备」扩至 Gemini Web/移动应用；新增 Google 虚拟号码代拨时通话录音存储于服务器（其余情况不存储）、代拨可能产生费用由用户承担、转写内容用途扩展至隐私声明所述其他用途；「个性化体验」措辞由「过往对话记录」改为「过往对话和任务」。页面上次更新日期仍为 2026-11-19。训练政策、留存期限、版权归属结论未变；新增 4 条逐字引文并补 timeline"
+        "2026-12-03 核实2026-12-02监控差异：智能体代拨段落实质更新——适用范围由「符合条件的 Pixel 设备」扩至 Gemini Web/移动应用；新增 Google 虚拟号码代拨时通话录音存储于服务器（其余情况不存储）、代拨可能产生费用由用户承担、转写内容用途扩展至隐私声明所述其他用途；「个性化体验」措辞由「过往对话记录」改为「过往对话和任务」。页面上次更新日期仍为 2026-11-19。训练政策、留存期限、版权归属结论未变；新增 4 条逐字引文并补 timeline",
+        "2026-12-22 核实2026-12-14更新版：新增“Google 信息”关联应用说明（默认关闭、端到端加密、私密 AI 计算系统、未使用消息不训练、共享到 Gemini 的消息按历史记录规则并依设置训练）与“主动帮助”说明（需开启历史记录与任务、后台检查使用对话/任务/记忆/关联应用、主动更新按隐私声明使用）；原有训练、留存与版权结论未变；新增 2 条逐字引文并补 timeline"
       ],
       "fetch_method": "browser"
     },
     "tob": {
       "used_for_training": false,
       "training_status": "explicit_no",
-      "training_note": "Workspace版不使用客户数据训练生成式AI模型（未经许可）；会话保留由管理员配置（3/18/36个月自动删除，默认18个月）。policy_link 由 workspace.google.com/terms（本地网络不可达）改为引文实际出处的 Workspace 生成式AI隐私中心（2026-08-30 经服务端抓取逐字核实）",
+      "training_note": "Workspace 版不使用客户数据训练生成式 AI 模型（未经许可）；会话保留由管理员配置（3/18/36个月自动删除，默认18个月）。2026-12-07/12-10 更新：新增 Gemini for Business 标准团队版方案（含 Google Workspace 随附版）覆盖与保留/合规说明——Workspace 随附的标准团队方案提示、回答和智能体数据无限期保留（自动删除关闭，无保险柜/自助 Google 导出），Google Cloud 上的独立标准团队版默认保留 60 天；Gemini Notebook 提示和回答保留期限改为遵循《云端数据处理附录》第 6 条；训练承诺未变",
       "default_state": "默认关闭",
       "opt_out": "无需退出",
       "opt_out_method": "默认即不训练",
       "deidentified": true,
       "data_retention": "会话保留由管理员配置自动删除（3/18/36个月，默认18个月）或按合同约定",
       "copyright": "用户所有",
-      "other_uses": "无",
+      "other_uses": "无（Gemini for Business 标准团队方案与自定义智能体、Gemini Notebook、Chrome 中 Gemini 的部分合规能力与 Workspace DLP 覆盖范围存在差异，详见隐私信息中心）",
       "risk_level": "yellow",
       "criteria": {
         "retention_clear_30": false,
         "copyright_user": true
       },
       "key_clauses": [
-        "Your chats and uploaded files in Gemini app won't be reviewed by human reviewers or otherwise used to train generative AI models without your permission.（Generative AI in Google Workspace Privacy Hub，最后更新 2026-08-14）",
-        "Admins can choose to automatically delete conversations after 3, 18, or 36 months. The default is 18 months.（Generative AI in Google Workspace Privacy Hub，最后更新 2026-08-14）"
+        "未经您许可，我们不会对您的内容进行人工审核，也不会在您的网域之外以其他方式使用这些内容来训练生成式 AI 模型。（Generative AI in Google Workspace 隐私信息中心，2026-12-10）",
+        "管理员可以选择让系统在 3 个月、18 个月或 36 个月后自动删除对话。默认值为 18 个月。（Generative AI in Google Workspace 隐私信息中心，2026-12-10）",
+        "Gemini Notebook 会在每个笔记本中保存对话记录，以便您在不同会话中继续之前的对话。……保留期限遵循《云端数据处理附录》第 6 条的规定。（Generative AI in Google Workspace 隐私信息中心，2026-12-10）",
+        "Gemini 企业版中的标准团队方案（包含在 Google Workspace 中） 提示、回答和智能体数据 无限期（自动删除功能处于关闭状态） 用户可以手动删除对话。（Generative AI in Google Workspace 隐私信息中心，2026-12-10）",
+        "对于 Google Workspace 随附的 Gemini 企业版标准团队方案 和自定义智能体：保留控制功能：Gemini 管理控制台中的对话记录保留控制功能不可用，因此不支持较短的自动删除周期和临时对话。相比之下，Google Cloud 上的 Gemini 企业版中的独立标准团队版方案默认保留 60 天。（Generative AI in Google Workspace 隐私信息中心，2026-12-10）"
       ],
       "policy_link": "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub",
-      "last_verified": "2026-10-22",
+      "last_verified": "2026-12-22",
       "label": "Google Workspace版",
       "fetch_method": "browser",
       "verification_notes": [
-        "2026-09-26 监控稳定性：两个 URL 加 gl=US&hl=zh-CN 锁定地区与语言。起因是 Google 按访问来源 IP 切换版本——本地（中国 IP）取到新加坡版、CI（美国 runner）取到美国版，导致每次换网络环境都报 changed 且 --resolve 只能掩盖。锁定 US 是因为监控实际运行在 GitHub 美国 runner 上（monitor.yml），锁定 zh-CN 是为与中文读者定位一致（hl 影响远大于 gl：toc 英文版 56422 字符 vs 中文版 24854 字符）。锁定前实测三地区对比结论：main 的 CN 与 SG 版仅差页面上的「国家/地区版本」标签、正文一字不差，toc 的 CN 与 SG 版哈希完全相同（地区不敏感），CN/SG 与 US 版的核心政策表述逐条一致（默认 18 个月留存、3/36 个月选项、人工审核、训练新模型均相同），US 版与 CN/SG 版的差异为翻译措辞（实测 55 处 1562 字符，非政策实质差异）。故锁任一地区均不改变本表记录的政策结论。"
-      ]
+        "2026-09-26 监控稳定性：两个 URL 加 gl=US&hl=zh-CN 锁定地区与语言。起因是 Google 按访问来源 IP 切换版本——本地（中国 IP）取到新加坡版、CI（美国 runner）取到美国版，导致每次换网络环境都报 changed 且 --resolve 只能掩盖。锁定 US 是因为监控实际运行在 GitHub 美国 runner 上（monitor.yml），锁定 zh-CN 是为与中文读者定位一致（hl 影响远大于 gl：toc 英文版 56422 字符 vs 中文版 24854 字符）。锁定前实测三地区对比结论：main 的 CN 与 SG 版仅差页面上的「国家/地区版本」标签、正文一字不差，toc 的 CN 与 SG 版哈希完全相同（地区不敏感），CN/SG 与 US 版的核心政策表述逐条一致（默认 18 个月留存、3/36 个月选项、人工审核、训练新模型均相同），US 版与 CN/SG 版的差异为翻译措辞（实测 55 处 1562 字符，非政策实质差异）。故锁任一地区均不改变本表记录的政策结论。",
+        "2026-12-22 核实2026-12-07/12-10更新版：新增 Gemini for Business 标准团队版方案（含 Workspace 随附版）覆盖、保留与合规说明——Workspace 随附标准团队方案提示/回答/智能体数据无限期保留、无保险柜与自助 Google 导出，Google Cloud 独立标准团队版默认 60 天；Gemini Notebook 提示和回答保留改为遵循《云端数据处理附录》第6条；页面已为中文，引文替换为最新中文原文；不训练承诺未变"
+      ],
+      "retention": "会话保留由管理员配置自动删除（3/18/36个月，默认18个月）或按合同约定；Gemini Notebook 提示和回答保留期限遵循《云端数据处理附录》第6条；Google Workspace 随附的 Gemini 企业版标准团队方案提示、回答和智能体数据无限期保留（自动删除功能关闭，用户可手动删除对话，不支持保险柜与自助 Google 导出）；Google Cloud 上的独立标准团队版默认保留 60 天"
     }
   },
   "timeline": [
@@ -86,6 +94,14 @@
     {
       "date": "2026-11-19",
       "event": "智能体代拨条款更新：适用范围由符合条件的 Pixel 设备扩展至 Gemini Web 应用与移动应用；明确 Google 虚拟号码代拨时通话录音存储在服务器（其余情况不存储），转写内容用于通话摘要及隐私声明所述其他用途；新增代拨可能产生费用（如取消费用）由用户承担的提示"
+    },
+    {
+      "date": "2026-12-14",
+      "event": "Gemini 应用隐私信息中心更新：新增“Google 信息”关联应用说明（默认关闭、端到端加密、私密 AI 计算系统、未使用消息不训练；共享到 Gemini 的消息信息按历史记录规则并依设置训练）与“主动帮助”说明（需开启历史记录与任务，后台检查使用对话/任务/记忆/关联应用，主动更新保存于历史记录并按隐私声明使用）"
+    },
+    {
+      "date": "2026-12-10",
+      "event": "Gemini for Workspace 隐私信息中心更新：新增 Gemini for Business 标准团队版方案（含 Workspace 随附版）覆盖与保留/合规说明（Workspace 随附标准团队方案数据无限期保留、无保险柜/自助导出；独立标准团队版默认 60 天）；Gemini Notebook 提示和回答保留期限改为遵循《云端数据处理附录》第6条；不训练承诺未变"
     }
   ],
   "analysis_summary": "Gemini个人版可能使用对话数据训练；对话训练与音频/Gemini Live 改进已拆为独立设置，可分别关闭。临时对话及关闭历史记录后的对话约保留两个月，删除历史记录不会删除远程浏览器/代码执行数据或短信。",

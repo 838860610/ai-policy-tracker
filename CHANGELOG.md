@@ -11,6 +11,8 @@
 
 ### Fixed
 
+- **核实 2026-12-21 监控轮 20 项待变更并修复 Z.ai 抓取降级**：13 个产品 20 个目标经 diff 与线上原文核实，实质更新入库（腾讯元宝运营活动条款 1.8.1–1.8.4；ima 专属 copilot 与 AI 速记/声纹；WorkBuddy 隐私指引设置入口/个性化推荐/套餐积分；CodeBuddy 更名 WorkBuddy Code；Trae 运营主体变更为北京春田知韵；扣子更名 TRAE 轻量版并新增账号关联；Gemini 个人版新增 Google 信息/主动帮助、企业版标准团队方案与 Notebook 留存；可灵AI 运营主体与 1.2.2 模型训练/优化表述、用户协议 10.1.2/10.1.4；可灵 API 付费协议重写并新增 API 隐私政策监控源；MiniMax 海螺设备标识/时限调整、开放平台新增 1.11.2 去标识化训练条款与用户协议 AI 标识规则；SkyProduction 运营主体变更），噪音项（ChatGPT 措辞/重译、Gemini 主站 UI 残留、阶跃 .md frontmatter、WorkBuddy 服务协议更名）按非实质处理；`zai:main` 由 SPA 空壳 `chat.z.ai` 换源至 `docs.z.ai/legal-agreement/terms-of-use`（2026-12-05 版），健康队列清零；`keling-api` 新增 `source_api_privacy` 监控源（目标数 70→71，文档同步），全部 `--resolve` 清零并重新生成产物
+
 - **部署偶发失败自动重试**：`actions/upload-pages-artifact` 上传成功后，Actions 产物后端（Twirp results service）可能尚未列出该产物，约 0.4 秒后查询的 `actions/deploy-pages` 拿到 0 条并报 `No artifacts named "github-pages" were found`——2026-11-28、2026-12-07 各失败一次，手动重跑即成功，非配置问题（同一份配置其余部署均正常）。`deploy.yml` 部署步骤改为首次 `continue-on-error: true`、失败则等 20 秒后自动重试一次，`environment.url` 回退到重试步骤的 `page_url`；补回归测试锁定"两次 deploy-pages + 仅首次失败时重试"
 - **trae 换源并回归 CI 监控**：原入口 `www.trae.cn/privacy-policy` 在美国 GitHub runner 出口 IP 返回 403——实测为字节自有 CDN 拒绝数据中心 IP（无 `cf-ray`，非 Cloudflare 挑战页），`browser` 同样拿到空文档；该 URL 会 302 重定向至 `https://docs.trae.cn/ide_privacy-policy`，后者在 runner 上 `requests` 即可抓到 14077 字符完整正文。将 `policy_url` 与 `versions.toc.policy_link` 同步改为新地址，`targets.main` 删除 `monitor_scope: local`，`local_only_targets` 由 1 归零；换源触发的 `changed` 经 diff 核实（旧基线为 08/18 版、实质条款已在 11-28 入库）后 `--resolve` 收尾
 - **Gemini 智能体代拨条款核实入库**：2026-12-02 监控发现 `gemini:toc` 实质变更——适用范围由符合条件的 Pixel 设备扩至 Web/移动应用、Google 虚拟号码代拨时通话录音存服务器、代拨费用用户承担、转写内容用途扩展；`other_uses`/`data_retention` 补充，新增 4 条逐字引文，timeline 追加 2026-11-19 条目后 `--resolve`
