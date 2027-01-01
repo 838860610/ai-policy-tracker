@@ -1,0 +1,64 @@
+Documentation index: https://learn.microsoft.com/llms.txt
+Read in English
+Add
+Add to Plans
+Learn about data security in Copilot
+Completed
+5 minutes
+Using Copilot with real work content—client proposals, financial models, or confidential meeting notes—naturally raises a question: who can see what Copilot does with that data?
+The answer is straightforward. Microsoft Copilot is built on the same security and compliance foundation as the rest of Microsoft 365. It follows clear contractual and technical commitments that define how your data is handled. Understanding these commitments helps you use Copilot confidently, even with sensitive information.
+Enterprise Data Protection
+Enterprise Data Protection (EDP) defines how your data is handled when you use Microsoft Copilot and Copilot Chat under Microsoft's Product Terms and Data Protection Addendum.
+The most important point:
+your prompts, responses, and the data Copilot accesses are not used to train Microsoft's foundation AI models
+.
+These enterprise protections apply under the service's contractual commitments. They don't mean every feature processes information only inside an absolute organizational boundary. When web search is used, generated search queries are sent to Bing under separate data-handling commitments. Agents and their connected services can also have applicable terms and data flows that you need to review.
+Before you use confidential content, check your organization's policies, web-search controls, and the terms of any agent or connected service. See
+Enterprise data protection
+and
+Data protection for web queries
+.
+Sensitivity labels and encryption
+Copilot works with Microsoft Purview sensitivity labels to enforce your organization's data protection policies, even during AI-assisted work.
+If a document has a sensitivity label, Copilot respects it. If that label restricts access or applies encryption, those same restrictions still apply. For encrypted content, you need both VIEW and EXTRACT usage rights for Copilot to extract and summarize the content. With VIEW but without EXTRACT, Copilot can still return a link to the document without summarizing its protected contents. Permission to open a file alone isn't always sufficient for content extraction.
+In supported creation scenarios in Word, PowerPoint, and Outlook, new content inherits the source's sensitivity label and protection settings. If you use multiple labeled sources, the highest-priority label is inherited. For example, when you create a PowerPoint presentation from a confidential file in a supported flow, the presentation inherits that file's label and protection settings.
+Copilot Chat can also display the highest-priority sensitivity label from the sources used in a response. Displaying a label in chat isn't the same as applying that label and its protection settings to every generated response or copied output.
+Your information protection policies don't stop at files. They extend into how Copilot helps you work with that content.
+How Copilot respects your access and data boundaries
+Copilot operates within your organization's Microsoft 365 environment. Your data is logically isolated from other organizations, and communication is encrypted.
+It also follows the same access controls you already work with. Copilot only uses and surfaces content that the current user has permission to access. It doesn't expand access or expose restricted information.
+If you can't open a file, Copilot can't use it either.
+What Copilot remembers, and what happens when you share
+Within a conversation,
+Copilot uses earlier messages and files you've added as context. A new chat doesn't automatically include all the files and references from another chat. A workspace keeps its references and instructions for conversations inside it.
+Across conversations,
+personalization can carry some details forward, such as custom instructions you save or preferences Copilot remembers. You can review, change, or turn off these settings. Work IQ grounding retrieves relevant work content for a request. Retrieving that content isn't the same as remembering a past chat. See
+Personalize what Microsoft Copilot remembers
+.
+When you share,
+each item keeps its own permissions. Sharing a Copilot Page lets others see and edit the Page, not your chat. A workspace invitation isn't proof that a collaborator can open every linked file, so confirm their source access. Content you copy into a document travels with that document, so check the deliverable before you share it.
+For how to check answers when your sources don't cover the question, see
+Bring the right context and verify it
+in
+Run end-to-end work in Microsoft Copilot
+.
+Microsoft's approach to responsible AI
+These data protections are part of a broader approach to responsible AI. Microsoft's principles, including fairness, reliability and safety, privacy and security, inclusiveness, transparency, and accountability, guide how Copilot is built and maintained.
+In practice, this includes safeguards like content filtering, prompt injection detection, and ongoing testing against ethical standards. These are built into the system, not added on later.
+When you use Microsoft Copilot, you're working with a tool designed to support both productivity and trust.
+Note
+For complete details on Microsoft's data protection commitments, see
+Data, Privacy, and Security for Microsoft Copilot
+.
+Note
+We recognize that different people like to learn in different ways. You can choose to complete this module in video-based format or you can read the content as text and images. The text contains greater detail than the videos, so in some cases you might want to refer to it as supplemental material to the video presentation.
+Feedback
+Was this page helpful?
+Yes
+No
+No
+Need help with this topic?
+Want to try using Ask Learn to clarify or guide you through this topic?
+Ask Learn
+Ask Learn
+Suggest a fix?

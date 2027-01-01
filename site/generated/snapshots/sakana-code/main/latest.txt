@@ -1,0 +1,150 @@
+Last updated: December 8, 2026
+1. Scope of This Privacy Policy
+This Privacy Policy explains how Sakana AI K.K. (“Sakana AI,” “we,” “our,” or “us”) handles information in connection with Sakana Code, our desktop application and command-line tool (“Sakana Code”). Sakana Code uses Sakana AI models to help you work with your files and tools. The Sakana Code CLI can also be configured to use a model provider of your choice.
+Sakana Code runs on your device, but some features rely on network services. When you ask a model to respond, Sakana Code sends a request to the model service. Signing in, checking for updates, connecting Google Drive, sending usage data or response ratings, and contacting support also involve network services.
+This Privacy Policy covers Sakana Code itself. Information received by the Sakana AI model API is governed by the
+Sakana AI API Platform Terms of Service
+and
+Privacy Policy
+.
+2. Information We Process
+Conversations and agent activity.
+Sakana Code processes the messages you enter, model responses, relevant conversation history, files you attach, and the results of tools the agent uses. Depending on the task, those results may include content from your workspace, command output, or screenshots. Opening a project does not, by itself, send its files to a model.
+Information stored on your device.
+Sakana Code stores projects, conversations, settings, a random installation identifier (
+install_id
+), and application logs on your device. Your API key is stored either in your operating system's credential store or in a credentials file in the Sakana Code configuration folder, depending on your version of Sakana Code. That file is protected by your device's file permissions rather than by separate encryption. If you connect Google Drive, the access tokens are stored only in your operating system's credential store.
+Usage data and response ratings (desktop app).
+Usage data sharing is off by default. When it is enabled, the Sakana Code desktop app sends usage events to Sakana AI to help us understand reliability and improve the app. Usage events include the random installation identifier, app version, operating system, session identifier, built-in provider/model/effort identifiers, turn and compaction outcomes, durations, token and tool-call counts, error types, and which app actions were invoked. You can change your preference in Settings → General (
+Usage data
+). Whether or not usage data sharing is enabled, when you click a thumbs-up or thumbs-down button on a response, the desktop app sends your rating together with the session and response identifiers, provider, model, and reasoning effort. Usage events and response ratings never include the contents of your conversations, file names or file contents, tool arguments, or commands run by the agent. The Sakana Code CLI does not send usage telemetry.
+Sign-in information.
+When you sign in, Sakana Code opens the Sakana AI console to obtain an API key and stores the key on your device. The console and your account are governed by the
+API Terms of Service
+and
+API Privacy Policy
+.
+Support requests.
+When you submit a request through Contact Us in Settings, Sakana Code sends your email address, subject, and message to Sakana AI Support. Diagnostic information is included by default, and you can choose not to include it before submitting. Diagnostic information consists of the app version, build ID, operating-system and WebView versions, CPU architecture, language, theme, and whether an API key is configured. It never includes the API key itself.
+If recent application logs are available, Contact Us includes a short excerpt by default when you submit a request. Before submitting, you can preview the excerpt with
+Show application log
+or exclude it by unchecking
+Include recent application logs
+. We use the excerpt to help investigate and respond to your request.
+3. How Information Is Shared and Used
+Model requests.
+By default, Sakana Code sends your message, together with the conversation, file, and tool context relevant to your request, to the Sakana AI model API to generate a response. Under the
+API Terms of Service
+and
+API Privacy Policy
+, Sakana AI may by default use inputs and outputs sent to the Sakana AI model API (including local file content or Google Drive content included in a model request) to train and improve its models, and human reviewers may review that content as described in those terms. You may opt out of training use in your Sakana AI account settings (accessible from Settings → General →
+Data training
+in the desktop app) as described in those terms; opting out does not reverse earlier use. If you configure the Sakana Code CLI to use another model provider, your requests are sent to that provider and are governed by its privacy practices.
+Google Drive.
+Where available, you may connect Google Drive through Google's authorization process (
+https://www.googleapis.com/auth/drive.file
+), which limits Sakana Code's access to the specific files you select in Google's file picker. Selecting a file does not, by itself, send its contents to a model. When you send a message with a selected file attached or ask the agent to read it, Sakana Code retrieves the file and may include its contents in the model request, which is then handled as described under
+Model requests
+above. Sakana Code asks for your approval before making any change to a file in Google Drive. Google's privacy terms apply to your use of Google services.
+Tools and extensions.
+Agent tools may read files or connect to services to complete your requests. Extensions you install may also connect to external services. Information sent to those services is governed by their providers' privacy practices.
+Support, usage data, and updates.
+We use support requests and any diagnostic information you include to respond to your inquiry and resolve problems, and we use desktop usage data and response ratings to measure reliability and improve Sakana Code. Sakana Code contacts our software distribution service to check for and download updates. As with any network request, these services receive technical information such as your IP address.
+4. Retention
+Information stored by Sakana Code on your device remains there until you delete it or remove Sakana Code's data. Copies in your own backups may remain. We retain information received through Sakana Code's support, usage-telemetry, and update services only for as long as reasonably necessary to respond to inquiries, operate, evaluate, and secure those services, and comply with applicable legal obligations. For information received by the Sakana AI model API, see the
+API Privacy Policy
+. Other model providers and independently operated connected services retain information under their own policies.
+5. Your Choices
+You can delete conversations and projects in Sakana Code, manage your
+Usage data
+and
+Data training
+preferences in Settings → General in the desktop app, choose whether to include diagnostic information in support requests, and disconnect optional services in Sakana Code or through the service itself.
+Deleting information in Sakana Code does not delete information already sent to a model provider, Google, an extension's service, or Sakana AI Support. For information held by the Sakana AI model API, including requests to access or delete it, see the
+API Privacy Policy
+. For another model provider, see that provider's privacy policy.
+6. Security
+Information stored by Sakana Code is protected by the security of your device. No method of storage or transmission is completely secure. Network services that receive information from Sakana Code may process it in countries other than your own, as described in their privacy policies.
+7. Changes to This Privacy Policy
+We may update this Privacy Policy from time to time. When we do, we will revise the “Last updated” date above.
+8. Contact
+For questions about this Privacy Policy or requests to exercise applicable rights concerning personal information we receive through Sakana Code, including support requests and diagnostic information, contact us through Contact Us in Sakana Code's Settings or email
+platform-support@sakana.ai
+. Please identify Sakana Code in your message. For questions about the Sakana AI model API or your Sakana AI account, see the
+API Privacy Policy
+.
+最終更新日：2026年12月8日
+1. 本プライバシーポリシーの適用範囲
+本プライバシーポリシーは、Sakana AI株式会社（以下「Sakana AI」または「当社」といいます。）が、当社のデスクトップアプリケーションおよびコマンドラインツールであるSakana Code（以下「Sakana Code」といいます。）に関連して情報をどのように取り扱うかを説明するものです。Sakana Codeは、Sakana AIのモデルを用いてお客様のファイルやツールでの作業を支援します。また、Sakana Code CLIは、お客様が選択したモデルプロバイダーを使用するよう設定することもできます。
+Sakana Codeはお客様のデバイス上で動作しますが、一部の機能はネットワークサービスを利用します。モデルに応答を求めた場合、Sakana Codeはモデルサービスへリクエストを送信します。また、サインイン、アップデートの確認、Google ドライブの連携、使い方のデータや回答への評価の送信、およびサポートへのお問い合わせにもネットワークサービスが関わります。
+本プライバシーポリシーはSakana Code自体を対象としています。Sakana AIモデルAPIが受信する情報には、
+Sakana AI APIプラットフォーム利用規約
+および
+プライバシーポリシー
+が適用されます。
+2. 当社が処理する情報
+会話およびエージェントのアクティビティ。
+Sakana Codeは、お客様が入力したメッセージ、モデルの応答、関連する会話履歴、添付されたファイル、およびエージェントが使用したツールの実行結果を処理します。タスクの内容によっては、これらの結果にお客様のワークスペース内のコンテンツ、コマンド出力、またはスクリーンショットが含まれる場合があります。プロジェクトを開いただけで、そのファイルがモデルに送信されることはありません。
+お客様のデバイスに保存される情報。
+Sakana Codeは、プロジェクト、会話、設定、ランダムに生成されたインストール識別子（
+install_id
+）、およびアプリケーションログをお客様のデバイス上に保存します。APIキーは、ご使用のSakana Codeのバージョンに応じて、オペレーティングシステムの資格情報ストア、またはSakana Codeの設定フォルダ内の資格情報ファイルのいずれかに保存されます。当該ファイルは個別の暗号化ではなく、お使いのデバイスのファイル権限によって保護されます。Google ドライブを連携した場合、アクセストークンはお使いのオペレーティングシステムの資格情報ストアにのみ保存されます。
+使い方のデータおよび回答への評価（デスクトップアプリ）。
+使い方のデータの送信は、デフォルトではオフです。送信が有効な場合、Sakana Codeデスクトップアプリは、信頼性の把握およびアプリの改善に役立てるため、利用状況イベント（使い方のデータ）をSakana AIに送信します。利用状況イベントには、ランダムなインストール識別子、アプリのバージョン、オペレーティングシステム、セッション識別子、組み込みのプロバイダー／モデル／推論エフォート（effort）の識別子、ターンおよびコンパクション（会話圧縮）の結果、所要時間、トークン数およびツール呼び出し回数、エラー種別、ならびに実行されたアプリ操作が含まれます。送信の設定は、「設定」→「一般」（
+使い方のデータ
+）で変更できます。この設定にかかわらず、モデルの回答に対して高評価（👍）または低評価（👎）ボタンをクリックすると、デスクトップアプリはその評価をセッション識別子および回答識別子、プロバイダー、モデル、推論エフォートとともに送信します。利用状況イベントおよび回答への評価に、会話の内容、ファイル名やファイルの内容、ツールの引数、またはエージェントが実行したコマンドが含まれることは一切ありません。なお、Sakana Code CLIは使い方のデータを送信しません。
+サインイン情報。
+サインインを行う際、Sakana CodeはAPIキーを取得するためにSakana AIコンソールを開き、取得したキーをお客様のデバイスに保存します。コンソールおよびお客様のアカウントには、
+API利用規約
+および
+APIプライバシーポリシー
+が適用されます。
+サポートへのリクエスト。
+「設定」内の「お問い合わせ」からリクエストを送信すると、Sakana Codeはお客様のメールアドレス、件名、およびメッセージ本文をSakana AI Supportに送信します。デフォルトでは診断情報が含まれますが、送信前にこれを含めないよう選択することもできます。診断情報は、アプリのバージョン、ビルドID、オペレーティングシステムおよびWebViewのバージョン、CPUアーキテクチャ、表示言語、テーマ、ならびにAPIキー設定の有無で構成されます。APIキー自体が含まれることは一切ありません。
+直近のアプリログがある場合、「お問い合わせ」からリクエストを送信すると、デフォルトでログの一部が添付されます。送信前に「
+アプリログを表示
+」で添付内容を確認したり、「
+直近のアプリログを添付する
+」のチェックを外してログを添付しないようにしたりできます。当社は、添付されたログをお問い合わせの調査・対応に利用します。
+3. 情報の共有および利用方法
+モデルへのリクエスト。
+デフォルトでは、Sakana Codeは応答を生成するため、お客様のメッセージを、リクエストに関連する会話、ファイル、およびツールのコンテキストとともにSakana AIモデルAPIへ送信します。
+API利用規約
+および
+APIプライバシーポリシー
+に基づき、Sakana AIはデフォルトで、Sakana AIモデルAPIに送信された入力および出力（モデルへのリクエストに含まれるローカルファイルの内容やGoogle ドライブのファイル内容を含みます）をモデルの学習および改善のために利用することがあり、また同規約に記載のとおり、人間のレビュアーが当該内容を確認する場合があります。お客様は、同規約に記載のとおり、Sakana AIアカウント設定（デスクトップアプリの「設定」→「一般」→「
+学習データ利用
+」からアクセス可能）において学習目的での利用をオプトアウトすることができます（ただし、オプトアウトはそれ以前の利用を遡って取り消すものではありません）。Sakana Code CLIで別のモデルプロバイダーを使用するよう設定した場合、リクエストはそのプロバイダーに送信され、当該プロバイダーのプライバシー慣行が適用されます。
+Google ドライブ。
+利用可能な場合、お客様はGoogleの認可プロセス（
+https://www.googleapis.com/auth/drive.file
+）を通じてGoogle ドライブを連携することができます。これにより、Sakana Codeのアクセス権は、お客様がGoogleのファイルピッカーで明示的に選択した特定のファイルに限定されます。ファイルを選択しただけで、その内容がモデルに送信されることはありません。選択したファイルを添付してメッセージを送信した場合、またはエージェントにそのファイルの読み取りを指示した場合、Sakana Codeは当該ファイルを取得し、その内容をモデルへのリクエストに含めることがあります（その後は上記の「
+モデルへのリクエスト
+」に記載のとおり取り扱われます）。Sakana Codeは、Google ドライブ上のファイルに変更を加える前にお客様の承認を求めます。Googleサービスの利用には、Googleのプライバシー規約が適用されます。
+ツールおよび拡張機能。
+エージェントのツールは、お客様のリクエストを完了するためにファイルを読み取ったり外部サービスに接続したりする場合があります。また、お客様がインストールした拡張機能も外部サービスに接続する場合があります。それらのサービスに送信された情報には、各提供元のプライバシー慣行が適用されます。
+サポート、使い方のデータ、およびアップデート。
+当社は、お客様からのお問い合わせへの回答および問題解決のためにサポートリクエストおよび添付された診断情報を利用し、また信頼性の測定およびSakana Codeの改善のためにデスクトップの使い方のデータおよび回答への評価を利用します。Sakana Codeは、アップデートの確認およびダウンロードのため当社のソフトウェア配信サービスに接続します。通常のネットワークリクエストと同様に、これらのサービスはお客様のIPアドレスなどの技術情報を受信します。
+4. 保存期間
+Sakana Codeがお客様のデバイス上に保存した情報は、お客様がそれを削除するか、Sakana Codeのデータを消去するまでデバイス上に残ります（お客様自身のバックアップ内のコピーは残る場合があります）。当社は、Sakana Codeのサポート、使い方のデータ（テレメトリ）、およびアップデートサービスを通じて受信した情報を、お問い合わせへの対応、当該サービスの運営・評価・セキュリティ確保、および適用される法的義務の遵守のために合理的に必要な期間に限り保持します。Sakana AIモデルAPIが受信した情報については、
+APIプライバシーポリシー
+をご参照ください。その他のモデルプロバイダーおよび独立して運営される連携サービスは、それぞれのポリシーに従って情報を保持します。
+5. お客様による選択
+お客様は、Sakana Code内で会話やプロジェクトを削除すること、デスクトップアプリの「設定」→「一般」で「
+使い方のデータ
+」および「
+学習データ利用
+」の設定を変更すること、サポートへのリクエストに診断情報を含めるかどうかを選択すること、ならびにSakana Code内または連携先サービス側で任意のサービス連携を解除することができます。
+Sakana Code内の情報を削除しても、すでにモデルプロバイダー、Google、拡張機能の接続先サービス、またはSakana AI Supportに送信された情報は削除されません。アクセスや削除の請求を含め、Sakana AIモデルAPIが保持する情報については、
+APIプライバシーポリシー
+をご参照ください。別のモデルプロバイダーについては、当該プロバイダーのプライバシーポリシーをご参照ください。
+6. セキュリティ
+Sakana Codeによって保存される情報は、お使いのデバイスのセキュリティによって保護されます。いかなる保存方法や送信方法も完全に安全とは限りません。Sakana Codeから情報を受信するネットワークサービスは、それぞれのプライバシーポリシーに記載のとおり、お客様の居住国以外の国・地域で情報を処理する場合があります。
+7. 本プライバシーポリシーの変更
+当社は、本プライバシーポリシーを随時更新することがあります。更新する場合は、冒頭の「最終更新日」を改定します。
+8. お問い合わせ
+本プライバシーポリシーに関するご質問、またはサポートリクエストや診断情報を含め当社がSakana Codeを通じて取得した個人情報に関する適用法上の権利行使のご請求については、Sakana Codeの「設定」内の「お問い合わせ」、またはメール（
+platform-support@sakana.ai
+）でご連絡ください。その際、メッセージ内に「Sakana Code」に関するお問い合わせである旨を明記してください。Sakana AIモデルAPIまたはSakana AIアカウントに関するご質問については、
+APIプライバシーポリシー
+をご参照ください。
