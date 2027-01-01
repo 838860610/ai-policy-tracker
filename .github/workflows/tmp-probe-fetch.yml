@@ -1,0 +1,50 @@
+name: tmp-probe-fetch
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install playwright
+        run: pip install -q requests playwright && playwright install --with-deps chromium
+      - name: Probe targets
+        run: |
+          python - <<'PY'
+          import requests, re
+          from playwright.sync_api import sync_playwright
+          ua_bot="Mozilla/5.0 (compatible; AI-Policy-Tracker/1.0; +https://github.com/838860610/ai-policy-tracker)"
+          ua_chrome="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          hdr={"User-Agent":ua_chrome,"Accept":"text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8","Accept-Language":"en-US,en;q=0.9"}
+          checks=[
+            ("pplx", "https://www.perplexity.ai/hub/legal/privacy-notice"),
+            ("meta", "https://www.facebook.com/legal/ai-terms/"),
+            ("cohere", "https://cohere.com/terms-of-use"),
+            ("codewave", "https://codewave.163.com/policy"),
+            ("codewave-http", "http://codewave.163.com/policy"),
+          ]
+          for name,u in checks:
+            for mode,h in [("bot",{"User-Agent":ua_bot}),("chrome",hdr)]:
+                try:
+                    r=requests.get(u,headers=h,timeout=15)
+                    t=re.sub(r"\s+"," ",re.sub(r"<[^>]+>"," ",r.text)).strip()
+                    print(f"REQ {name} {mode} status={r.status_code} html={len(r.text)} text={len(t)} head={t[:120]!r}",flush=True)
+                except Exception as e:
+                    print(f"REQ {name} {mode} ERR {type(e).__name__}: {str(e)[:100]}",flush=True)
+          with sync_playwright() as p:
+            b=p.chromium.launch(headless=True,args=["--disable-blink-features=AutomationControlled"])
+            ctx=b.new_context(user_agent=ua_chrome,locale="en-US")
+            page=ctx.new_page()
+            for name,u in checks:
+                try:
+                    resp=page.goto(u,wait_until="domcontentloaded",timeout=20000)
+                    page.wait_for_timeout(3500)
+                    txt=page.evaluate("document.body.innerText")
+                    print(f"PW {name} status={resp.status if resp else '?'} title={page.title()!r} text={len(txt)} head={txt[:180]!r}",flush=True)
+                except Exception as e:
+                    print(f"PW {name} ERR {type(e).__name__}: {str(e)[:120]}",flush=True)
+            b.close()
+          PY
