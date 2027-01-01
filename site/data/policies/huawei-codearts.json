@@ -1,0 +1,78 @@
+{
+  "id": "huawei-codearts",
+  "name": "华为云码道 CodeArts 代码智能体",
+  "company": "华为云（华为技术有限公司）",
+  "region": "中国",
+  "icon": "☁️",
+  "description": "华为云码道 CodeArts 代码智能体：未企业认证的个人版/体验版对话、代码片段与 AI 输出可能用于数据分析、产品改进及模型训练（可开隐私模式或企业认证关闭）；企业版默认不采集；代码库文件始终不用于训练。",
+  "product_url": "https://www.huaweicloud.com/product/codearts.html",
+  "policy_url": "https://www.huaweicloud.com/intl/zh-cn/declaration/tsa-codearts-agent.html",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "toc": {
+      "label": "个人版/体验版（未企业认证）",
+      "used_for_training": true,
+      "training_status": "default_on_opt_out",
+      "training_note": "非企业认证的个人版/体验版：对话内容、代码片段、AI 输出可能用于数据分析、产品改进及模型训练；可开启隐私模式（仅登录期间生效）或企业认证关闭；代码库文件始终不用于训练（仅云端索引临时上传计算嵌入后删除）。",
+      "default_state": "默认开启（对话内容、代码片段、AI 输出可用于数据分析、产品改进及模型训练）",
+      "opt_out": "设置开关",
+      "opt_out_method": "开启“隐私模式”（控制台 30 分钟内生效，仅登录期间有效）或完成企业认证关闭采集",
+      "deidentified": true,
+      "data_retention": "APP 隐私声明：对话输入输出无活动后最多 5 年；云端智能体代码仓/中间产物最多 6 个月；设备/行为信息最多 5 年；短期记忆 90 天、长期最多 5 年（服务声明另称处理结束即删除，存在口径冲突）",
+      "copyright": "用户保留输入权利；输出不主张所有权但保留服务运行必要许可",
+      "other_uses": "提供服务、数据分析、产品改进、模型训练（可隐私模式关闭）",
+      "risk_level": "yellow",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": true
+      },
+      "key_clauses": [
+        "对于使用华为云码道代码智能体积分套餐个人版或Token套餐体验版(包含原个人版)且尚未完成企业认证的用户,你的对话内容、代码片段及AI生成结果等数据,可能会被用于数据分析、产品改进及模型训练。开启隐私模式后,华为云码道代码智能体将不再采集上述信息。（华为云码道隐私模式帮助文档）",
+        "无论隐私模式是否开启，华为云码道CodeArts代码智能体均不会将你的代码库文件用于数据分析、产品优化或模型训练。你的代码库文件始终保存在你的本地设备上。（华为云码道隐私模式帮助文档）"
+      ],
+      "policy_link": "https://support.huaweicloud.com/usermanual-enterprise/codeartsagent_enterprise_0022.html",
+      "last_verified": "2027-01-02"
+    },
+    "tob": {
+      "label": "企业版/企业认证用户",
+      "used_for_training": false,
+      "training_status": "explicit_no",
+      "training_note": "企业认证/企业版默认不采集用户信息、不提供隐私模式；代码库文件始终不用于分析/优化/训练。",
+      "default_state": "默认不采集（企业认证/企业版默认不采集用户信息，不提供隐私模式）",
+      "opt_out": "无需退出",
+      "opt_out_method": "默认即不采集；企业按服务声明与 DPA 处理",
+      "deidentified": true,
+      "data_retention": "按服务声明与 DPA；代码库文件本地存储，云端索引临时明文永久删除",
+      "copyright": "用户保留输入；输出不主张所有权",
+      "other_uses": "提供企业服务、安全合规；不采集训练",
+      "risk_level": "yellow",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": true
+      },
+      "key_clauses": [
+        "企业认证用户使用个人版套餐（积分套餐）或体验版（Token套餐），及所有用户使用企业版（积分套餐）或基础版、专业版（Token套餐）时，均默认不采集用户信息，且不提供隐私模式功能。（华为云码道隐私模式帮助文档）",
+        "无论是否开启隐私模式，华为云码道代码智能体均不会将您的代码库文件用于数据分析、产品优化和模型训练。（华为云码道隐私模式帮助文档）"
+      ],
+      "policy_link": "https://www.huaweicloud.com/intl/zh-cn/declaration/tsa-codearts-agent.html",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "timeline": [
+    {
+      "date": "2026-07-30",
+      "event": "码道 CodeArts 代码智能体服务声明最后更新（2026-07-30）"
+    }
+  ],
+  "analysis_summary": "华为云码道 CodeArts 代码智能体：未企业认证的个人版/体验版对话、代码片段与 AI 输出可能用于数据分析、产品改进及模型训练（可开隐私模式或企业认证关闭）；企业版默认不采集；代码库文件始终不用于训练。",
+  "key_findings": [
+    "个人/体验版非企业用户默认可能用于模型训练（可开隐私模式或企业认证关闭）；企业认证/企业版不采集；代码库文件不训练。",
+    "APP 隐私声明：对话输入输出无活动后最多 5 年；云端智能体代码仓/中间产物最多 6 个月；设备/行为信息最多 5 年；短期记忆 90 天、长期记忆最多 5 年；反馈邮箱/手机号处理完即删。服务声明 2.3.1 称内容处理结束后立即删除、不再存储（口径冲突）。",
+    "新增：现有清单无华为云码道。隐私模式与套餐/企业认证绑定，个人版默认进入“可能训练”档，是本次扩展中最值得关注的国内编程智能体之一。"
+  ],
+  "recommendations": [
+    "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+    "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+  ],
+  "fetch_method": "browser"
+}

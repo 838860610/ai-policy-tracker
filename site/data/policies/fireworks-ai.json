@@ -1,0 +1,54 @@
+{
+  "id": "fireworks-ai",
+  "name": "Fireworks AI",
+  "company": "Fireworks.ai, Inc.",
+  "region": "美国",
+  "icon": "🎆",
+  "description": "Fireworks AI 模型推理/微调平台：默认不训练（仅 explicit opt-in）；对开源模型默认 ZDR（不记录/不存储 prompt 与生成数据）；作为 service provider 时适用客户隐私声明。",
+  "product_url": "https://fireworks.ai",
+  "policy_url": "https://fireworks.ai/privacy-policy",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "tob": {
+      "label": "开发者/企业",
+      "used_for_training": false,
+      "training_status": "explicit_no",
+      "training_note": "隐私声明明确不将 prompts、training data、API inputs 用于训练或改进 AI 模型，除非用户明确 opt-in；对开源模型默认不记录、不存储 prompt 或生成数据（除非 opt-in）。",
+      "default_state": "默认关闭（仅明确 opt-in 后训练）",
+      "opt_out": "无需退出",
+      "opt_out_method": "默认不训练；开源模型默认不记录/存储 prompt 或生成数据（除非 opt-in）",
+      "deidentified": true,
+      "data_retention": "按目的必要期限保留；开源模型 prompt/生成数据默认不记录不存储",
+      "copyright": "用户保留输入权利；输出按条款",
+      "other_uses": "提供服务、安全合规、经同意的模型改进",
+      "risk_level": "yellow",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": true
+      },
+      "key_clauses": [
+        "We do not use your prompts, training data, or API inputs to train or improve our AI models without your explicit opt-in.（Privacy Notice §1）",
+        "We do not log or store prompt or generation data for any open models without explicit user opt-in.（Privacy Notice §1）"
+      ],
+      "policy_link": "https://fireworks.ai/privacy-policy",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "timeline": [
+    {
+      "date": "2026-09-16",
+      "event": "Privacy Notice 更新（Last Modified 2026-09-16）"
+    }
+  ],
+  "analysis_summary": "Fireworks AI 模型推理/微调平台：默认不训练（仅 explicit opt-in）；对开源模型默认 ZDR（不记录/不存储 prompt 与生成数据）；作为 service provider 时适用客户隐私声明。",
+  "key_findings": [
+    "默认不训练（explicit opt-in only）；开源模型默认 ZDR。",
+    "按目的必要期限保留；开源模型 prompt/生成数据默认不记录不存储。",
+    "新增：现有清单无 Fireworks AI。与 Together 同为“不训练除非 opt-in”，但 Fireworks 对开源模型默认 ZDR 是差异点。"
+  ],
+  "recommendations": [
+    "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+    "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+  ],
+  "toc_note": "纯开发者/API 平台，无消费端条款。"
+}

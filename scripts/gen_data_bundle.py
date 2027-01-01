@@ -32,7 +32,7 @@ BUNDLE_FILE = os.path.join(BASE_DIR, "site", "generated", "bundle.json")
 # 实测可从 ~200KB 降到约 31KB。
 # ⚠️ 首页若要新增展示字段，必须同步加到下面的白名单，否则会显示"—"。
 BUNDLE_TOP_FIELDS = ("id", "name", "company", "region", "icon", "toc_note", "tob_note",
-                     "last_verified")
+                     "last_verified", "monitor")
 BUNDLE_VERSION_FIELDS = ("label", "used_for_training", "training_status", "opt_out",
                          "deidentified", "data_retention", "risk_level")
 

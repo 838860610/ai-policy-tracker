@@ -1357,6 +1357,7 @@ def check_product(pid, policy, prev_entry, timeout, delay, no_browser=False,
     if policy.get("monitor") is False:
         # 占位条目（无公开政策页 / 政策 URL 指向产品首页）：不抓取，避免持续误报
         return {"name": name, "status": "skipped", "health": "ok", "health_issues": 0,
+                "placeholder": True,
                 "message": "该产品已标记为不监控（无独立公开政策页）",
                 "last_checked": now_iso()}
 

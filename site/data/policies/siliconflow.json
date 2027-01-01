@@ -1,0 +1,59 @@
+{
+  "id": "siliconflow",
+  "name": "硅基流动 SiliconFlow",
+  "company": "北京硅基流动科技股份有限公司",
+  "region": "中国",
+  "icon": "🧪",
+  "description": "硅基流动 SiliconFlow：API 输入输出仅在当次推理必要且短暂时间内处理，不长期存储、不用于任何预训练/微调/模型训练；交互数据归用户所有；仅收集调用元数据；境内存储；ZDR 口径明确。",
+  "product_url": "https://www.siliconflow.cn",
+  "policy_url": "https://api-docs.siliconflow.cn/cn/legals/privacy-policy",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "tob": {
+      "label": "开发者/企业（中国大陆版）",
+      "used_for_training": false,
+      "training_status": "explicit_no",
+      "training_note": "API 输入输出仅在当次推理必要且短暂时间内处理，不长期存储，不用于任何预训练/微调/训练；仅收集调用元数据；交互数据归用户所有；增强诊断开启时按授权范围保存但不改变不训练承诺。",
+      "default_state": "默认不训练（API 业务数据不用于预训练/微调/训练）",
+      "opt_out": "无需退出",
+      "opt_out_method": "默认即不训练；交互数据不留存，仅按请求短暂处理；增强诊断仅影响留存",
+      "deidentified": true,
+      "data_retention": "API 输入输出不留存（当次推理后销毁或不可恢复）；运维元数据按必要期限；增强诊断按政策约定期限；注销后删除或匿名化",
+      "copyright": "交互数据完全归用户所有",
+      "other_uses": "提供推理服务、计费、安全合规",
+      "risk_level": "yellow",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": true
+      },
+      "key_clauses": [
+        "无论您是否开启增强诊断，我们均不会将您的业务数据用于任何大模型的预训练、微调或其他模型训练用途。（硅基流动隐私政策 一（四），更新 2026-12-29）",
+        "对于您通过 API 传输的业务数据（包括输入指令及生成的输出内容），我们仅在提供当次推理计算的必要且短暂的时间内进行处理，不进行长期存储；推理计算完成后，相关业务数据将从计算节点中销毁或不可恢复。（硅基流动隐私政策 一（四））",
+        "您完全拥有您的交互数据。（硅基流动隐私政策 引言）"
+      ],
+      "policy_link": "https://api-docs.siliconflow.cn/cn/legals/privacy-policy",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "timeline": [
+    {
+      "date": "2026-12-29",
+      "event": "隐私政策更新（更新日期 2026-12-29）"
+    },
+    {
+      "date": "2026-05-22",
+      "event": "平台使用协议更新（更新日期 2026-05-22）"
+    }
+  ],
+  "analysis_summary": "硅基流动 SiliconFlow：API 输入输出仅在当次推理必要且短暂时间内处理，不长期存储、不用于任何预训练/微调/模型训练；交互数据归用户所有；仅收集调用元数据；境内存储；ZDR 口径明确。",
+  "key_findings": [
+    "明确不训练（API 业务数据）；开启“增强诊断”仅影响存储，不改变不训练承诺。",
+    "API 输入输出不留存；运维元数据按必要期限；增强诊断数据按政策约定期限保留；注销后删除或匿名化（法定留存除外）。",
+    "新增：现有清单无硅基流动。其 ZDR/不训练口径明确，可作为国内 API 聚合平台的高置信对照项。"
+  ],
+  "recommendations": [
+    "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+    "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+  ],
+  "toc_note": "开发者/API 平台，无消费端条款（个人开发者适用统一平台协议）。"
+}

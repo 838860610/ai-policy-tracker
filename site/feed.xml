@@ -3,10 +3,31 @@
   <id>https://838860610.github.io/ai-policy-tracker/</id>
   <title>AI 用户政策追踪器 · 政策变更动态</title>
   <subtitle>47 款 AI 产品隐私政策 / 训练条款的变更与核实记录</subtitle>
-  <updated>2026-12-28T15:59:58.151095+08:00</updated>
+  <updated>2027-01-01T00:00:00+08:00</updated>
   <link rel="self" href="https://838860610.github.io/ai-policy-tracker/feed.xml"/>
   <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/"/>
   <generator>ai-policy-tracker gen_feed.py</generator>
+  <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/perplexity/2027-01-01/0</id>
+    <title>Perplexity（含 Perplexity for Engineering）：Privacy Notice 更新（Last updated 2027-01-01）</title>
+    <updated>2027-01-01T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/perplexity.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Perplexity（含 Perplexity for Engineering）&lt;/strong&gt; · 2027-01-01&lt;/p&gt;&lt;p&gt;Privacy Notice 更新（Last updated 2027-01-01）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/perplexity.html&quot;&gt;Perplexity（含 Perplexity for Engineering） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/microsoft-copilot/2026-12-31/1</id>
+    <title>Microsoft Copilot（个人版 / Microsoft 365 Copilot）：旧版 Copilot 内容迁移截止</title>
+    <updated>2026-12-31T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/microsoft-copilot.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Microsoft Copilot（个人版 / Microsoft 365 Copilot）&lt;/strong&gt; · 2026-12-31&lt;/p&gt;&lt;p&gt;旧版 Copilot 内容迁移截止&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/microsoft-copilot.html&quot;&gt;Microsoft Copilot（个人版 / Microsoft 365 Copilot） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/siliconflow/2026-12-29/0</id>
+    <title>硅基流动 SiliconFlow：隐私政策更新（更新日期 2026-12-29）</title>
+    <updated>2026-12-29T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/siliconflow.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;硅基流动 SiliconFlow&lt;/strong&gt; · 2026-12-29&lt;/p&gt;&lt;p&gt;隐私政策更新（更新日期 2026-12-29）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/siliconflow.html&quot;&gt;硅基流动 SiliconFlow 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://838860610.github.io/ai-policy-tracker/pending/keling-api%3Amain/2026-12-28T15%3A59%3A58.151095%2B08%3A00</id>
     <title>待核实：可灵 AI 开放平台（主监控页）检测到政策页面变化</title>
@@ -59,6 +80,20 @@
  收集、使用个人信息目的变更&lt;/pre&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/doubao.html&quot;&gt;豆包 详情页&lt;/a&gt; · 来源：自动监控（待核实队列）&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/stepcode/2026-12-28/1</id>
+    <title>Step Code（阶跃星辰）：Step Code v0.3.1 发布（官方 Release Notes）</title>
+    <updated>2026-12-28T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/stepcode.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Step Code（阶跃星辰）&lt;/strong&gt; · 2026-12-28&lt;/p&gt;&lt;p&gt;Step Code v0.3.1 发布（官方 Release Notes）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/stepcode.html&quot;&gt;Step Code（阶跃星辰） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/cysuo/2026-12-28/0</id>
+    <title>百度词元所（Cysuo / Token Exchange）：词元所服务协议更新（2026-12-28）</title>
+    <updated>2026-12-28T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/cysuo.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;百度词元所（Cysuo / Token Exchange）&lt;/strong&gt; · 2026-12-28&lt;/p&gt;&lt;p&gt;词元所服务协议更新（2026-12-28）；隐私政策日期字段仍为占位符&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/cysuo.html&quot;&gt;百度词元所（Cysuo / Token Exchange） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>https://838860610.github.io/ai-policy-tracker/timeline/minimax/2026-12-25/3</id>
     <title>MiniMax（海螺 AI / 开放平台）：MiniMax开放平台隐私政策与用户协议更新（2026-12-18发布、2026-12-25生效）：隐私政策新增 1.1…</title>
     <updated>2026-12-25T00:00:00+08:00</updated>
@@ -73,11 +108,25 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;可灵AI&lt;/strong&gt; · 2026-12-25&lt;/p&gt;&lt;p&gt;可灵AI用户服务协议更新（2026-12-18发布、2026-12-25生效）：10.1.2 输出内容知识产权及相关权益归用户；10.1.4 授予平台及关联方无偿使用输入/上传/生成内容的较宽许可（含肖像、音乐、声音等），可邮件 support.cn@klingai.com 撤销&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/keling-ai.html&quot;&gt;可灵AI 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/openrouter/2026-12-24/2</id>
+    <title>OpenRouter：四档 ZDR（Provisional/Safety Retention/Standard ZDR/Verified ZD…</title>
+    <updated>2026-12-24T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/openrouter.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;OpenRouter&lt;/strong&gt; · 2026-12-24&lt;/p&gt;&lt;p&gt;四档 ZDR（Provisional/Safety Retention/Standard ZDR/Verified ZDR）生效（需以公告复核）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/openrouter.html&quot;&gt;OpenRouter 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>https://838860610.github.io/ai-policy-tracker/timeline/skyproduction/2026-12-22/0</id>
     <title>SkyProduction（昆仑万维）：SkyProduction 用户服务协议 1.1 运营主体由昆仑万维科技股份有限公司变更为上海天智泓源科技有限公司（页面…</title>
     <updated>2026-12-22T00:00:00+08:00</updated>
     <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/skyproduction.html"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;SkyProduction（昆仑万维）&lt;/strong&gt; · 2026-12-22&lt;/p&gt;&lt;p&gt;SkyProduction 用户服务协议 1.1 运营主体由昆仑万维科技股份有限公司变更为上海天智泓源科技有限公司（页面日期仍为 2026-07-15）；训练授权与退出条款未变&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/skyproduction.html&quot;&gt;SkyProduction（昆仑万维） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/together-ai/2026-12-21/0</id>
+    <title>Together AI：Terms of Service 与 Privacy Policy 更新（Updated 2026-12-21）</title>
+    <updated>2026-12-21T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/together-ai.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Together AI&lt;/strong&gt; · 2026-12-21&lt;/p&gt;&lt;p&gt;Terms of Service 与 Privacy Policy 更新（Updated 2026-12-21）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/together-ai.html&quot;&gt;Together AI 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://838860610.github.io/ai-policy-tracker/timeline/ima/2026-12-18/0</id>
@@ -108,6 +157,13 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;腾讯元宝&lt;/strong&gt; · 2026-12-17&lt;/p&gt;&lt;p&gt;元宝隐私政策更新：1.8 运营活动细化为 1.8.1–1.8.4，新增使用元宝行为数据（对话天数、功能使用次数/记录）、任务完成情况、积分/奖励记录、活动参与记录收集，联合活动与第三方共享必要信息，中奖名单脱敏展示，新增【元宝-月度数据看板】近三个月数据展示；训练条款（1.12）与退出机制未变&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/tencent-yuanbao.html&quot;&gt;腾讯元宝 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/stepcode/2026-12-17/0</id>
+    <title>Step Code（阶跃星辰）：Step Code v0.2.1 发布（官方 Release Notes）</title>
+    <updated>2026-12-17T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/stepcode.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Step Code（阶跃星辰）&lt;/strong&gt; · 2026-12-17&lt;/p&gt;&lt;p&gt;Step Code v0.2.1 发布（官方 Release Notes）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/stepcode.html&quot;&gt;Step Code（阶跃星辰） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>https://838860610.github.io/ai-policy-tracker/timeline/codebuddy/2026-12-17/1</id>
     <title>CodeBuddy（AI 编程助手）：隐私保护声明更名为《腾讯云 WorkBuddy Code 隐私保护声明》：官网改为 workbuddy.cn/code、…</title>
     <updated>2026-12-17T00:00:00+08:00</updated>
@@ -120,6 +176,27 @@
     <updated>2026-12-16T00:00:00+08:00</updated>
     <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/trae.html"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;Trae（AI IDE）&lt;/strong&gt; · 2026-12-16&lt;/p&gt;&lt;p&gt;TRAE 个人版隐私政策（2026/12/09更新、2026/12/16生效）与企业版隐私政策运营主体由北京引力弹弓科技有限公司变更为北京春田知韵科技有限公司（页面新增“TRAE 主体变更公告”）；训练条款(11)与企业版不训练条款(2.2.4)未变&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/trae.html&quot;&gt;Trae（AI IDE） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/replit/2026-12-16/2</id>
+    <title>Replit（Agent / App Builder）：Replit 宣布收购 Cline</title>
+    <updated>2026-12-16T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/replit.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Replit（Agent / App Builder）&lt;/strong&gt; · 2026-12-16&lt;/p&gt;&lt;p&gt;Replit 宣布收购 Cline；Cline 关闭新注册与云任务&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/replit.html&quot;&gt;Replit（Agent / App Builder） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/microsoft-copilot/2026-12-16/2</id>
+    <title>Microsoft Copilot（个人版 / Microsoft 365 Copilot）：个人版透明度说明更新</title>
+    <updated>2026-12-16T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/microsoft-copilot.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Microsoft Copilot（个人版 / Microsoft 365 Copilot）&lt;/strong&gt; · 2026-12-16&lt;/p&gt;&lt;p&gt;个人版透明度说明更新&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/microsoft-copilot.html&quot;&gt;Microsoft Copilot（个人版 / Microsoft 365 Copilot） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/sakana-code/2026-12-15/2</id>
+    <title>Sakana Code（Sakana AI）：Sakana Code 与 Fugu Max v2 发布</title>
+    <updated>2026-12-15T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/sakana-code.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Sakana Code（Sakana AI）&lt;/strong&gt; · 2026-12-15&lt;/p&gt;&lt;p&gt;Sakana Code 与 Fugu Max v2 发布&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/sakana-code.html&quot;&gt;Sakana Code（Sakana AI） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://838860610.github.io/ai-policy-tracker/timeline/keling-api/2026-12-15/1</id>
@@ -143,6 +220,13 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;Gemini&lt;/strong&gt; · 2026-12-14&lt;/p&gt;&lt;p&gt;Gemini 应用隐私信息中心更新：新增“Google 信息”关联应用说明（默认关闭、端到端加密、私密 AI 计算系统、未使用消息不训练；共享到 Gemini 的消息信息按历史记录规则并依设置训练）与“主动帮助”说明（需开启历史记录与任务，后台检查使用对话/任务/记忆/关联应用，主动更新保存于历史记录并按隐私声明使用）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/gemini.html&quot;&gt;Gemini 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/xai-grok/2026-12-11/2</id>
+    <title>Grok（xAI / SpaceX Super Intelligence）：隐私政策更新（Last Updated 2026-12-11）</title>
+    <updated>2026-12-11T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/xai-grok.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Grok（xAI / SpaceX Super Intelligence）&lt;/strong&gt; · 2026-12-11&lt;/p&gt;&lt;p&gt;隐私政策更新（Last Updated 2026-12-11）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/xai-grok.html&quot;&gt;Grok（xAI / SpaceX Super Intelligence） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>https://838860610.github.io/ai-policy-tracker/timeline/minimax/2026-12-11/2</id>
     <title>MiniMax（海螺 AI / 开放平台）：海螺AI隐私政策更新（2026-12-04更新、2026-12-11生效）：删除设备标识 IMEI/MEID 及“*人脸…</title>
     <updated>2026-12-11T00:00:00+08:00</updated>
@@ -164,6 +248,13 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;Gemini&lt;/strong&gt; · 2026-12-10&lt;/p&gt;&lt;p&gt;Gemini for Workspace 隐私信息中心更新：新增 Gemini for Business 标准团队版方案（含 Workspace 随附版）覆盖与保留/合规说明（Workspace 随附标准团队方案数据无限期保留、无保险柜/自助导出；独立标准团队版默认 60 天）；Gemini Notebook 提示和回答保留期限改为遵循《云端数据处理附录》第6条；不训练承诺未变&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/gemini.html&quot;&gt;Gemini 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/antigravity/2026-12-10/0</id>
+    <title>Google Antigravity：Google Privacy Policy 生效（Effective 2026-12-10）</title>
+    <updated>2026-12-10T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/antigravity.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Google Antigravity&lt;/strong&gt; · 2026-12-10&lt;/p&gt;&lt;p&gt;Google Privacy Policy 生效（Effective 2026-12-10）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/antigravity.html&quot;&gt;Google Antigravity 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>https://838860610.github.io/ai-policy-tracker/timeline/keling-api/2026-12-09/0</id>
     <title>可灵 AI 开放平台：《可灵AI API付费服务协议》重写（北京可灵科技有限公司）：删除旧版数据/留存/权属条款，损害赔偿上限为事件发生前六个…</title>
     <updated>2026-12-09T00:00:00+08:00</updated>
@@ -178,11 +269,25 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;豆包&lt;/strong&gt; · 2026-12-09&lt;/p&gt;&lt;p&gt;隐私政策更新（更新2026-12-02/生效2026-12-09）：新增 1.10 PICO豆包助手——PICO 设备可使用豆包语音助手，处理应用安装列表、当前打开应用列表、窗口ID、系统性能状态等设备数据与语音指令；新增环境理解（截取共享屏幕画面）与'允许豆包点击操作'（代用户点击、收集页面 view 框架信息，可随时关闭）；原 1.10 个人版优化与改进顺延为 1.11，训练条款与四类开关文字未变；企业版 1.6 数据归属条款未变&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/doubao.html&quot;&gt;豆包 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/sakana-code/2026-12-08/1</id>
+    <title>Sakana Code（Sakana AI）：Sakana Code Privacy Policy 更新（2026-12-08）</title>
+    <updated>2026-12-08T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/sakana-code.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Sakana Code（Sakana AI）&lt;/strong&gt; · 2026-12-08&lt;/p&gt;&lt;p&gt;Sakana Code Privacy Policy 更新（2026-12-08）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/sakana-code.html&quot;&gt;Sakana Code（Sakana AI） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>https://838860610.github.io/ai-policy-tracker/timeline/zai/2026-12-05/0</id>
     <title>Z.ai（智谱全球 AI 助手）：Z.ai 条款迁移与更新：docs.z.ai/legal-agreement/terms-of-use 与 privac…</title>
     <updated>2026-12-05T00:00:00+08:00</updated>
     <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/zai.html"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;Z.ai（智谱全球 AI 助手）&lt;/strong&gt; · 2026-12-05&lt;/p&gt;&lt;p&gt;Z.ai 条款迁移与更新：docs.z.ai/legal-agreement/terms-of-use 与 privacy-policy（2026-12-05更新）拆分 Consumer/Business Services；Consumer 去标识化后用于训练/优化并新增设置内退出与邮件 user_feedback@z.ai；API/Business 明示不训练（防滥用/安全/反馈排障例外），零数据保留单独协议优先；原 chat.z.ai 条款页变为 SPA 空壳&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/zai.html&quot;&gt;Z.ai（智谱全球 AI 助手） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/kiro/2026-12-04/0</id>
+    <title>Kiro（AWS）：AWS Service Terms 更新（2026-12-04）</title>
+    <updated>2026-12-04T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/kiro.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Kiro（AWS）&lt;/strong&gt; · 2026-12-04&lt;/p&gt;&lt;p&gt;AWS Service Terms 更新（2026-12-04）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/kiro.html&quot;&gt;Kiro（AWS） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://838860610.github.io/ai-policy-tracker/timeline/codebuddy/2026-12-04/0</id>
@@ -192,11 +297,53 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;CodeBuddy（AI 编程助手）&lt;/strong&gt; · 2026-12-04&lt;/p&gt;&lt;p&gt;隐私保护声明更新：新增'体验优化计划'开关，退出方式由联系第十一条改为「CodeBuddy 设置-通用偏好-体验优化计划」；2.7.3 删除'例如模型训练'示例（'不存储您的代码，也不会将其用于其他未经您授权的场景'表述保留）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/codebuddy.html&quot;&gt;CodeBuddy（AI 编程助手） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/amazon-bedrock/2026-12-04/0</id>
+    <title>Amazon Bedrock / Nova / Ergo（AWS）：AWS Service Terms 更新（Last Updated 2026-12-04）</title>
+    <updated>2026-12-04T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/amazon-bedrock.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Amazon Bedrock / Nova / Ergo（AWS）&lt;/strong&gt; · 2026-12-04&lt;/p&gt;&lt;p&gt;AWS Service Terms 更新（Last Updated 2026-12-04）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/amazon-bedrock.html&quot;&gt;Amazon Bedrock / Nova / Ergo（AWS） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/openrouter/2026-12-02/1</id>
+    <title>OpenRouter：Privacy Policy 更新（Last Updated 2026-12-02）</title>
+    <updated>2026-12-02T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/openrouter.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;OpenRouter&lt;/strong&gt; · 2026-12-02&lt;/p&gt;&lt;p&gt;Privacy Policy 更新（Last Updated 2026-12-02）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/openrouter.html&quot;&gt;OpenRouter 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/meta-ai/2026-12-02/1</id>
+    <title>Meta AI / Meta Model API（Muse）：Meta Model API Terms 更新（Last updated 2026-12-02）</title>
+    <updated>2026-12-02T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/meta-ai.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Meta AI / Meta Model API（Muse）&lt;/strong&gt; · 2026-12-02&lt;/p&gt;&lt;p&gt;Meta Model API Terms 更新（Last updated 2026-12-02）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/meta-ai.html&quot;&gt;Meta AI / Meta Model API（Muse） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/sakana-code/2026-12-01/0</id>
+    <title>Sakana Code（Sakana AI）：Sakana AI API Terms of Service 生效（2026-12-01）</title>
+    <updated>2026-12-01T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/sakana-code.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Sakana Code（Sakana AI）&lt;/strong&gt; · 2026-12-01&lt;/p&gt;&lt;p&gt;Sakana AI API Terms of Service 生效（2026-12-01）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/sakana-code.html&quot;&gt;Sakana Code（Sakana AI） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/opencode/2026-12-01/1</id>
+    <title>OpenCode：Privacy Policy 生效（Effective 2026-12-01）</title>
+    <updated>2026-12-01T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/opencode.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;OpenCode&lt;/strong&gt; · 2026-12-01&lt;/p&gt;&lt;p&gt;Privacy Policy 生效（Effective 2026-12-01）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/opencode.html&quot;&gt;OpenCode 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>https://838860610.github.io/ai-policy-tracker/timeline/workbuddy/2026-11-30/1</id>
     <title>WorkBuddy（AI 办公智能体）：隐私指引更新：新增3.19个性化推荐——开关开启时使用输入信息（文本、图片、操作指令等）及使用行为信息（点击、浏览、采纳…</title>
     <updated>2026-11-30T00:00:00+08:00</updated>
     <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/workbuddy.html"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;WorkBuddy（AI 办公智能体）&lt;/strong&gt; · 2026-11-30&lt;/p&gt;&lt;p&gt;隐私指引更新：新增3.19个性化推荐——开关开启时使用输入信息（文本、图片、操作指令等）及使用行为信息（点击、浏览、采纳、反馈），经算法匹配排序生成个性化任务建议，可在“设置-个性化（首页任务推荐/对话后续推荐）”关闭；训练与留存条款未变&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/workbuddy.html&quot;&gt;WorkBuddy（AI 办公智能体） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/antigravity/2026-11-30/1</id>
+    <title>Google Antigravity：Antigravity 附加条款第 6 条改写（公开报道</title>
+    <updated>2026-11-30T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/antigravity.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Google Antigravity&lt;/strong&gt; · 2026-11-30&lt;/p&gt;&lt;p&gt;Antigravity 附加条款第 6 条改写（公开报道；页面未标注生效日）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/antigravity.html&quot;&gt;Google Antigravity 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://838860610.github.io/ai-policy-tracker/timeline/qoder-cn/2026-11-27/0</id>
@@ -213,11 +360,25 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;豆包&lt;/strong&gt; · 2026-11-26&lt;/p&gt;&lt;p&gt;隐私政策更新：AI创作新增上传参考素材时读取设备图片、视频、音频数据；个性化推荐新增应用安装列表信息；编程应用支持通过豆包或飞书删除/管理/发布/分享；补充鸿蒙客户端注销路径与个人信息保护负责人说明。企业版数据归属、按组织指示处理及训练相关条款未变&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/doubao.html&quot;&gt;豆包 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/xiaohuanxiong/2026-11-25/0</id>
+    <title>商汤小浣熊 RaccoonWork（代码小浣熊 / 办公小浣熊）：商汤小浣熊RaccoonWork隐私政策更新及生效（2026-11-25）</title>
+    <updated>2026-11-25T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/xiaohuanxiong.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;商汤小浣熊 RaccoonWork（代码小浣熊 / 办公小浣熊）&lt;/strong&gt; · 2026-11-25&lt;/p&gt;&lt;p&gt;商汤小浣熊RaccoonWork隐私政策更新及生效（2026-11-25）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/xiaohuanxiong.html&quot;&gt;商汤小浣熊 RaccoonWork（代码小浣熊 / 办公小浣熊） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>https://838860610.github.io/ai-policy-tracker/timeline/trae/2026-11-25/1</id>
     <title>Trae（AI IDE）：个人版隐私政策发布新版（2026-12-02生效）：统一豆包飞书账号并新增实名、豆包会员联动、TRAE宝对话/设备/记忆…</title>
     <updated>2026-11-25T00:00:00+08:00</updated>
     <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/trae.html"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;Trae（AI IDE）&lt;/strong&gt; · 2026-11-25&lt;/p&gt;&lt;p&gt;个人版隐私政策发布新版（2026-12-02生效）：统一豆包飞书账号并新增实名、豆包会员联动、TRAE宝对话/设备/记忆云端同步及注销入口；本地代码库索引可能上传服务器，仅服务器收到的明文处理后永久删除、保留嵌入与元数据。训练条款未变&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/trae.html&quot;&gt;Trae（AI IDE） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/opencode/2026-11-25/0</id>
+    <title>OpenCode：Terms of Use 生效（Effective 2026-11-25）</title>
+    <updated>2026-11-25T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/opencode.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;OpenCode&lt;/strong&gt; · 2026-11-25&lt;/p&gt;&lt;p&gt;Terms of Use 生效（Effective 2026-11-25）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/opencode.html&quot;&gt;OpenCode 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://838860610.github.io/ai-policy-tracker/timeline/minimax/2026-11-24/1</id>
@@ -248,11 +409,39 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;Trae（AI IDE）&lt;/strong&gt; · 2026-11-18&lt;/p&gt;&lt;p&gt;企业版隐私政策新版生效：新增豆包飞书账号登录与账号信息收集、TRAE 企业版开通情况/资源配置/消耗数据同步、统一账号体系状态同步；不训练条款由2.2.2调整为2.2.4，训练承诺范围及例外未变；存储条款人称由“你”改为“您”&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/trae.html&quot;&gt;Trae（AI IDE） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
   </entry>
   <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/kiro/2026-11-17/1</id>
+    <title>Kiro（AWS）：AWS Privacy Notice 更新（2026-11-17）</title>
+    <updated>2026-11-17T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/kiro.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Kiro（AWS）&lt;/strong&gt; · 2026-11-17&lt;/p&gt;&lt;p&gt;AWS Privacy Notice 更新（2026-11-17）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/kiro.html&quot;&gt;Kiro（AWS） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <id>https://838860610.github.io/ai-policy-tracker/timeline/gemini/2026-11-17/0</id>
     <title>Gemini：个人版隐私信息中心更新：临时对话及关闭历史记录后的对话保留由72小时改为约两个月</title>
     <updated>2026-11-17T00:00:00+08:00</updated>
     <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/gemini.html"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;Gemini&lt;/strong&gt; · 2026-11-17&lt;/p&gt;&lt;p&gt;个人版隐私信息中心更新：临时对话及关闭历史记录后的对话保留由72小时改为约两个月；对话训练与音频/Gemini Live 改进拆成独立设置；关闭对话训练后仍可能审核并以其他方式改进服务；明确删除历史记录不删除远程浏览器/代码执行数据及短信，短信任务未经端到端加密&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/gemini.html&quot;&gt;Gemini 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/amazon-bedrock/2026-11-17/1</id>
+    <title>Amazon Bedrock / Nova / Ergo（AWS）：AWS Privacy Notice 更新（Last Updated 2026-11-17）</title>
+    <updated>2026-11-17T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/amazon-bedrock.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Amazon Bedrock / Nova / Ergo（AWS）&lt;/strong&gt; · 2026-11-17&lt;/p&gt;&lt;p&gt;AWS Privacy Notice 更新（Last Updated 2026-11-17）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/amazon-bedrock.html&quot;&gt;Amazon Bedrock / Nova / Ergo（AWS） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/windsurf/2026-11-16/0</id>
+    <title>Windsurf（Cognition）：Platform Terms of Service 更新（2026-11-16）</title>
+    <updated>2026-11-16T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/windsurf.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Windsurf（Cognition）&lt;/strong&gt; · 2026-11-16&lt;/p&gt;&lt;p&gt;Platform Terms of Service 更新（2026-11-16）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/windsurf.html&quot;&gt;Windsurf（Cognition） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/devin/2026-11-16/0</id>
+    <title>Devin（Cognition）：Platform Terms of Service 更新（2026-11-16）</title>
+    <updated>2026-11-16T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/devin.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Devin（Cognition）&lt;/strong&gt; · 2026-11-16&lt;/p&gt;&lt;p&gt;Platform Terms of Service 更新（2026-11-16）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/devin.html&quot;&gt;Devin（Cognition） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://838860610.github.io/ai-policy-tracker/timeline/minimax/2026-11-13/0</id>
@@ -269,66 +458,10 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;GLM Coding Plan（智谱）&lt;/strong&gt; · 2026-11-13&lt;/p&gt;&lt;p&gt;订阅及自动续费协议新版生效：新增'单次购买套餐特别条款'专章（额度到期自动失效不退还、禁标准 API 调用、违规转售 5 倍违约金）；责任限额由'最近一个自然月消费总额'收窄为'引发责任的单产品实际消耗费用（不含赠送/优惠券/预付未消耗）'&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/glm-coding-plan.html&quot;&gt;GLM Coding Plan（智谱） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
   </entry>
   <entry>
-    <id>https://838860610.github.io/ai-policy-tracker/timeline/tencent-yuanbao/2026-11-05/5</id>
-    <title>腾讯元宝：2026-10-29版用户服务协议生效（隐私政策同日改版）：训练模式从加入式翻转为退出式——默认授予许可用于'质量分析、…</title>
-    <updated>2026-11-05T00:00:00+08:00</updated>
-    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/tencent-yuanbao.html"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;腾讯元宝&lt;/strong&gt; · 2026-11-05&lt;/p&gt;&lt;p&gt;2026-10-29版用户服务协议生效（隐私政策同日改版）：训练模式从加入式翻转为退出式——默认授予许可用于'质量分析、模型训练和服务优化'，'体验优化计划'由加入开关变为关闭开关&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/tencent-yuanbao.html&quot;&gt;腾讯元宝 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://838860610.github.io/ai-policy-tracker/timeline/autoclaw/2026-10-27/0</id>
-    <title>AutoClaw（智谱本地智能体，澳龙）：新版用户协议生效：删除'不可撤销、免费、全球范围、可分许可使用权（模型服务优化与产品推广宣传）'条款</title>
-    <updated>2026-10-27T00:00:00+08:00</updated>
-    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/autoclaw.html"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;AutoClaw（智谱本地智能体，澳龙）&lt;/strong&gt; · 2026-10-27&lt;/p&gt;&lt;p&gt;新版用户协议生效：删除'不可撤销、免费、全球范围、可分许可使用权（模型服务优化与产品推广宣传）'条款；新增'团队服务特别约定'专章（团队数据未经单独同意原则上不用于模型训练或产品优化）；明确非个人信息不因上传、发布发生知识产权等权利转移&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/autoclaw.html&quot;&gt;AutoClaw（智谱本地智能体，澳龙） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://838860610.github.io/ai-policy-tracker/timeline/kimi/2026-08-31/0</id>
-    <title>Kimi：现行用户服务协议生效（更新 2026-08-24）：授予免费使用权将输入输出内容用于'模型服务优化'（默认开启，退出需联…</title>
-    <updated>2026-08-31T00:00:00+08:00</updated>
-    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/kimi.html"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Kimi&lt;/strong&gt; · 2026-08-31&lt;/p&gt;&lt;p&gt;现行用户服务协议生效（更新 2026-08-24）：授予免费使用权将输入输出内容用于'模型服务优化'（默认开启，退出需联系 support@moonshot.cn）；2025 年旧版的'全球、永久、可转让、品牌推广'授权表述已移除（2026-08-30 复核确认）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/kimi.html&quot;&gt;Kimi 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://838860610.github.io/ai-policy-tracker/timeline/tencent-yuanbao/2025-12-13/4</id>
-    <title>腾讯元宝：新版用户服务协议生效：5.4确认默认不用于模型优化（'体验优化计划'为加入式），旧版'不可撤销、永久、可转让'授权表述已…</title>
-    <updated>2025-12-13T00:00:00+08:00</updated>
-    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/tencent-yuanbao.html"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;腾讯元宝&lt;/strong&gt; · 2025-12-13&lt;/p&gt;&lt;p&gt;新版用户服务协议生效：5.4确认默认不用于模型优化（'体验优化计划'为加入式），旧版'不可撤销、永久、可转让'授权表述已移除&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/tencent-yuanbao.html&quot;&gt;腾讯元宝 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://838860610.github.io/ai-policy-tracker/timeline/claude/2025-10-08/0</id>
-    <title>Claude：消费者条款（页面 Effective Oct 8, 2025）允许将 Materials 用于模型训练，除非通过账户设置…</title>
-    <updated>2025-10-08T00:00:00+08:00</updated>
-    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/claude.html"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Claude&lt;/strong&gt; · 2025-10-08&lt;/p&gt;&lt;p&gt;消费者条款（页面 Effective Oct 8, 2025）允许将 Materials 用于模型训练，除非通过账户设置退出；反馈及安全审查材料另有例外，商业版不受影响&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/claude.html&quot;&gt;Claude 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://838860610.github.io/ai-policy-tracker/timeline/tencent-yuanbao/2025-03-05/3</id>
-    <title>腾讯元宝：第三次修改：新增'体验优化计划'开关，默认关闭，用户内容不会用于大模型优化</title>
-    <updated>2025-03-05T00:00:00+08:00</updated>
-    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/tencent-yuanbao.html"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;腾讯元宝&lt;/strong&gt; · 2025-03-05&lt;/p&gt;&lt;p&gt;第三次修改：新增'体验优化计划'开关，默认关闭，用户内容不会用于大模型优化&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/tencent-yuanbao.html&quot;&gt;腾讯元宝 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://838860610.github.io/ai-policy-tracker/timeline/tencent-yuanbao/2025-03-03/2</id>
-    <title>腾讯元宝：第二次修改：进一步调整</title>
-    <updated>2025-03-03T00:00:00+08:00</updated>
-    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/tencent-yuanbao.html"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;腾讯元宝&lt;/strong&gt; · 2025-03-03&lt;/p&gt;&lt;p&gt;第二次修改：进一步调整&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/tencent-yuanbao.html&quot;&gt;腾讯元宝 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://838860610.github.io/ai-policy-tracker/timeline/tencent-yuanbao/2025-03-01/1</id>
-    <title>腾讯元宝：第一次修改：调整使用权范围</title>
-    <updated>2025-03-01T00:00:00+08:00</updated>
-    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/tencent-yuanbao.html"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;腾讯元宝&lt;/strong&gt; · 2025-03-01&lt;/p&gt;&lt;p&gt;第一次修改：调整使用权范围&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/tencent-yuanbao.html&quot;&gt;腾讯元宝 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://838860610.github.io/ai-policy-tracker/timeline/tencent-yuanbao/2025-02/0</id>
-    <title>腾讯元宝：初始协议被发现包含宽泛的使用权条款，引发争议</title>
-    <updated>2025-02-01T00:00:00+08:00</updated>
-    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/tencent-yuanbao.html"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;腾讯元宝&lt;/strong&gt; · 2025-02&lt;/p&gt;&lt;p&gt;初始协议被发现包含宽泛的使用权条款，引发争议&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/tencent-yuanbao.html&quot;&gt;腾讯元宝 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/cursor/2026-11-06/1</id>
+    <title>Cursor：Privacy Policy 更新（2026-11-06）</title>
+    <updated>2026-11-06T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/cursor.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Cursor&lt;/strong&gt; · 2026-11-06&lt;/p&gt;&lt;p&gt;Privacy Policy 更新（2026-11-06）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/cursor.html&quot;&gt;Cursor 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
   </entry>
 </feed>

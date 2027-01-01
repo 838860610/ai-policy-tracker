@@ -1193,7 +1193,7 @@ class TestPolicyLogic(unittest.TestCase):
         self.pl = load_script("policy_logic")
 
     def test_explicit_training_status_matches_data(self):
-        """迁移不变量：全库 63 个版本的显式 training_status 必须与推导函数
+        """迁移不变量：全库 99 个版本的显式 training_status 必须与推导函数
         输出一致——不一致说明数据被手改后口径漂移（提交前就该发现）。"""
         checked = 0
         for pid in json.load(open(os.path.join(DATA_DIR, "products.json"),
@@ -1207,7 +1207,7 @@ class TestPolicyLogic(unittest.TestCase):
                 self.assertEqual(v.get("training_status"),
                                  self.pl.infer_training_status(v),
                                  f"{pid}:{tier} 显式 training_status 与推导不一致")
-        self.assertEqual(checked, 63)
+        self.assertEqual(checked, 99)
 
     def test_opt_out_class_mapping(self):
         cases = [

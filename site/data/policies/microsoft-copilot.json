@@ -1,0 +1,85 @@
+{
+  "id": "microsoft-copilot",
+  "name": "Microsoft Copilot（个人版 / Microsoft 365 Copilot）",
+  "company": "Microsoft Corporation",
+  "region": "美国",
+  "icon": "🪟",
+  "description": "Microsoft Copilot 个人版与企业版双口径：个人版对话可能用于训练（可关闭，旧版对话默认保留 18 个月）；Microsoft 365 企业版受 EDP 约束，不用于训练基础模型；Copilot Health 不训练。",
+  "product_url": "https://copilot.microsoft.com",
+  "policy_url": "https://www.microsoft.com/en-us/privacy/privacystatement",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "toc": {
+      "label": "个人版（Microsoft Copilot）",
+      "used_for_training": true,
+      "training_status": "default_on_opt_out",
+      "training_note": "个人版 Copilot 对话可能用于训练（可退出）；旧版对话活动默认保留 18 个月；新版 App 自 2026-08-18 上线；Copilot Health 健康信息不训练。",
+      "default_state": "默认开启（个人版对话可能用于训练生成式 AI 模型，可关闭）",
+      "opt_out": "设置开关",
+      "opt_out_method": "可在 Copilot 设置中选择不使用对话活动进行模型训练；可删除单个对话或全部历史",
+      "deidentified": true,
+      "data_retention": "旧版 FAQ 载明对话活动默认保留 18 个月；新版 App（2026-08-18 起）以透明度说明/隐私声明为准",
+      "copyright": "用户保留输入内容权利；输出仅供使用，需自行核查准确性",
+      "other_uses": "提供/改进 Copilot、个性化、训练 AI 模型、安全合规",
+      "risk_level": "yellow",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": true
+      },
+      "key_clauses": [
+        "As part of our efforts to improve and develop our products, we may use your data to develop, train, and fine-tune our AI models, including large language models (LLMs).（Microsoft Privacy Statement，Last Updated 2026-11）",
+        "It is not used to develop or train generative AI models, and it is not used for advertising or marketing purposes.（Microsoft Privacy Statement · Copilot Health）"
+      ],
+      "policy_link": "https://www.microsoft.com/en-us/privacy/privacystatement",
+      "last_verified": "2027-01-02"
+    },
+    "tob": {
+      "label": "Microsoft 365 Copilot（企业 EDP）",
+      "used_for_training": false,
+      "training_status": "explicit_no",
+      "training_note": "Microsoft 365 Copilot 受 EDP 与 Product Terms 约束：提示、响应及 Copilot 访问的数据不用于训练 Microsoft 基础模型；个人版与企业在同一产品名下口径相反，需分版本展示。",
+      "default_state": "默认不训练（EDP 承诺）",
+      "opt_out": "无需退出",
+      "opt_out_method": "默认即不训练；企业按 Product Terms/DPA/EDP 处理",
+      "deidentified": true,
+      "data_retention": "按企业合同/EDP；具体留存由组织配置与合同约定",
+      "copyright": "客户保留内容所有权；按 Microsoft 产品条款",
+      "other_uses": "提供企业服务、安全合规；不用于训练基础模型",
+      "risk_level": "yellow",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": false
+      },
+      "key_clauses": [
+        "The most important point: your prompts, responses, and the data Copilot accesses are not used to train Microsoft's foundation AI models.（Microsoft Learn · Enterprise Data Protection）",
+        "Enterprise Data Protection (EDP) defines how your data is handled when you use Microsoft Copilot and Copilot Chat under Microsoft's Product Terms and Data Protection Addendum.（Microsoft Learn · Enterprise Data Protection）"
+      ],
+      "policy_link": "https://learn.microsoft.com/en-us/training/modules/get-ready-work-microsoft-365-copilot/3-data-security-copilot",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "timeline": [
+    {
+      "date": "2026-08-18",
+      "event": "新版 Microsoft Copilot 应用上线（Web/桌面/移动）"
+    },
+    {
+      "date": "2026-12-31",
+      "event": "旧版 Copilot 内容迁移截止"
+    },
+    {
+      "date": "2026-12-16",
+      "event": "个人版透明度说明更新"
+    }
+  ],
+  "analysis_summary": "Microsoft Copilot 个人版与企业版双口径：个人版对话可能用于训练（可关闭，旧版对话默认保留 18 个月）；Microsoft 365 企业版受 EDP 约束，不用于训练基础模型；Copilot Health 不训练。",
+  "key_findings": [
+    "个人版：可能用于训练（可退出）；Microsoft 365 企业版：EDP 下不用于训练基础模型；Copilot Health：不训练。",
+    "个人版对话历史默认保存（旧版 FAQ：18 个月）；企业按 EDP/合同；隐私声明按提供产品/法律/安全等必要期限保留。",
+    "新增：现有清单无 Microsoft。需区分个人版与 Microsoft 365 企业版（训练口径相反）；2026-12-31 旧版 App 内容迁移是近期变更点。"
+  ],
+  "recommendations": [
+    "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+    "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+  ]
+}

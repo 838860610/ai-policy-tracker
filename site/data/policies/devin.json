@@ -1,0 +1,83 @@
+{
+  "id": "devin",
+  "name": "Devin（Cognition）",
+  "company": "Cognition AI, Inc.",
+  "region": "美国",
+  "icon": "🧑‍💻",
+  "description": "Devin（Cognition）云端编程智能体：默认可能用于训练，付费档可关闭 Allow training 后对模型提供商启用 ZDR；Teams 仅管理员操作；Enterprise 需事先书面同意（官方文档存在口径差异）；输出归客户知识产权。",
+  "product_url": "https://devin.ai",
+  "policy_url": "https://docs.devin.ai/admin/security",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "toc": {
+      "label": "个人/付费团队",
+      "used_for_training": true,
+      "training_status": "default_on_opt_out",
+      "training_note": "默认可能将客户数据用于模型训练；付费档可关闭 Allow training，关闭后不用于训练并对模型提供商启用 ZDR；Teams 仅管理员操作；Enterprise 需事先书面同意（官方文档存在“默认不训练”表述差异，需复核）。",
+      "default_state": "默认开启（默认可能用于训练；付费档可退出）",
+      "opt_out": "设置开关",
+      "opt_out_method": "付费档 Settings > General > Data controls & privacy 关闭 Allow training；Teams 仅管理员可操作",
+      "deidentified": false,
+      "data_retention": "客户关系期间保留（除非另有约定）；Feedback/交互数据按需保留；opt-out 后模型提供商侧 ZDR（安全/法律例外）",
+      "copyright": "输出归客户知识产权；不得用于逆向/竞争 Devin 的模型训练",
+      "other_uses": "提供/改进 Devin、模型训练、安全与 AUP 审查",
+      "risk_level": "red",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": false
+      },
+      "key_clauses": [
+        "By default, we may use your data for model training purposes to improve and enhance the Services.（Devin Security 文档）",
+        "If you’re on a paid plan, you can opt out at any time by turning off Allow training under Data controls & privacy in Settings > General.（Devin Security 文档）",
+        "After you opt out, your data will not be used for training and Zero Data Retention will be enabled with our model providers.（Devin Security 文档）",
+        "If you are an Enterprise customer, we will never train on your data without your express prior written consent.（Devin Security 文档）"
+      ],
+      "policy_link": "https://docs.devin.ai/admin/security",
+      "last_verified": "2027-01-02"
+    },
+    "tob": {
+      "label": "Enterprise（合同）",
+      "used_for_training": false,
+      "training_status": "explicit_no",
+      "training_note": "Enterprise 客户未经事先明确书面同意不训练；专用部署数据留在客户租户；注意另一份官方安全文档称“默认不训练”，与管理员文档“默认可能训练”存在口径差异。",
+      "default_state": "默认不训练（须事先明确书面同意）",
+      "opt_out": "无需退出",
+      "opt_out_method": "默认即不训练；Enterprise 未经事先明确书面同意不得训练",
+      "deidentified": true,
+      "data_retention": "按企业合同与专用部署约定；客户数据留存于客户租户（专用部署）",
+      "copyright": "输出归客户知识产权",
+      "other_uses": "提供企业服务、安全合规；不用于训练",
+      "risk_level": "yellow",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": false
+      },
+      "key_clauses": [
+        "By default, Cognition does not train its models on customer data or code.（Devin Enterprise Security）",
+        "For Enterprise customers using dedicated deployments, all customer data remains within the customer’s tenant.（Devin Enterprise Security）"
+      ],
+      "policy_link": "https://docs.devin.ai/enterprise/security-access/security",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "timeline": [
+    {
+      "date": "2026-11-16",
+      "event": "Platform Terms of Service 更新（2026-11-16）"
+    },
+    {
+      "date": "2026-10-26",
+      "event": "Cognition Privacy Policy 更新（2026-10-26）"
+    }
+  ],
+  "analysis_summary": "Devin（Cognition）云端编程智能体：默认可能用于训练，付费档可关闭 Allow training 后对模型提供商启用 ZDR；Teams 仅管理员操作；Enterprise 需事先书面同意（官方文档存在口径差异）；输出归客户知识产权。",
+  "key_findings": [
+    "默认可能训练；付费档可 opt-out；Teams 管理员操作；Enterprise 需书面同意（文档存在矛盾）。",
+    "客户关系期间保留（除非另有约定）；Feedback/交互数据按需要保留；opt-out 后模型提供商侧 ZDR（安全/法律例外）。",
+    "新增：现有清单无 Devin/Cognition。建议与 Windsurf 共用政策监控源；标注 Enterprise 训练口径的文档不一致。"
+  ],
+  "recommendations": [
+    "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+    "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+  ]
+}

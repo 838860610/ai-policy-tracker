@@ -1,0 +1,55 @@
+{
+  "id": "perplexity",
+  "name": "Perplexity（含 Perplexity for Engineering）",
+  "company": "Perplexity AI, Inc.",
+  "region": "美国",
+  "icon": "🔎",
+  "description": "Perplexity 消费版（含 Perplexity for Engineering）：输入输出可用于改进/创建服务与 AI 模型，无独立训练退出开关；Email Assistant 邮件内容除外；Enterprise/API 适用 DPA。",
+  "product_url": "https://www.perplexity.ai",
+  "policy_url": "https://www.perplexity.ai/hub/legal/privacy-notice",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "toc": {
+      "label": "个人版（消费者）",
+      "used_for_training": true,
+      "training_status": "default_on_opt_out",
+      "training_note": "消费者隐私声明将输入输出用于“改进或创建服务与产品，包括我们的 AI 模型”；未提供独立训练退出开关；Email Assistant 邮件内容明确不用于训练。",
+      "default_state": "默认开启（用于改进/创建服务与产品，包括 AI 模型）",
+      "opt_out": "未明示退出机制",
+      "opt_out_method": "未提供独立训练退出开关；可撤回同意、反对/限制处理、删除账户（可能影响服务）",
+      "deidentified": false,
+      "data_retention": "按实现目的所需期限保留，无固定天数；法律/会计/争议可延长；备份可依法保留",
+      "copyright": "用户保留输入内容权利；输出按条款使用",
+      "other_uses": "提供/改进服务、开发 AI 模型、安全合规",
+      "risk_level": "red",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": true
+      },
+      "key_clauses": [
+        "This notice does not apply to data collected through Perplexity's Enterprise and API offerings where we act as a service provider or processor（Perplexity Privacy Notice · Scope，Last updated 2027-01-01）",
+        "Improve or create services and products, including our AI models.（Perplexity Privacy Notice · How We Use Data）",
+        "We do not use the content of emails to create, train, improve, or fine-tune AI models.（Perplexity Privacy Notice · Email Assistant）"
+      ],
+      "policy_link": "https://www.perplexity.ai/hub/legal/privacy-notice",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "timeline": [
+    {
+      "date": "2027-01-01",
+      "event": "Privacy Notice 更新（Last updated 2027-01-01）"
+    }
+  ],
+  "analysis_summary": "Perplexity 消费版（含 Perplexity for Engineering）：输入输出可用于改进/创建服务与 AI 模型，无独立训练退出开关；Email Assistant 邮件内容除外；Enterprise/API 适用 DPA。",
+  "key_findings": [
+    "消费版：可能用于模型训练/改进（legitimate interest/consent）；无专门训练 opt-out；Email Assistant 邮件内容除外；Enterprise/API 按 processor 条款。",
+    "按实现隐私声明目的所需期限保留，无固定天数；法律、会计、争议解决等可延长；备份文件可依法保留历史数据。",
+    "新增：现有清单无 Perplexity。Perplexity for Engineering 为 2026-12-17 发布的编程智能体，随 Pro/Max 使用，建议作为同一条目下的产品线而非另建主体；注意 Enterprise/API 不在消费者隐私声明范围。"
+  ],
+  "recommendations": [
+    "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+    "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+  ],
+  "tob_note": "Enterprise/API 场景 Perplexity 作为 service provider/processor，适用 Enterprise Terms 与 DPA，不适用消费者隐私声明。"
+}

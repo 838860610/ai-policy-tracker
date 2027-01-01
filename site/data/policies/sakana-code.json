@@ -1,0 +1,62 @@
+{
+  "id": "sakana-code",
+  "name": "Sakana Code（Sakana AI）",
+  "company": "Sakana AI K.K.",
+  "region": "全球",
+  "icon": "🍣",
+  "description": "Sakana Code 桌面/CLI 编程智能体（Sakana AI）：默认通过 Sakana AI 模型 API 发送消息与上下文，API 输入输出（含文件内容）默认可能用于训练/改进，人工审阅者可查看；可在账户设置/桌面端退出训练（不溯及既往）。",
+  "product_url": "https://sakana.ai/code/",
+  "policy_url": "https://sakana.ai/code/privacy-policy",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "toc": {
+      "label": "个人/开发者（Sakana Code + API）",
+      "used_for_training": true,
+      "training_status": "default_on_opt_out",
+      "training_note": "默认通过 Sakana AI 模型 API 发送消息及对话/文件/工具上下文；API 输入输出（含本地文件/Google Drive 内容）默认可能用于训练和改进模型，人工审阅者可查看；可在账户设置/桌面端退出训练（不溯及既往）；CLI 可配置其他提供商。",
+      "default_state": "默认开启（API 输入输出默认可能用于训练/改进，人工审阅可查看；可退出）",
+      "opt_out": "设置开关",
+      "opt_out_method": "账户设置/桌面端 Settings → General → Data training 退出训练用途；退出不溯及既往",
+      "deidentified": false,
+      "data_retention": "本地数据保留至用户删除（备份可能保留）；支持/遥测/更新服务按必要期限；API 数据按 API 隐私政策",
+      "copyright": "用户保留输入/输出权利（本地文件归用户）；输出按条款",
+      "other_uses": "提供/改进 Sakana 模型与服务、人工安全审阅、遥测（默认关闭）",
+      "risk_level": "red",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": true
+      },
+      "key_clauses": [
+        "Under the API Terms of Service and API Privacy Policy, Sakana AI may by default use inputs and outputs sent to the Sakana AI model API (including local file content or Google Drive content included in a model request) to train and improve its models, and human reviewers may review that content as described in those terms.（Sakana Code Privacy Policy §3，Last updated 2026-12-08）",
+        "You may opt out of training use in your Sakana AI account settings (accessible from Settings → General → Data training in the desktop app) as described in those terms; opting out does not reverse earlier use.（Sakana Code Privacy Policy §3）"
+      ],
+      "policy_link": "https://sakana.ai/code/privacy-policy",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "timeline": [
+    {
+      "date": "2026-12-01",
+      "event": "Sakana AI API Terms of Service 生效（2026-12-01）"
+    },
+    {
+      "date": "2026-12-08",
+      "event": "Sakana Code Privacy Policy 更新（2026-12-08）"
+    },
+    {
+      "date": "2026-12-15",
+      "event": "Sakana Code 与 Fugu Max v2 发布"
+    }
+  ],
+  "analysis_summary": "Sakana Code 桌面/CLI 编程智能体（Sakana AI）：默认通过 Sakana AI 模型 API 发送消息与上下文，API 输入输出（含文件内容）默认可能用于训练/改进，人工审阅者可查看；可在账户设置/桌面端退出训练（不溯及既往）。",
+  "key_findings": [
+    "默认可能用于训练（API 输入输出，含文件内容）；可在账户设置 opt-out（不溯及既往）；人工审阅可能查看。",
+    "本地数据保留至用户删除（备份可能保留）；支持/遥测/更新服务按必要期限；API 数据按 Sakana AI API 隐私政策。",
+    "新增：现有清单无 Sakana AI（2026-12-15 发布 Sakana Code 与 Fugu Max v2）。默认训练 + 人工审阅是主要风险点；需以 API 条款/隐私政策为主监控。"
+  ],
+  "recommendations": [
+    "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+    "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+  ],
+  "tob_note": "未设独立 ToB 块：个人开发者与 API 客户适用同一隐私政策/API 条款；企业另行签约。"
+}

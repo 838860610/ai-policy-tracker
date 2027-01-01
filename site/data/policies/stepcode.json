@@ -1,0 +1,103 @@
+{
+  "id": "stepcode",
+  "name": "Step Code（阶跃星辰）",
+  "company": "阶跃星辰",
+  "region": "中国",
+  "icon": "🪜",
+  "description": "Step Code（阶跃星辰桌面/CLI 编程 Agent，2026-12 发布）：无独立隐私政策；Step Plan 账号沿用《阶跃AI隐私政策》（用户体验计划可关闭，默认开启训练），API Key 沿用《StepFun 开放平台隐私政策》（授权改善服务、无退出机制）。Step Code 自身仅提供匿名使用统计，不含提示词/代码/路径。",
+  "product_url": "https://platform.stepfun.com/docs/zh/step-code/overview",
+  "policy_url": "https://www.stepfun.com/legal/privacy",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "toc": {
+      "label": "Step Plan 账号（沿用阶跃AI隐私政策）",
+      "used_for_training": true,
+      "training_status": "default_on_opt_out",
+      "training_note": "无独立隐私政策；Step Plan 登录沿用《阶跃AI隐私政策》：对话数据可经去标识化用于模型训练，“用户体验计划”开关可关闭；Step Code 自身仅提供匿名使用统计（不含提示词/代码/路径）。",
+      "default_state": "默认开启（沿用阶跃AI“用户体验计划”，可关闭；Step Code 自身仅匿名使用统计开关）",
+      "opt_out": "设置开关",
+      "opt_out_method": "关闭阶跃AI“用户体验计划”；Step Code 的“共享使用数据”仅匿名统计（不含提示词、代码、文件路径），可在系统设置关闭",
+      "deidentified": true,
+      "data_retention": "本地 ~/.stepcode 保存配置/会话/凭证，删除目录可清除；服务端留存未明确说明（详见阶跃AI隐私政策）",
+      "copyright": "未明确（Step Code 以 MIT 开源；输出归属未见专条）",
+      "other_uses": "模型请求经阶跃平台处理；匿名使用统计（不含提示词/代码/路径）可关闭",
+      "risk_level": "yellow",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": false
+      },
+      "key_clauses": [
+        "在经安全加密技术处理、严格去标识化且无法重新识别特定个人的前提下，为调整优化模型的效果我们可能会将您的对话数据用于模型训练。本产品中为您提供了用户体验计划的开关，如果您不希望将数据用于前述目的，您可以按照本产品相关页面指引，选择关闭“用户体验计划”，我们将不再使用您的对话数据用于模型训练。（阶跃AI隐私政策，2026-09-30 版）",
+        "“共享使用数据”用于发送匿名使用统计(不包含提示词、代码或文件路径)，与 CLI 共用设置。（Step Code 文档 · 权限与安全）"
+      ],
+      "policy_link": "https://www.stepfun.com/legal/privacy",
+      "last_verified": "2027-01-02"
+    },
+    "tob": {
+      "label": "开放平台 API Key（沿用 StepFun 开放平台隐私政策）",
+      "used_for_training": true,
+      "training_status": "inferred",
+      "training_note": "无独立隐私政策；API Key 登录沿用《StepFun 开放平台隐私政策》：协议未明示训练但授权改善/优化服务，匿名化数据可商业化利用且无退出机制（按现有口径 inferred/red）；Step Code 本地配置存 ~/.stepcode。",
+      "default_state": "默认开启（同意协议即授权改善/优化服务；开放平台隐私政策允许匿名化商业化利用）",
+      "opt_out": "未明示退出机制",
+      "opt_out_method": "开放平台协议未载明训练退出路径；Step Code 侧仅可关闭匿名使用统计",
+      "deidentified": false,
+      "data_retention": "未明确具体期限（开放平台隐私政策：为提供服务必要期间保留，注销后删除或匿名化）；本地数据存 ~/.stepcode",
+      "copyright": "输出内容知识产权归用户或权利人（开放平台用户协议5.2）",
+      "other_uses": "提供/诊断/改善/优化/升级平台服务；匿名化数据分析与商业化利用",
+      "risk_level": "red",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": true
+      },
+      "key_clauses": [
+        "您特此授权我们在为您提供服务期间或者为提供、诊断、改善、优化、升级本服务之目的使用、处理您使用本平台服务产生的相关数据。（阶跃开放平台用户协议6.5，2026-09-28 生效）",
+        "进行匿名化处理后，可能会使用已经匿名化处理的信息，进行数据分析并可能予以商业化的利用。（开放平台隐私政策第一条第10款(1)，2026-05-25 生效）",
+        "对于您使用本平台提供的相关生成式人工智能服务而输出的内容，在适用法律允许的范围内，输出的内容的知识产权及产生的其他财产权益（如有）归属于您或适用法律规定的权利人。（阶跃开放平台用户协议5.2）"
+      ],
+      "policy_link": "https://platform.stepfun.com/docs/zh/agreement/userprivacy",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "event": "Step Code v0.2.1 发布（官方 Release Notes）"
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Step Code v0.3.1 发布（官方 Release Notes）"
+    }
+  ],
+  "analysis_summary": "Step Code（阶跃星辰桌面/CLI 编程 Agent，2026-12 发布）：无独立隐私政策；Step Plan 账号沿用《阶跃AI隐私政策》（用户体验计划可关闭，默认开启训练），API Key 沿用《StepFun 开放平台隐私政策》（授权改善服务、无退出机制）。Step Code 自身仅提供匿名使用统计，不含提示词/代码/路径。",
+  "key_findings": [
+    "Step Plan：默认开启训练（可关用户体验计划）；API Key：inferred（授权改善服务，无退出机制）",
+    "本地 ~/.stepcode 保存配置/会话/凭证；服务端按阶跃AI/开放平台隐私政策（未明确具体期限）",
+    "新增占位条目：无独立政策，按登录方式继承 yuewen / stepfun-api 条款；monitor=false 避免重复抓取"
+  ],
+  "recommendations": [
+    "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+    "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+  ],
+  "monitor": false,
+  "sources": [
+    {
+      "id": "overview",
+      "role": "product_docs",
+      "url": "https://platform.stepfun.com/docs/zh/step-code/overview",
+      "monitored": false
+    },
+    {
+      "id": "permissions",
+      "role": "docs",
+      "url": "https://platform.stepfun.com/docs/zh/step-code/desktop/permissions",
+      "monitored": false
+    },
+    {
+      "id": "datapaths",
+      "role": "docs",
+      "url": "https://platform.stepfun.com/docs/zh/step-code/configuration/data-paths",
+      "monitored": false
+    }
+  ]
+}

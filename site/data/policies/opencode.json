@@ -1,0 +1,59 @@
+{
+  "id": "opencode",
+  "name": "OpenCode",
+  "company": "Anomaly（OpenCode）",
+  "region": "美国",
+  "icon": "🧑‍🔧",
+  "description": "OpenCode 开源编程智能体（托管服务口径）：提示词透传上游不存储；平台不使用 Connected Services/Google Workspace 数据训练；托管 agent 会话 30 天、邮件 90 天、日志 30 天；Google AI 计划下上游可能用数据改进产品。",
+  "product_url": "https://opencode.ai",
+  "policy_url": "https://opencode.ai/legal/privacy-policy",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "toc": {
+      "label": "托管服务（统一条款）",
+      "used_for_training": false,
+      "training_status": "explicit_no",
+      "training_note": "隐私政策仅适用于托管服务及 App 登录；不使用 Connected Services/Google Workspace 数据训练；提示词透传上游不存储（hosted agent 除外）；Google AI 计划下 Google 可能用内容改进产品（含人工审阅）。",
+      "default_state": "默认关闭（平台不使用 Connected Services 数据训练；上游提供商可能按其条款使用）",
+      "opt_out": "无需退出",
+      "opt_out_method": "默认即不训练（平台侧）；使用 Google AI 计划时需注意 Google 可能按 Gemini API 条款用数据改进产品",
+      "deidentified": true,
+      "data_retention": "提示词不存（hosted agent 除外）；hosted agent 会话 30 天无活动删除；邮件 90 天；请求日志 30 天；分析 24 个月；登录令牌仅存本地",
+      "copyright": "用户保留输入内容权利；输出按条款",
+      "other_uses": "提供托管服务、安全合规、分析（GPC 可退）",
+      "risk_level": "yellow",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": true
+      },
+      "key_clauses": [
+        "Passing through to upstream provider to provide services Not stored, except by hosted agents as described in Integrations with Third-Party Services（OpenCode Privacy Policy，Effective 2026-12-01）",
+        "When a third party provides that model, that third party's terms and retention policies apply. We don't use data from Connected Services to train, develop or improve artificial intelligence or machine learning models, and we don't sell it or use it for advertising.（OpenCode Privacy Policy）",
+        "For the Google AI plan, Google treats this usage as an unpaid service under its Gemini API terms and may use it to improve its products, including through human review, so don't submit sensitive, confidential or personal information.（OpenCode Privacy Policy）"
+      ],
+      "policy_link": "https://opencode.ai/legal/privacy-policy",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "timeline": [
+    {
+      "date": "2026-11-25",
+      "event": "Terms of Use 生效（Effective 2026-11-25）"
+    },
+    {
+      "date": "2026-12-01",
+      "event": "Privacy Policy 生效（Effective 2026-12-01）"
+    }
+  ],
+  "analysis_summary": "OpenCode 开源编程智能体（托管服务口径）：提示词透传上游不存储；平台不使用 Connected Services/Google Workspace 数据训练；托管 agent 会话 30 天、邮件 90 天、日志 30 天；Google AI 计划下上游可能用数据改进产品。",
+  "key_findings": [
+    "平台不使用 Connected Services/Google Workspace 数据训练；上游模型提供商按其条款（Google AI 计划可能用于改进产品）。",
+    "提示词不存；hosted agent 30 天无活动删除；邮件 90 天；请求日志 30 天；分析记录 24 个月；登录令牌仅存设备本地。",
+    "新增：现有清单无 OpenCode。需区分“本地开源版（无托管政策）”与“托管服务/OpenCode Go/Models”；合并时建议以托管服务为主体，注明开源版适用仓库许可证。"
+  ],
+  "recommendations": [
+    "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+    "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+  ],
+  "tob_note": "未设独立 ToB 块：托管服务统一隐私政策/使用条款；非托管开源自运行版由仓库开源许可证管辖。"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "meta-ai",
+  "name": "Meta AI / Meta Model API（Muse）",
+  "company": "Meta Platforms, Inc.",
+  "region": "美国",
+  "icon": "🦙",
+  "description": "Meta AI 个人助手与 Meta Model API：消费者内容按 Meta 条款用于改进/开发 AI（含人工审阅）；Model API 分 Standard（不训练）与 Contributor（训练），Coding Harness 默认 Contributor。",
+  "product_url": "https://www.meta.ai",
+  "policy_url": "https://www.facebook.com/legal/ai-terms/",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "toc": {
+      "label": "Meta AI 个人版",
+      "used_for_training": true,
+      "training_status": "default_on_opt_out",
+      "training_note": "Meta AI 消费者条款援引 Meta 条款与隐私政策使用 Content，用于提供、维护、改进服务、研究及合规/安全审核，含自动与人工审阅；未提供独立训练退出开关（标红按现有方法论：训练+未明示退出）。",
+      "default_state": "默认开启（按 Meta 隐私政策用于改进/开发 AI，含人工审阅）",
+      "opt_out": "未明示退出机制",
+      "opt_out_method": "消费者条款未提供独立训练退出开关；可在 Meta AI 设置中管理部分个性化/数据设置",
+      "deidentified": true,
+      "data_retention": "按 Meta 隐私政策；具体期限未在条款中单列",
+      "copyright": "用户保留 Prompts 的权利；Meta 不主张对 Content 的所有权",
+      "other_uses": "提供/维护/改进 Meta 服务、研究、合规与安全审核",
+      "risk_level": "red",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": true
+      },
+      "key_clauses": [
+        "Meta uses Content and related information as described in the Meta Terms of Service and Meta Privacy Policy, and may do so through automated or manual (i.e. human) review and through third-party vendors in some instances（Meta AI Terms · Meta's Rights Regarding Content，Effective 2026-05-13）",
+        "We may use your data to develop and improve AI at Meta（Meta Privacy Policy，Effective 2026-07-23）"
+      ],
+      "policy_link": "https://www.facebook.com/legal/ai-terms/",
+      "last_verified": "2027-01-02"
+    },
+    "tob": {
+      "label": "Meta Model API（开发者）",
+      "used_for_training": true,
+      "training_status": "explicit_yes",
+      "training_note": "Model API 分 Standard（不用于训练）与 Contributor（明确同意用于训练）；Coding Harness 订阅默认 Contributor，切换 Standard 仅向后生效；Contributor 禁止提交敏感/机密/个人信息。",
+      "default_state": "默认开启（Coding Harness 默认 Contributor；Standard 请求不训练）",
+      "opt_out": "设置开关",
+      "opt_out_method": "Coding Harness 订阅需在账户设置切换 Standard（仅向后生效）；或在 API 请求中选择 Standard Models",
+      "deidentified": true,
+      "data_retention": "为提供服务、法律合规、行使权利、安全/滥用/政策审查及改进所需范围保留；终止后须删除 API keys",
+      "copyright": "用户拥有 Inputs/Outputs 权利；Meta 不主张 Content 所有权",
+      "other_uses": "标准版不训练；Contributor 版用于训练/开发/评估/改进 Meta 模型",
+      "risk_level": "yellow",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": true
+      },
+      "key_clauses": [
+        "will not use Content submitted in a request to the Standard Services to train Meta Models.（Model API Terms §5）",
+        "You agree that Meta may use your Content to train, develop, evaluate, and improve Meta’s artificial intelligence models, products, and services.（Model API Terms §6）",
+        "You must not submit sensitive, confidential, or personal information to the Contributor Services.（Model API Terms §6）",
+        "you are considered to be using the Contributor Services by default regardless of which Meta Model you select.（Model API Terms §3.3）"
+      ],
+      "policy_link": "https://dev.meta.ai/legal/terms-of-service",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "timeline": [
+    {
+      "date": "2026-05-13",
+      "event": "Meta AI Terms of Service 生效"
+    },
+    {
+      "date": "2026-12-02",
+      "event": "Meta Model API Terms 更新（Last updated 2026-12-02）"
+    }
+  ],
+  "analysis_summary": "Meta AI 个人助手与 Meta Model API：消费者内容按 Meta 条款用于改进/开发 AI（含人工审阅）；Model API 分 Standard（不训练）与 Contributor（训练），Coding Harness 默认 Contributor。",
+  "key_findings": [
+    "消费者：可能用于 AI 开发/改进（Meta 隐私政策）；Standard API：不用于训练；Contributor API/Coding Harness 默认：用于训练。",
+    "消费者按 Meta 隐私政策；Model API 在提供服务、法律合规、行使权利、安全/滥用/政策审查及改进所需范围保留，无固定天数；终止后须立即删除 API keys。",
+    "新增：现有清单无 Meta。建议按 toc（Meta AI 消费者）/tob（Meta Model API）建双版本，因为两者训练口径相反，且 Coding Harness 默认落入训练档。"
+  ],
+  "recommendations": [
+    "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+    "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+  ]
+}

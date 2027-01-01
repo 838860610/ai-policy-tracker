@@ -318,11 +318,14 @@
         var flag = changed[p.id]
           ? '<span class="monitor-flag" title="政策监控检测到该产品政策可能已更新，待核实">⚠️</span>'
           : "";
+        var inherited = p.monitor === false
+          ? '<span class="monitor-flag" title="无独立隐私政策，按登录方式沿用其他产品条款">↪ 无独立政策</span>'
+          : "";
         var lastCls = idx === list.length - 1 ? " last-in-group" : "";
         var rowHidden = collapsedVendors[v] ? ' hidden' : '';
         html += '<tr class="product-row' + lastCls + '" data-id="' + PT.escapeHtml(p.id) +
           '" tabindex="0" role="button" aria-expanded="false"' + rowHidden + '>' +
-          '<td class="cell-name"><strong>' + PT.escapeHtml(p.name) + "</strong>" + flag + "</td>" +
+          '<td class="cell-name"><strong>' + PT.escapeHtml(p.name) + "</strong>" + flag + inherited + "</td>" +
           '<td data-label="个人版">' + versionCell(toc) + "</td>" +
           '<td data-label="企业版">' + versionCell(tob) + "</td></tr>" +
           // 详情行按需渲染：50 个产品的展开面板不必在每次筛选时都重建，
@@ -523,7 +526,7 @@
     Object.keys(products).forEach(function (id) {
       var product = products[id] || {};
       if (product.status === "changed") counts.changed += 1;
-      if (product.status === "skipped") counts.skipped += 1;
+      if (product.status === "skipped" && !product.placeholder) counts.skipped += 1;
       var targets = product.targets || {};
       Object.keys(targets).forEach(function (key) {
         if (!targets[key] || !targets[key].skipped_this_run) return;

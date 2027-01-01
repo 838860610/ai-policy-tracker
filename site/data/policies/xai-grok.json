@@ -1,0 +1,63 @@
+{
+  "id": "xai-grok",
+  "name": "Grok（xAI / SpaceX Super Intelligence）",
+  "company": "SpaceX Super Intelligence LLC（原 xAI）",
+  "region": "美国",
+  "icon": "🤖",
+  "description": "xAI（现 SpaceX Super Intelligence LLC）Grok 消费版：登录后可选择是否允许 User Content 用于产品改进与模型训练，未登录默认授权训练；Private Chat 与删除请求最多 30 天删除。",
+  "product_url": "https://grok.com",
+  "policy_url": "https://x.ai/legal/privacy-policy",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "toc": {
+      "label": "个人版（Consumer Terms）",
+      "used_for_training": true,
+      "training_status": "default_on_opt_out",
+      "training_note": "用户内容可用于模型训练：登录状态可选择退出，未登录默认授权；Private Chat 与删除请求 30 天内处理；最低 13 岁；Agentic Actions 由用户自行授权并承担责任。",
+      "default_state": "默认开启（登录后可选择是否允许用于模型训练；未登录默认授权）",
+      "opt_out": "设置开关",
+      "opt_out_method": "登录状态下在账户设置中选择是否允许 User Content 用于产品改进与模型训练；未登录使用则授权训练",
+      "deidentified": true,
+      "data_retention": "Private Chat 与删除请求最多 30 天内删除；账号非活跃超过 120 天可被清理；其他按必要期限",
+      "copyright": "用户保留输入权利；输出可能与其他用户相似，商用需自行核查",
+      "other_uses": "服务提供/改进、模型训练、Agentic Actions、安全合规",
+      "risk_level": "yellow",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": true
+      },
+      "key_clauses": [
+        "When logged into our Service, you can select whether or not you want us to use your User Content to improve our products and services and train our models.（Consumer Terms 4）",
+        "when doing so, where permitted, you grant us full rights to use any data you provide to or obtain from our Service for product development and model training purposes.（Consumer Terms 4）",
+        "Private Chat and User Content that you request to be deleted will be queued for deletion, which may take up to 30 days, except as required by law.（Consumer Terms 4）"
+      ],
+      "policy_link": "https://x.ai/legal/terms-of-service",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "timeline": [
+    {
+      "date": "2026-10-27",
+      "event": "消费者条款更新（Last Updated 2026-10-27）；运营主体为 SpaceX Super Intelligence LLC"
+    },
+    {
+      "date": "2026-08-14",
+      "event": "Acceptable Use Policy 生效"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "隐私政策更新（Last Updated 2026-12-11）"
+    }
+  ],
+  "analysis_summary": "xAI（现 SpaceX Super Intelligence LLC）Grok 消费版：登录后可选择是否允许 User Content 用于产品改进与模型训练，未登录默认授权训练；Private Chat 与删除请求最多 30 天删除。",
+  "key_findings": [
+    "消费版：登录后可选择是否用于训练；未登录默认授权训练；Google OAuth 内容明确不用于训练；企业/API 适用 Enterprise Terms。",
+    "Private Chat 与删除请求最多 30 天内删除（法律/合规/安全需要可更长）；账号非活跃超过 120 天可被终止或删除；其他个人数据按隐私政策必要期限，无统一天数。",
+    "新增：现有清单无 xAI/Grok。注意运营主体已由 xAI 变更为 SpaceX Super Intelligence LLC，且 Grok on X 不适用本隐私政策，需与 X 条款区分。"
+  ],
+  "recommendations": [
+    "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+    "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+  ],
+  "tob_note": "企业/API 适用 Enterprise Terms，本轮未单独核验；Grok on X 由 X 条款管辖。"
+}

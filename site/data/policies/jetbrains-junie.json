@@ -1,0 +1,67 @@
+{
+  "id": "jetbrains-junie",
+  "name": "JetBrains Junie",
+  "company": "JetBrains s.r.o.",
+  "region": "全球",
+  "icon": "🧠",
+  "description": "JetBrains Junie 编程智能体（JetBrains AI）：AI 条款承诺不训练除非同意，但产品数据通知称详细代码相关数据可用于训练（个人非商业可能默认收集，商业须明确同意，保留 1 年）；AI 条款仍为 EAP 版本（2025-05-19）。",
+  "product_url": "https://www.jetbrains.com/junie/",
+  "policy_url": "https://www.jetbrains.com/legal/docs/terms/jetbrains-ai/",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "toc": {
+      "label": "个人/组织（JetBrains AI 条款）",
+      "used_for_training": true,
+      "training_status": "default_on_opt_out",
+      "training_note": "AI 条款承诺不将 Inputs/Data/Outputs 用于训练 JetBrains AI，除非用户同意；但产品数据通知称详细代码相关数据（含发送给 LLM 的完整输入与响应）可用于产品改进和训练 AI 模型，商业用户须事先明确知情同意（组织需公司级许可），个人非商业可能默认收集，保留 1 年——两套官方文件存在口径张力。",
+      "default_state": "口径冲突：AI 条款承诺不训练除非同意；产品数据通知称详细代码数据可用于训练（个人非商业可能默认收集）",
+      "opt_out": "设置开关",
+      "opt_out_method": "在产品设置中关闭详细代码相关数据共享；商业用户须事先明确知情同意，组织需公司级许可",
+      "deidentified": true,
+      "data_retention": "详细代码相关数据保留 1 年；输入输出由 AI 服务提供商有限期存储；其他按 DPA/隐私声明；数据存 EEA",
+      "copyright": "用户保留输入权利；输出按条款",
+      "other_uses": "提供 AI 功能、产品改进、模型训练（须同意/特定许可）",
+      "risk_level": "yellow",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": true
+      },
+      "key_clauses": [
+        "We undertake that We will not use Your Inputs, Data, and Outputs for training JetBrains AI unless You agree to it.（JetBrains AI EAP Terms of Service §5(c)，Effective 2025-05-19）",
+        "Detailed code-related data can be used for product improvement and training AI models. We do not collect Detailed code-related data from our commercial users unless explicit, informed consent has been obtained in advance.（Product Data Collection and Usage Notice §1(f)，Version 1.5，2026-06-01）",
+        "We apply a 1-year data retention period for this data.（Product Data Collection and Usage Notice §1(f)）"
+      ],
+      "policy_link": "https://www.jetbrains.com/legal/docs/terms/jetbrains-ai/",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "timeline": [
+    {
+      "date": "2025-05-19",
+      "event": "JetBrains AI EAP Terms of Service v2.0 生效"
+    },
+    {
+      "date": "2026-06-01",
+      "event": "Product Data Collection Notice v1.5 更新"
+    }
+  ],
+  "analysis_summary": "JetBrains Junie 编程智能体（JetBrains AI）：AI 条款承诺不训练除非同意，但产品数据通知称详细代码相关数据可用于训练（个人非商业可能默认收集，商业须明确同意，保留 1 年）；AI 条款仍为 EAP 版本（2025-05-19）。",
+  "key_findings": [
+    "AI 条款：不训练除非同意；但产品数据通知允许详细代码相关数据用于训练（个人非商业可能默认收集）——两套文件口径存在张力，需核实是否同一数据流。",
+    "详细代码相关数据保留 1 年；输入输出由 AI 服务提供商有限期存储；其他按 DPA 与隐私声明。",
+    "新增：现有清单无 JetBrains。AI 条款仍是 EAP 版本，需确认 GA 正式条款；合并时标注“不训练承诺 vs 详细代码数据可用于训练”的冲突。"
+  ],
+  "recommendations": [
+    "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+    "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+  ],
+  "tob_note": "未设独立 ToB 块：个人/组织均适用 JetBrains AI 条款，企业另行签署 DPA/协议。",
+  "sources": [
+    {
+      "id": "data_notice",
+      "role": "policy",
+      "url": "https://www.jetbrains.com/legal/docs/terms/product_data_collection/",
+      "monitored": true
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "kiro",
+  "name": "Kiro（AWS）",
+  "company": "Amazon Web Services, Inc.",
+  "region": "美国",
+  "icon": "🔧",
+  "description": "Kiro（AWS）规格驱动编程智能体：被列入 Amazon Bedrock 驱动的生成式 AI 服务清单，可能适用滥用检测与跨区域推理；AWS 通用条款未对 Kiro 训练作单独承诺，无专属退出机制（待补专项文档）。",
+  "product_url": "https://kiro.dev",
+  "policy_url": "https://aws.amazon.com/service-terms/",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "tob": {
+      "label": "AWS 客户（企业与开发者）",
+      "used_for_training": false,
+      "training_status": "unknown",
+      "training_note": "通用条款未明示 Kiro 内容是否用于训练：仅承诺不使用 Your Content 与客户竞争、使用信息可用于改进服务（improve）；未检索到 Kiro 专属训练/退出条款（unknown/medium）。",
+      "default_state": "未明确（通用条款仅承诺不用于与客户竞争，使用信息可用于改进服务）",
+      "opt_out": "未明示退出机制",
+      "opt_out_method": "未检索到 Kiro 专属训练退出机制；部分 AWS AI 服务可通过 Organizations AI services opt-out policy 退出",
+      "deidentified": false,
+      "data_retention": "按适用服务技术文档；账户关闭后按文档删除 Your Content；无统一期限",
+      "copyright": "Your Content 归客户；输出按 AWS 条款",
+      "other_uses": "提供 Kiro 服务、Bedrock 生成式功能、滥用检测、跨区域推理",
+      "risk_level": "yellow",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": false
+      },
+      "key_clauses": [
+        "We will not use Individualized Usage Data or Your Content to compete with your products and services.（AWS Service Terms 1.19，Last Updated 2026-12-04）",
+        "We may use information about how you use and interact with the Services to improve those Services.（AWS Service Terms 1.20）",
+        "Certain Services may incorporate generative AI features, powered by Amazon Bedrock, that enable you to use prompts to generate output（AWS Service Terms 1.24）",
+        "Amazon Bedrock abuse detection mechanisms may apply to such Services.（AWS Service Terms 1.24.1）"
+      ],
+      "policy_link": "https://aws.amazon.com/service-terms/",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "timeline": [
+    {
+      "date": "2026-12-04",
+      "event": "AWS Service Terms 更新（2026-12-04）"
+    },
+    {
+      "date": "2026-11-17",
+      "event": "AWS Privacy Notice 更新（2026-11-17）"
+    }
+  ],
+  "analysis_summary": "Kiro（AWS）规格驱动编程智能体：被列入 Amazon Bedrock 驱动的生成式 AI 服务清单，可能适用滥用检测与跨区域推理；AWS 通用条款未对 Kiro 训练作单独承诺，无专属退出机制（待补专项文档）。",
+  "key_findings": [
+    "未单独明示；通用条款仅承诺不用于与客户竞争、使用信息改进服务；中等置信度，需补 Kiro 专项文档。",
+    "按适用服务技术文档；无统一期限；条款仅明确账户关闭后按文档删除。",
+    "新增：现有清单无 Kiro。证据仅到 AWS 通用条款，建议列为“部分覆盖/待补 Kiro 专项文档”，避免把通用条款误读为 Kiro 专属训练承诺。"
+  ],
+  "recommendations": [
+    "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+    "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+  ],
+  "toc_note": "AI IDE/编程智能体，面向企业与开发者，无消费端条款。"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "mistral",
+  "name": "Mistral AI（Le Chat / Vibe / La Plateforme）",
+  "company": "Mistral AI",
+  "region": "全球",
+  "icon": "🌬️",
+  "description": "Mistral AI 消费版与商业/API 双口径：消费者隐私政策将输入输出列为训练数据（受 opt-out 约束）；商业条款默认不训练，但 Labs/Preview 等例外可能训练且不适用 ZDR。",
+  "product_url": "https://chat.mistral.ai",
+  "policy_url": "https://legal.mistral.ai/terms/commercial-terms-of-service",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "toc": {
+      "label": "个人版（消费者）",
+      "used_for_training": true,
+      "training_status": "default_on_opt_out",
+      "training_note": "隐私政策将 Inputs/Outputs 列为模型训练数据来源之一，但受用户 opt-out 约束；商业条款另规定默认不训练（含 Labs/Preview 例外）。",
+      "default_state": "默认开启（输入输出用于训练，受适用条款退出设置约束）",
+      "opt_out": "设置开关",
+      "opt_out_method": "按隐私政策/产品设置退出训练用途（具体入口以产品为准）",
+      "deidentified": true,
+      "data_retention": "Vibe 输入输出保留至删除账户或对话；API 输入输出生成后保留 30 天滚动用于滥用监测（ZDR 除外）",
+      "copyright": "用户保留输入权利；输出归属按适用条款",
+      "other_uses": "提供/改进产品、模型训练、安全与合规",
+      "risk_level": "yellow",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": true
+      },
+      "key_clauses": [
+        "Your Input and Output, subject to your opt-out.（Mistral Privacy Policy · To train our artificial intelligence models，Effective 2026-09-03）",
+        "To train our artificial intelligence models (large language models) to answer questions, generate text, translate, summarize and correct text, classify text, analyze feelings, etc. according to context, Inputs (e-mails, letters, reports, computer code, etc.) and Outputs.（Mistral Privacy Policy）"
+      ],
+      "policy_link": "https://legal.mistral.ai/terms/privacy-policy",
+      "last_verified": "2027-01-02"
+    },
+    "tob": {
+      "label": "商业客户 / API",
+      "used_for_training": false,
+      "training_status": "explicit_no",
+      "training_note": "商业条款默认排除训练，但 Feedback、Order Form、Labs/Preview 及 opt-in 未退出等例外可训练；Labs/Preview 不适用 ZDR/其他退出设置。",
+      "default_state": "默认不训练（Feedback、Order Form、Labs/Preview、opt-in 未退出等例外）",
+      "opt_out": "无需退出",
+      "opt_out_method": "默认即不训练；Labs/Preview Models 可能训练且不适用 ZDR/其他退出设置，应避免用于敏感数据",
+      "deidentified": false,
+      "data_retention": "API 输入输出保留 30 天滚动用于滥用监测（ZDR 开启除外）；Agents API 保留至账户终止；微调数据保留至删除或终止；未给统一删除期限",
+      "copyright": "未明确（商业条款未设输出归属专条）",
+      "other_uses": "提供/维护/优化产品（排除训练）、Feedback、Labs/Preview 例外",
+      "risk_level": "yellow",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": false
+      },
+      "key_clauses": [
+        "By using Labs or Preview Models, you acknowledge that (i) Mistral AI may use Customer Data and Outputs generated from Labs or Preview Models to train its artificial intelligence models（Mistral Commercial Terms §4.3，Effective 2026-09-25）",
+        "the opt-out preferences you selected for other Mistral AI Products (including through zero data retention) does not apply to Labs or Preview Models.（Mistral Commercial Terms §4.3）"
+      ],
+      "policy_link": "https://legal.mistral.ai/terms/commercial-terms-of-service",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "timeline": [
+    {
+      "date": "2026-09-25",
+      "event": "Commercial Terms of Service 生效（2026-09-25）"
+    },
+    {
+      "date": "2026-09-03",
+      "event": "Privacy Policy 生效（2026-09-03）"
+    }
+  ],
+  "analysis_summary": "Mistral AI 消费版与商业/API 双口径：消费者隐私政策将输入输出列为训练数据（受 opt-out 约束）；商业条款默认不训练，但 Labs/Preview 等例外可能训练且不适用 ZDR。",
+  "key_findings": [
+    "商业/API 默认不训练（explicit_no，有例外）；Labs/Preview 例外可能训练；消费者隐私政策表述 Inputs/Outputs 用于训练（受适用条款 opt-out 约束）。",
+    "Vibe 输入输出保留至删除账户或对话；API 输入输出生成后保留 30 天滚动用于滥用监测（ZDR 除外）；Agents API 保留至账户终止；Fine-Tuning 数据保留至删除或账户终止；商业条款未规定统一删除期限，终止后可能无法导出。",
+    "新增：现有清单无 Mistral。需区分商业版与消费版（消费者隐私政策称输入输出用于训练、取决于条款退出设置），建议 toc/tob 双版本。"
+  ],
+  "recommendations": [
+    "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+    "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+  ]
+}

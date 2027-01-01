@@ -1,0 +1,81 @@
+{
+  "id": "antigravity",
+  "name": "Google Antigravity",
+  "company": "Google LLC",
+  "region": "美国",
+  "icon": "🛰️",
+  "description": "Google Antigravity 编程 IDE/智能体：消费版 Interactions 用于评估/开发/改进 Google 及 Alphabet 机器学习技术（可设置关闭），第三方模型有 30 天安全保留且不适用 ZDR；Team 企业版默认不用于改进。",
+  "product_url": "https://antigravity.google",
+  "policy_url": "https://antigravity.google/terms",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "toc": {
+      "label": "个人版（Consumer）",
+      "used_for_training": true,
+      "training_status": "default_on_opt_out",
+      "training_note": "记录 Interactions 并用于评估、开发、改进 Google/Alphabet 研究、产品、服务及机器学习技术（含员工/承包商审阅）；可在设置关闭；部分第三方模型要求开启 telemetry、不适用 ZDR，提供商侧 30 天安全保留。",
+      "default_state": "默认开启（Interactions 用于评估/开发/改进 Google 及 Alphabet 机器学习技术，可设置关闭）",
+      "opt_out": "设置开关",
+      "opt_out_method": "在 Antigravity 设置中关闭数据用于改进的偏好；Remote Agents 可在设置中删除数据；可邮件请求删除",
+      "deidentified": false,
+      "data_retention": "Interactions 可请求删除；第三方模型（如 Anthropic Fable 5/5.1）有 30 天安全保留；其他按 Google 隐私政策",
+      "copyright": "用户保留输入内容权利；输出按 Google 条款",
+      "other_uses": "评估/开发/改进 Google 与 Alphabet 研究、产品、服务及 ML 技术；安全合规",
+      "risk_level": "red",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": true
+      },
+      "key_clauses": [
+        "We use Interactions to evaluate, develop, and improve Google and Alphabet research, products, services and machine learning technologies.（Antigravity Terms §5）",
+        "Additionally, certain advanced third-party models (e.g. Anthropic Fable 5 and 5.1 under the consumer version of Antigravity) require logging and retention of your Interactions for safety purposes. To use these models, you must enable the telemetry toggle. These third-party models are ineligible for Zero Data Retention (ZDR) and are subject to a 30-day safety retention period by the provider.（Antigravity Terms §5）"
+      ],
+      "policy_link": "https://antigravity.google/terms",
+      "last_verified": "2027-01-02"
+    },
+    "tob": {
+      "label": "Team 版（Gemini for business）",
+      "used_for_training": false,
+      "training_status": "explicit_no",
+      "training_note": "Team 企业版默认不将 Interactions 用于评估/开发/改进 Google/Alphabet ML 技术；即使关闭遥测，Google 仍使用数据提供服务、处理反馈与安全。",
+      "default_state": "默认不训练（Team 版默认不用于改进 Google/Alphabet ML 技术）",
+      "opt_out": "无需退出",
+      "opt_out_method": "默认即不训练；管理员可控制相关设置",
+      "deidentified": true,
+      "data_retention": "按企业协议；仍使用数据提供服务与安全",
+      "copyright": "客户保留内容权利；输出按企业条款",
+      "other_uses": "提供企业服务、安全合规；默认不用于改进模型",
+      "risk_level": "yellow",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": false
+      },
+      "key_clauses": [
+        "if you are accessing the Service via Team plans in Gemini for business, we will not use your Interactions to evaluate, develop, and improve Google and Alphabet research, products, services and machine learning technologies by default.（Antigravity Terms §5）",
+        "Even when your Telemetry is toggled off, Google still uses your data to provide the service, process any feedback and help keep Antigravity safe.（Antigravity Terms §5）"
+      ],
+      "policy_link": "https://antigravity.google/terms",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "event": "Google Privacy Policy 生效（Effective 2026-12-10）"
+    },
+    {
+      "date": "2026-11-30",
+      "event": "Antigravity 附加条款第 6 条改写（公开报道；页面未标注生效日）"
+    }
+  ],
+  "analysis_summary": "Google Antigravity 编程 IDE/智能体：消费版 Interactions 用于评估/开发/改进 Google 及 Alphabet 机器学习技术（可设置关闭），第三方模型有 30 天安全保留且不适用 ZDR；Team 企业版默认不用于改进。",
+  "key_findings": [
+    "消费版默认可能用于评估/开发/改进 Google 及 Alphabet 的机器学习技术（可设置关闭）；Team 企业版默认不；第三方模型另有 30 天安全保留。",
+    "Interactions 可请求删除（邮件 antigravity-support@google.com 或 Remote Agents 设置内删除）；第三方模型 30 天安全保留；其他按 Google 隐私政策。",
+    "新增：现有清单无 Antigravity，且不应与 gemini 合并——其有独立附加条款（harness 使用限制、第三方模型安全保留），消费版与企业版训练口径不同。"
+  ],
+  "recommendations": [
+    "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+    "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+  ]
+}

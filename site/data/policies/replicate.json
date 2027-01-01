@@ -1,0 +1,55 @@
+{
+  "id": "replicate",
+  "name": "Replicate",
+  "company": "Replicate, LLC",
+  "region": "美国",
+  "icon": "🔁",
+  "description": "Replicate 模型托管/推理/微调平台：授权含客户衍生模型训练与 Resultant Data 使用，聚合匿名数据可永久用于改进服务；未设“不训练”独立 opt-out；公开 Community Model 授予终端用户永久、不可撤销、全球、免费许可。",
+  "product_url": "https://replicate.com",
+  "policy_url": "https://replicate.com/terms",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "tob": {
+      "label": "开发者/企业",
+      "used_for_training": true,
+      "training_status": "inferred",
+      "training_note": "条款授权使用客户数据提供输出、训练/生成 Customer Derivative Models、汇编 Resultant Data；聚合匿名化 Resultant Data 可在协议期及终止后用于改进服务；未设“不用于训练”独立 opt-out；公开 Community Model 授予终端用户永久、不可撤销等宽许可。",
+      "default_state": "默认开启（未承诺不训练；授权含客户衍生模型训练与 Resultant Data 使用）",
+      "opt_out": "未明示退出机制",
+      "opt_out_method": "条款未设置“不用于训练”独立 opt-out；可通过不提交敏感数据、删除账号/模型降低风险",
+      "deidentified": false,
+      "data_retention": "无统一期限；销户后关联文件可能删除，但公开 Community Models 可继续托管；预付余额 12 个月过期",
+      "copyright": "客户保留 Customer Data 权利；Output 权利授予客户（受第三方条款约束）",
+      "other_uses": "提供输出、训练/生成客户衍生模型、汇编并使用 Resultant Data",
+      "risk_level": "red",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": false
+      },
+      "key_clauses": [
+        "train and generate Customer Derivative Models, provide the Services under these Terms, and create and compile Resultant Data（Terms §5.2）",
+        "free (during and after the term hereof) to (i) use such Resultant Data to improve and enhance the Services（Terms §5.5）",
+        "Replicate may, but is not obligated to, retain and continue to host any Community Models you have previously shared or made public（Terms §9.4）"
+      ],
+      "policy_link": "https://replicate.com/terms",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "timeline": [
+    {
+      "date": "2026-04-01",
+      "event": "Terms of Service 更新（Last Update 2026-04-01）"
+    }
+  ],
+  "analysis_summary": "Replicate 模型托管/推理/微调平台：授权含客户衍生模型训练与 Resultant Data 使用，聚合匿名数据可永久用于改进服务；未设“不训练”独立 opt-out；公开 Community Model 授予终端用户永久、不可撤销、全球、免费许可。",
+  "key_findings": [
+    "未明确承诺不训练；授权包含客户衍生模型训练；Resultant Data 可永久用于改进服务。",
+    "无统一期限；销户后关联文件可能删除，但公开 Community Models 可保留；预付余额 12 个月后过期作废。",
+    "新增：现有清单无 Replicate。重点风险是公开模型授权与 Resultant Data 永久使用权，合并时需在风险说明中突出。"
+  ],
+  "recommendations": [
+    "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+    "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+  ],
+  "toc_note": "开发者/平台产品，无消费端条款（未成年人需父母同意）。"
+}

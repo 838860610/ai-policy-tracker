@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22",
+  "generated_at": "2027-01-02",
   "description": "AI 用户政策追踪器只读 API v1：47 款 AI 产品的隐私政策 / 训练条款结构化数据。字段语义见 https://github.com/838860610/ai-policy-tracker（policy_schema.md / methodology.md）。v1 承诺向后兼容：只增字段、不删字段、不改已有字段语义。",
   "disclaimer": "本数据仅供参考，不构成法律建议。各产品政策可能随时变更，请以官方最新政策为准。",
-  "count": 47,
+  "count": 75,
   "products": [
     {
       "id": "tencent-yuanbao",
@@ -3308,6 +3308,1880 @@
         "关注条款版本更新（当前 20251225）"
       ],
       "detail_url": "https://838860610.github.io/ai-policy-tracker/p/xiaoyi.html"
+    },
+    {
+      "id": "xai-grok",
+      "name": "Grok（xAI / SpaceX Super Intelligence）",
+      "company": "SpaceX Super Intelligence LLC（原 xAI）",
+      "region": "美国",
+      "icon": "🤖",
+      "description": "xAI（现 SpaceX Super Intelligence LLC）Grok 消费版：登录后可选择是否允许 User Content 用于产品改进与模型训练，未登录默认授权训练；Private Chat 与删除请求最多 30 天删除。",
+      "product_url": "https://grok.com",
+      "policy_url": "https://x.ai/legal/privacy-policy",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "toc": {
+          "label": "个人版（Consumer Terms）",
+          "used_for_training": true,
+          "training_status": "default_on_opt_out",
+          "training_note": "用户内容可用于模型训练：登录状态可选择退出，未登录默认授权；Private Chat 与删除请求 30 天内处理；最低 13 岁；Agentic Actions 由用户自行授权并承担责任。",
+          "default_state": "默认开启（登录后可选择是否允许用于模型训练；未登录默认授权）",
+          "opt_out": "设置开关",
+          "opt_out_method": "登录状态下在账户设置中选择是否允许 User Content 用于产品改进与模型训练；未登录使用则授权训练",
+          "deidentified": true,
+          "data_retention": "Private Chat 与删除请求最多 30 天内删除；账号非活跃超过 120 天可被清理；其他按必要期限",
+          "copyright": "用户保留输入权利；输出可能与其他用户相似，商用需自行核查",
+          "other_uses": "服务提供/改进、模型训练、Agentic Actions、安全合规",
+          "risk_level": "yellow",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": true
+          },
+          "key_clauses": [
+            "When logged into our Service, you can select whether or not you want us to use your User Content to improve our products and services and train our models.（Consumer Terms 4）",
+            "when doing so, where permitted, you grant us full rights to use any data you provide to or obtain from our Service for product development and model training purposes.（Consumer Terms 4）",
+            "Private Chat and User Content that you request to be deleted will be queued for deletion, which may take up to 30 days, except as required by law.（Consumer Terms 4）"
+          ],
+          "policy_link": "https://x.ai/legal/terms-of-service",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-10-27",
+          "event": "消费者条款更新（Last Updated 2026-10-27）；运营主体为 SpaceX Super Intelligence LLC"
+        },
+        {
+          "date": "2026-08-14",
+          "event": "Acceptable Use Policy 生效"
+        },
+        {
+          "date": "2026-12-11",
+          "event": "隐私政策更新（Last Updated 2026-12-11）"
+        }
+      ],
+      "analysis_summary": "xAI（现 SpaceX Super Intelligence LLC）Grok 消费版：登录后可选择是否允许 User Content 用于产品改进与模型训练，未登录默认授权训练；Private Chat 与删除请求最多 30 天删除。",
+      "key_findings": [
+        "消费版：登录后可选择是否用于训练；未登录默认授权训练；Google OAuth 内容明确不用于训练；企业/API 适用 Enterprise Terms。",
+        "Private Chat 与删除请求最多 30 天内删除（法律/合规/安全需要可更长）；账号非活跃超过 120 天可被终止或删除；其他个人数据按隐私政策必要期限，无统一天数。",
+        "新增：现有清单无 xAI/Grok。注意运营主体已由 xAI 变更为 SpaceX Super Intelligence LLC，且 Grok on X 不适用本隐私政策，需与 X 条款区分。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "tob_note": "企业/API 适用 Enterprise Terms，本轮未单独核验；Grok on X 由 X 条款管辖。",
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/xai-grok.html"
+    },
+    {
+      "id": "meta-ai",
+      "name": "Meta AI / Meta Model API（Muse）",
+      "company": "Meta Platforms, Inc.",
+      "region": "美国",
+      "icon": "🦙",
+      "description": "Meta AI 个人助手与 Meta Model API：消费者内容按 Meta 条款用于改进/开发 AI（含人工审阅）；Model API 分 Standard（不训练）与 Contributor（训练），Coding Harness 默认 Contributor。",
+      "product_url": "https://www.meta.ai",
+      "policy_url": "https://www.facebook.com/legal/ai-terms/",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "toc": {
+          "label": "Meta AI 个人版",
+          "used_for_training": true,
+          "training_status": "default_on_opt_out",
+          "training_note": "Meta AI 消费者条款援引 Meta 条款与隐私政策使用 Content，用于提供、维护、改进服务、研究及合规/安全审核，含自动与人工审阅；未提供独立训练退出开关（标红按现有方法论：训练+未明示退出）。",
+          "default_state": "默认开启（按 Meta 隐私政策用于改进/开发 AI，含人工审阅）",
+          "opt_out": "未明示退出机制",
+          "opt_out_method": "消费者条款未提供独立训练退出开关；可在 Meta AI 设置中管理部分个性化/数据设置",
+          "deidentified": true,
+          "data_retention": "按 Meta 隐私政策；具体期限未在条款中单列",
+          "copyright": "用户保留 Prompts 的权利；Meta 不主张对 Content 的所有权",
+          "other_uses": "提供/维护/改进 Meta 服务、研究、合规与安全审核",
+          "risk_level": "red",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": true
+          },
+          "key_clauses": [
+            "Meta uses Content and related information as described in the Meta Terms of Service and Meta Privacy Policy, and may do so through automated or manual (i.e. human) review and through third-party vendors in some instances（Meta AI Terms · Meta's Rights Regarding Content，Effective 2026-05-13）",
+            "We may use your data to develop and improve AI at Meta（Meta Privacy Policy，Effective 2026-07-23）"
+          ],
+          "policy_link": "https://www.facebook.com/legal/ai-terms/",
+          "last_verified": "2027-01-02"
+        },
+        "tob": {
+          "label": "Meta Model API（开发者）",
+          "used_for_training": true,
+          "training_status": "explicit_yes",
+          "training_note": "Model API 分 Standard（不用于训练）与 Contributor（明确同意用于训练）；Coding Harness 订阅默认 Contributor，切换 Standard 仅向后生效；Contributor 禁止提交敏感/机密/个人信息。",
+          "default_state": "默认开启（Coding Harness 默认 Contributor；Standard 请求不训练）",
+          "opt_out": "设置开关",
+          "opt_out_method": "Coding Harness 订阅需在账户设置切换 Standard（仅向后生效）；或在 API 请求中选择 Standard Models",
+          "deidentified": true,
+          "data_retention": "为提供服务、法律合规、行使权利、安全/滥用/政策审查及改进所需范围保留；终止后须删除 API keys",
+          "copyright": "用户拥有 Inputs/Outputs 权利；Meta 不主张 Content 所有权",
+          "other_uses": "标准版不训练；Contributor 版用于训练/开发/评估/改进 Meta 模型",
+          "risk_level": "yellow",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": true
+          },
+          "key_clauses": [
+            "will not use Content submitted in a request to the Standard Services to train Meta Models.（Model API Terms §5）",
+            "You agree that Meta may use your Content to train, develop, evaluate, and improve Meta’s artificial intelligence models, products, and services.（Model API Terms §6）",
+            "You must not submit sensitive, confidential, or personal information to the Contributor Services.（Model API Terms §6）",
+            "you are considered to be using the Contributor Services by default regardless of which Meta Model you select.（Model API Terms §3.3）"
+          ],
+          "policy_link": "https://dev.meta.ai/legal/terms-of-service",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-05-13",
+          "event": "Meta AI Terms of Service 生效"
+        },
+        {
+          "date": "2026-12-02",
+          "event": "Meta Model API Terms 更新（Last updated 2026-12-02）"
+        }
+      ],
+      "analysis_summary": "Meta AI 个人助手与 Meta Model API：消费者内容按 Meta 条款用于改进/开发 AI（含人工审阅）；Model API 分 Standard（不训练）与 Contributor（训练），Coding Harness 默认 Contributor。",
+      "key_findings": [
+        "消费者：可能用于 AI 开发/改进（Meta 隐私政策）；Standard API：不用于训练；Contributor API/Coding Harness 默认：用于训练。",
+        "消费者按 Meta 隐私政策；Model API 在提供服务、法律合规、行使权利、安全/滥用/政策审查及改进所需范围保留，无固定天数；终止后须立即删除 API keys。",
+        "新增：现有清单无 Meta。建议按 toc（Meta AI 消费者）/tob（Meta Model API）建双版本，因为两者训练口径相反，且 Coding Harness 默认落入训练档。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/meta-ai.html"
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral AI（Le Chat / Vibe / La Plateforme）",
+      "company": "Mistral AI",
+      "region": "全球",
+      "icon": "🌬️",
+      "description": "Mistral AI 消费版与商业/API 双口径：消费者隐私政策将输入输出列为训练数据（受 opt-out 约束）；商业条款默认不训练，但 Labs/Preview 等例外可能训练且不适用 ZDR。",
+      "product_url": "https://chat.mistral.ai",
+      "policy_url": "https://legal.mistral.ai/terms/commercial-terms-of-service",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "toc": {
+          "label": "个人版（消费者）",
+          "used_for_training": true,
+          "training_status": "default_on_opt_out",
+          "training_note": "隐私政策将 Inputs/Outputs 列为模型训练数据来源之一，但受用户 opt-out 约束；商业条款另规定默认不训练（含 Labs/Preview 例外）。",
+          "default_state": "默认开启（输入输出用于训练，受适用条款退出设置约束）",
+          "opt_out": "设置开关",
+          "opt_out_method": "按隐私政策/产品设置退出训练用途（具体入口以产品为准）",
+          "deidentified": true,
+          "data_retention": "Vibe 输入输出保留至删除账户或对话；API 输入输出生成后保留 30 天滚动用于滥用监测（ZDR 除外）",
+          "copyright": "用户保留输入权利；输出归属按适用条款",
+          "other_uses": "提供/改进产品、模型训练、安全与合规",
+          "risk_level": "yellow",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": true
+          },
+          "key_clauses": [
+            "Your Input and Output, subject to your opt-out.（Mistral Privacy Policy · To train our artificial intelligence models，Effective 2026-09-03）",
+            "To train our artificial intelligence models (large language models) to answer questions, generate text, translate, summarize and correct text, classify text, analyze feelings, etc. according to context, Inputs (e-mails, letters, reports, computer code, etc.) and Outputs.（Mistral Privacy Policy）"
+          ],
+          "policy_link": "https://legal.mistral.ai/terms/privacy-policy",
+          "last_verified": "2027-01-02"
+        },
+        "tob": {
+          "label": "商业客户 / API",
+          "used_for_training": false,
+          "training_status": "explicit_no",
+          "training_note": "商业条款默认排除训练，但 Feedback、Order Form、Labs/Preview 及 opt-in 未退出等例外可训练；Labs/Preview 不适用 ZDR/其他退出设置。",
+          "default_state": "默认不训练（Feedback、Order Form、Labs/Preview、opt-in 未退出等例外）",
+          "opt_out": "无需退出",
+          "opt_out_method": "默认即不训练；Labs/Preview Models 可能训练且不适用 ZDR/其他退出设置，应避免用于敏感数据",
+          "deidentified": false,
+          "data_retention": "API 输入输出保留 30 天滚动用于滥用监测（ZDR 开启除外）；Agents API 保留至账户终止；微调数据保留至删除或终止；未给统一删除期限",
+          "copyright": "未明确（商业条款未设输出归属专条）",
+          "other_uses": "提供/维护/优化产品（排除训练）、Feedback、Labs/Preview 例外",
+          "risk_level": "yellow",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": false
+          },
+          "key_clauses": [
+            "By using Labs or Preview Models, you acknowledge that (i) Mistral AI may use Customer Data and Outputs generated from Labs or Preview Models to train its artificial intelligence models（Mistral Commercial Terms §4.3，Effective 2026-09-25）",
+            "the opt-out preferences you selected for other Mistral AI Products (including through zero data retention) does not apply to Labs or Preview Models.（Mistral Commercial Terms §4.3）"
+          ],
+          "policy_link": "https://legal.mistral.ai/terms/commercial-terms-of-service",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-09-25",
+          "event": "Commercial Terms of Service 生效（2026-09-25）"
+        },
+        {
+          "date": "2026-09-03",
+          "event": "Privacy Policy 生效（2026-09-03）"
+        }
+      ],
+      "analysis_summary": "Mistral AI 消费版与商业/API 双口径：消费者隐私政策将输入输出列为训练数据（受 opt-out 约束）；商业条款默认不训练，但 Labs/Preview 等例外可能训练且不适用 ZDR。",
+      "key_findings": [
+        "商业/API 默认不训练（explicit_no，有例外）；Labs/Preview 例外可能训练；消费者隐私政策表述 Inputs/Outputs 用于训练（受适用条款 opt-out 约束）。",
+        "Vibe 输入输出保留至删除账户或对话；API 输入输出生成后保留 30 天滚动用于滥用监测（ZDR 除外）；Agents API 保留至账户终止；Fine-Tuning 数据保留至删除或账户终止；商业条款未规定统一删除期限，终止后可能无法导出。",
+        "新增：现有清单无 Mistral。需区分商业版与消费版（消费者隐私政策称输入输出用于训练、取决于条款退出设置），建议 toc/tob 双版本。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/mistral.html"
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere（Command / North）",
+      "company": "Cohere Inc.",
+      "region": "全球",
+      "icon": "🧭",
+      "description": "Cohere 企业大模型 API 与 North：使用条款（2022-09-07 旧版）授予宽泛、不可撤销许可并可向第三方分享 API/Finetuning Data；隐私政策称试用/研究输入输出可能用于研发（去标识化），企业可合同控制训练。",
+      "product_url": "https://cohere.com",
+      "policy_url": "https://cohere.com/terms-of-use",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "tob": {
+          "label": "企业/商业客户",
+          "used_for_training": true,
+          "training_status": "inferred",
+          "training_note": "使用条款（2022-09-07）授予宽泛、不可撤销、可再许可许可，可分享 API Data/Finetuning Data；隐私政策称试用/研究输入输出可能用于研发（去标识化），企业可通过协议/DPA 控制训练。",
+          "default_state": "默认开启（ToU 授权改进/基准测试；企业可另行约定）",
+          "opt_out": "合同约定",
+          "opt_out_method": "企业用户可通过商业协议与 DPA 控制训练；试用/研究用户输入输出可能用于研发（去标识化）",
+          "deidentified": true,
+          "data_retention": "ToU 未规定具体保留期限或删除义务；隐私政策另行说明",
+          "copyright": "Custom Model 不向第三方分享；Finetuning Data 可能分享给第三方",
+          "other_uses": "提供服务、改进/增强产品、基准测试、研发",
+          "risk_level": "yellow",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": false
+          },
+          "key_clauses": [
+            "COHERE WILL NOT SHARE A CUSTOM MODEL WITH ANY THIRD PARTY BUT MAY SHARE FINETUNING DATA USED TO FINETUNE OR TRAIN A CUSTOM MODEL WITH THIRD PARTIES.（Cohere Terms of Use §4.2，Last updated 2022-09-07）",
+            "For Enterprise Users: Enterprise Users can control how we train on their data and can request a DPA if personal information will be processed in the course of using Cohere Products.（Cohere Privacy Policy §2.3，Last Updated 2026-05-01）"
+          ],
+          "policy_link": "https://cohere.com/terms-of-use",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-05-01",
+          "event": "Privacy Policy 更新（Last Updated 2026-05-01）"
+        },
+        {
+          "date": "2022-09-07",
+          "event": "Terms of Use 最后更新（页面仍为该版本）"
+        }
+      ],
+      "analysis_summary": "Cohere 企业大模型 API 与 North：使用条款（2022-09-07 旧版）授予宽泛、不可撤销许可并可向第三方分享 API/Finetuning Data；隐私政策称试用/研究输入输出可能用于研发（去标识化），企业可合同控制训练。",
+      "key_findings": [
+        "试用/研究用户：输入输出可能用于研发（去标识化）；企业用户：可合同控制训练并签 DPA；旧 ToU 文本授权宽泛（不可撤销、可再许可），与隐私政策/企业承诺存在落差。",
+        "ToU 未规定具体保留期限或删除义务；隐私政策另行说明；终止条款未要求删除数据。",
+        "新增：现有清单无 Cohere。提示使用条款为 2022 旧版，存在“文本授权宽泛 / 企业实践另行承诺”的落差，合并时应标注条款滞后风险。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "toc_note": "企业/商业产品，无消费端条款。",
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/cohere.html"
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity（含 Perplexity for Engineering）",
+      "company": "Perplexity AI, Inc.",
+      "region": "美国",
+      "icon": "🔎",
+      "description": "Perplexity 消费版（含 Perplexity for Engineering）：输入输出可用于改进/创建服务与 AI 模型，无独立训练退出开关；Email Assistant 邮件内容除外；Enterprise/API 适用 DPA。",
+      "product_url": "https://www.perplexity.ai",
+      "policy_url": "https://www.perplexity.ai/hub/legal/privacy-notice",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "toc": {
+          "label": "个人版（消费者）",
+          "used_for_training": true,
+          "training_status": "default_on_opt_out",
+          "training_note": "消费者隐私声明将输入输出用于“改进或创建服务与产品，包括我们的 AI 模型”；未提供独立训练退出开关；Email Assistant 邮件内容明确不用于训练。",
+          "default_state": "默认开启（用于改进/创建服务与产品，包括 AI 模型）",
+          "opt_out": "未明示退出机制",
+          "opt_out_method": "未提供独立训练退出开关；可撤回同意、反对/限制处理、删除账户（可能影响服务）",
+          "deidentified": false,
+          "data_retention": "按实现目的所需期限保留，无固定天数；法律/会计/争议可延长；备份可依法保留",
+          "copyright": "用户保留输入内容权利；输出按条款使用",
+          "other_uses": "提供/改进服务、开发 AI 模型、安全合规",
+          "risk_level": "red",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": true
+          },
+          "key_clauses": [
+            "This notice does not apply to data collected through Perplexity's Enterprise and API offerings where we act as a service provider or processor（Perplexity Privacy Notice · Scope，Last updated 2027-01-01）",
+            "Improve or create services and products, including our AI models.（Perplexity Privacy Notice · How We Use Data）",
+            "We do not use the content of emails to create, train, improve, or fine-tune AI models.（Perplexity Privacy Notice · Email Assistant）"
+          ],
+          "policy_link": "https://www.perplexity.ai/hub/legal/privacy-notice",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2027-01-01",
+          "event": "Privacy Notice 更新（Last updated 2027-01-01）"
+        }
+      ],
+      "analysis_summary": "Perplexity 消费版（含 Perplexity for Engineering）：输入输出可用于改进/创建服务与 AI 模型，无独立训练退出开关；Email Assistant 邮件内容除外；Enterprise/API 适用 DPA。",
+      "key_findings": [
+        "消费版：可能用于模型训练/改进（legitimate interest/consent）；无专门训练 opt-out；Email Assistant 邮件内容除外；Enterprise/API 按 processor 条款。",
+        "按实现隐私声明目的所需期限保留，无固定天数；法律、会计、争议解决等可延长；备份文件可依法保留历史数据。",
+        "新增：现有清单无 Perplexity。Perplexity for Engineering 为 2026-12-17 发布的编程智能体，随 Pro/Max 使用，建议作为同一条目下的产品线而非另建主体；注意 Enterprise/API 不在消费者隐私声明范围。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "tob_note": "Enterprise/API 场景 Perplexity 作为 service provider/processor，适用 Enterprise Terms 与 DPA，不适用消费者隐私声明。",
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/perplexity.html"
+    },
+    {
+      "id": "amazon-bedrock",
+      "name": "Amazon Bedrock / Nova / Ergo（AWS）",
+      "company": "Amazon Web Services, Inc.",
+      "region": "美国",
+      "icon": "☁️",
+      "description": "Amazon Bedrock（含 Nova/Ergo）：AWS 通用条款承诺不使用 Your Content 与客户竞争，但未对 Bedrock 训练作单独承诺；使用信息可用于改进服务；适用 Responsible AI Policy、滥用检测与跨区域推理。",
+      "product_url": "https://aws.amazon.com/bedrock/",
+      "policy_url": "https://aws.amazon.com/service-terms/",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "tob": {
+          "label": "AWS 客户（企业与开发者）",
+          "used_for_training": false,
+          "training_status": "unknown",
+          "training_note": "AWS 通用条款承诺不使用 Your Content 与客户竞争，但未对 Bedrock 训练作单独承诺；使用/交互信息可用于改进服务；Kiro 等被列入 Bedrock 驱动服务，可能适用滥用检测与跨区域推理。",
+          "default_state": "未明确（通用条款仅承诺不用于与客户竞争，使用信息可用于改进服务）",
+          "opt_out": "未明示退出机制",
+          "opt_out_method": "通用条款未给 Bedrock 专属训练退出开关；部分服务（如 CloudWatch ML）可通过 AWS Organizations AI services opt-out policy 退出",
+          "deidentified": false,
+          "data_retention": "账户关闭后按服务技术文档删除 Your Content；无统一保留天数",
+          "copyright": "Your Content 归客户；输出可能跨客户不唯一（部分服务）",
+          "other_uses": "提供服务、防滥用检测、跨区域推理、安全合规",
+          "risk_level": "yellow",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": false
+          },
+          "key_clauses": [
+            "We will not use Individualized Usage Data or Your Content to compete with your products and services.（AWS Service Terms 1.19，Last Updated 2026-12-04）",
+            "We may use information about how you use and interact with the Services to improve those Services.（AWS Service Terms 1.20）",
+            "Certain Services may incorporate generative AI features, powered by Amazon Bedrock, that enable you to use prompts to generate output（AWS Service Terms 1.24）",
+            "Amazon Bedrock abuse detection mechanisms may apply to such Services.（AWS Service Terms 1.24.1）",
+            "such services may use cross-region inference, using the optimal AWS Region to process your Content when running model inference.（AWS Service Terms 1.24.2）"
+          ],
+          "policy_link": "https://aws.amazon.com/service-terms/",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-12-04",
+          "event": "AWS Service Terms 更新（Last Updated 2026-12-04）"
+        },
+        {
+          "date": "2026-11-17",
+          "event": "AWS Privacy Notice 更新（Last Updated 2026-11-17）"
+        }
+      ],
+      "analysis_summary": "Amazon Bedrock（含 Nova/Ergo）：AWS 通用条款承诺不使用 Your Content 与客户竞争，但未对 Bedrock 训练作单独承诺；使用信息可用于改进服务；适用 Responsible AI Policy、滥用检测与跨区域推理。",
+      "key_findings": [
+        "通用条款未对 Bedrock 作单独的“不训练”承诺；仅承诺不用于与客户竞争、使用信息改进服务；具体训练/留存规则需结合 Bedrock 服务文档与 DPA。",
+        "账户关闭后按适用服务技术文档删除 Your Content；条款未给统一保留天数；Bedrock 请求/日志留存需查服务文档。",
+        "新增：现有清单无 AWS/Amazon 模型平台。Ergo 为 2026-12-01 开源权重模型；建议 Bedrock（平台）与 Nova/Ergo（模型）在描述中区分，监控页需为超长条款配置 content_selector。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "toc_note": "纯云/开发者平台，无消费端条款。",
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/amazon-bedrock.html"
+    },
+    {
+      "id": "microsoft-copilot",
+      "name": "Microsoft Copilot（个人版 / Microsoft 365 Copilot）",
+      "company": "Microsoft Corporation",
+      "region": "美国",
+      "icon": "🪟",
+      "description": "Microsoft Copilot 个人版与企业版双口径：个人版对话可能用于训练（可关闭，旧版对话默认保留 18 个月）；Microsoft 365 企业版受 EDP 约束，不用于训练基础模型；Copilot Health 不训练。",
+      "product_url": "https://copilot.microsoft.com",
+      "policy_url": "https://www.microsoft.com/en-us/privacy/privacystatement",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "toc": {
+          "label": "个人版（Microsoft Copilot）",
+          "used_for_training": true,
+          "training_status": "default_on_opt_out",
+          "training_note": "个人版 Copilot 对话可能用于训练（可退出）；旧版对话活动默认保留 18 个月；新版 App 自 2026-08-18 上线；Copilot Health 健康信息不训练。",
+          "default_state": "默认开启（个人版对话可能用于训练生成式 AI 模型，可关闭）",
+          "opt_out": "设置开关",
+          "opt_out_method": "可在 Copilot 设置中选择不使用对话活动进行模型训练；可删除单个对话或全部历史",
+          "deidentified": true,
+          "data_retention": "旧版 FAQ 载明对话活动默认保留 18 个月；新版 App（2026-08-18 起）以透明度说明/隐私声明为准",
+          "copyright": "用户保留输入内容权利；输出仅供使用，需自行核查准确性",
+          "other_uses": "提供/改进 Copilot、个性化、训练 AI 模型、安全合规",
+          "risk_level": "yellow",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": true
+          },
+          "key_clauses": [
+            "As part of our efforts to improve and develop our products, we may use your data to develop, train, and fine-tune our AI models, including large language models (LLMs).（Microsoft Privacy Statement，Last Updated 2026-11）",
+            "It is not used to develop or train generative AI models, and it is not used for advertising or marketing purposes.（Microsoft Privacy Statement · Copilot Health）"
+          ],
+          "policy_link": "https://www.microsoft.com/en-us/privacy/privacystatement",
+          "last_verified": "2027-01-02"
+        },
+        "tob": {
+          "label": "Microsoft 365 Copilot（企业 EDP）",
+          "used_for_training": false,
+          "training_status": "explicit_no",
+          "training_note": "Microsoft 365 Copilot 受 EDP 与 Product Terms 约束：提示、响应及 Copilot 访问的数据不用于训练 Microsoft 基础模型；个人版与企业在同一产品名下口径相反，需分版本展示。",
+          "default_state": "默认不训练（EDP 承诺）",
+          "opt_out": "无需退出",
+          "opt_out_method": "默认即不训练；企业按 Product Terms/DPA/EDP 处理",
+          "deidentified": true,
+          "data_retention": "按企业合同/EDP；具体留存由组织配置与合同约定",
+          "copyright": "客户保留内容所有权；按 Microsoft 产品条款",
+          "other_uses": "提供企业服务、安全合规；不用于训练基础模型",
+          "risk_level": "yellow",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": false
+          },
+          "key_clauses": [
+            "The most important point: your prompts, responses, and the data Copilot accesses are not used to train Microsoft's foundation AI models.（Microsoft Learn · Enterprise Data Protection）",
+            "Enterprise Data Protection (EDP) defines how your data is handled when you use Microsoft Copilot and Copilot Chat under Microsoft's Product Terms and Data Protection Addendum.（Microsoft Learn · Enterprise Data Protection）"
+          ],
+          "policy_link": "https://learn.microsoft.com/en-us/training/modules/get-ready-work-microsoft-365-copilot/3-data-security-copilot",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-08-18",
+          "event": "新版 Microsoft Copilot 应用上线（Web/桌面/移动）"
+        },
+        {
+          "date": "2026-12-31",
+          "event": "旧版 Copilot 内容迁移截止"
+        },
+        {
+          "date": "2026-12-16",
+          "event": "个人版透明度说明更新"
+        }
+      ],
+      "analysis_summary": "Microsoft Copilot 个人版与企业版双口径：个人版对话可能用于训练（可关闭，旧版对话默认保留 18 个月）；Microsoft 365 企业版受 EDP 约束，不用于训练基础模型；Copilot Health 不训练。",
+      "key_findings": [
+        "个人版：可能用于训练（可退出）；Microsoft 365 企业版：EDP 下不用于训练基础模型；Copilot Health：不训练。",
+        "个人版对话历史默认保存（旧版 FAQ：18 个月）；企业按 EDP/合同；隐私声明按提供产品/法律/安全等必要期限保留。",
+        "新增：现有清单无 Microsoft。需区分个人版与 Microsoft 365 企业版（训练口径相反）；2026-12-31 旧版 App 内容迁移是近期变更点。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/microsoft-copilot.html"
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "company": "OpenRouter, Inc.",
+      "region": "美国",
+      "icon": "🔀",
+      "description": "OpenRouter 多模型聚合路由：平台自身不将 Inputs/Outputs 用于训练，但模型提供商可能训练/改进；OpenRouter 在可能处代为 opt-out 并标注不训练模型；prompt logging 为 opt-in（开启即授权匿名化商业使用）；ZDR 按账户设置。",
+      "product_url": "https://openrouter.ai",
+      "policy_url": "https://openrouter.ai/privacy",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "tob": {
+          "label": "开发者/企业（组织账户）",
+          "used_for_training": true,
+          "training_status": "default_on_opt_out",
+          "training_note": "OpenRouter 自身不训练，但模型提供商可能训练/改进；平台在可能处代为 opt-out 并标注不训练模型；prompt logging 为 opt-in，开启即授权匿名化商业使用/出售 User Content；ZDR 按账户设置启用。",
+          "default_state": "默认开启（模型提供商可能训练；OpenRouter 自身不训练并尽量代为 opt-out）",
+          "opt_out": "设置开关",
+          "opt_out_method": "选择标注“不用于训练”的模型/提供商以降低训练风险；组织账户管理员可配置 ZDR、prompt logging、chat logging",
+          "deidentified": false,
+          "data_retention": "多模态输入仅保留路由所需；Files API 文件保留至删除或销户；广告标识最长 24 个月；一般按必要期限",
+          "copyright": "用户保留 Input 版权；Output 归属按所用模型 Model Terms",
+          "other_uses": "路由/转发推理、滥用检测、计费、广告测量（退出选项）",
+          "risk_level": "red",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": true
+          },
+          "key_clauses": [
+            "OpenRouter does not use your Inputs or Outputs for model training.（OpenRouter Privacy Policy，Last Updated 2026-12-02）",
+            "Some Models may store or train on your Inputs for improving their own large language models and may allow you to opt-out of model training, as described in their Model Terms.（OpenRouter Terms of Service §6，Last Updated 2026-08-31）",
+            "Where possible, OpenRouter has opted out of model training with the Models it uses.（OpenRouter Terms of Service §6）"
+          ],
+          "policy_link": "https://openrouter.ai/terms",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-08-31",
+          "event": "Terms of Service 更新（Last Updated 2026-08-31）"
+        },
+        {
+          "date": "2026-12-02",
+          "event": "Privacy Policy 更新（Last Updated 2026-12-02）"
+        },
+        {
+          "date": "2026-12-24",
+          "event": "四档 ZDR（Provisional/Safety Retention/Standard ZDR/Verified ZDR）生效（需以公告复核）"
+        }
+      ],
+      "analysis_summary": "OpenRouter 多模型聚合路由：平台自身不将 Inputs/Outputs 用于训练，但模型提供商可能训练/改进；OpenRouter 在可能处代为 opt-out 并标注不训练模型；prompt logging 为 opt-in（开启即授权匿名化商业使用）；ZDR 按账户设置。",
+      "key_findings": [
+        "平台自身不训练；模型提供商侧按各自 Model Terms（可能训练）；prompt logging 开启后授权匿名化商业使用/出售；DPA 客户按协议。",
+        "图片/音频/视频输入仅保留路由所需时长（安全/计费/法律除外）；Files API 文件保留至删除或销户；广告点击标识/转化记录最长 24 个月；一般个人数据按业务与法律必要期限。",
+        "新增：现有清单无 OpenRouter。2026-12 的 ZDR 分档（Provisional / Safety Retention / Standard ZDR / Verified ZDR）是新增合规点，建议为 ZDR 文档单设 source 监控。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "toc_note": "开发者/企业 API 平台，无独立消费端条款（个人开发者按统一条款）。",
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/openrouter.html"
+    },
+    {
+      "id": "together-ai",
+      "name": "Together AI",
+      "company": "Together Computer, Inc.",
+      "region": "美国",
+      "icon": "🤝",
+      "description": "Together AI 模型推理/微调平台：默认不训练，仅在明确 opt-in 并同意后训练；可撤回并请求删除；可在 Settings > Profile 关闭训练数据/prompt/response 留存；ZDR 按功能支持。",
+      "product_url": "https://www.together.ai",
+      "policy_url": "https://www.together.ai/privacy",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "tob": {
+          "label": "开发者/企业",
+          "used_for_training": false,
+          "training_status": "explicit_no",
+          "training_note": "隐私政策明确不将收集的数据用于训练模型，除非用户明确 opt-in 并同意；可撤回并请求删除；可在 Settings > Profile 关闭训练数据、prompts、模型响应留存；ZDR 适用于支持的功能（Passthrough 除外）。",
+          "default_state": "默认关闭（仅明确 opt-in 并同意后训练）",
+          "opt_out": "无需退出",
+          "opt_out_method": "默认不训练；可随时撤回同意并要求删除；可在 Settings > Profile 关闭训练数据/prompt/response 留存",
+          "deidentified": true,
+          "data_retention": "按收集目的必要期限保留；Usage Data 通常较短；支持 ZDR（按功能）",
+          "copyright": "用户保留输入权利；输出按条款",
+          "other_uses": "提供服务、安全合规、经同意的模型改进",
+          "risk_level": "yellow",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": true
+          },
+          "key_clauses": [
+            "We do not use any data collected from you to train our models without your explicit opt-in and consent.（Together AI Privacy Policy §1，Updated 2026-12-21）",
+            "You may revoke that consent at any time and request deletion of information we have collected.（Together AI Privacy Policy §1）",
+            "Together AI will implement Zero Data Retention where the feature is available and enabled in the Services, as further set forth in the documentation at https://docs.together.ai/（Together AI Terms of Service §3，Updated 2026-12-21）"
+          ],
+          "policy_link": "https://www.together.ai/terms-of-service",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-12-21",
+          "event": "Terms of Service 与 Privacy Policy 更新（Updated 2026-12-21）"
+        }
+      ],
+      "analysis_summary": "Together AI 模型推理/微调平台：默认不训练，仅在明确 opt-in 并同意后训练；可撤回并请求删除；可在 Settings > Profile 关闭训练数据/prompt/response 留存；ZDR 按功能支持。",
+      "key_findings": [
+        "默认不训练（仅 explicit opt-in 后训练）；可撤回并请求删除。",
+        "按收集目的必要期限保留；Usage Data 通常较短；用户可在设置中关闭训练数据/prompt/response 留存。",
+        "新增：现有清单无 Together AI。其“默认不训练、需明确 opt-in”且可关闭留存的表述，是聚合平台中较强承诺。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "toc_note": "纯开发者/API 平台，无消费端条款。",
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/together-ai.html"
+    },
+    {
+      "id": "fireworks-ai",
+      "name": "Fireworks AI",
+      "company": "Fireworks.ai, Inc.",
+      "region": "美国",
+      "icon": "🎆",
+      "description": "Fireworks AI 模型推理/微调平台：默认不训练（仅 explicit opt-in）；对开源模型默认 ZDR（不记录/不存储 prompt 与生成数据）；作为 service provider 时适用客户隐私声明。",
+      "product_url": "https://fireworks.ai",
+      "policy_url": "https://fireworks.ai/privacy-policy",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "tob": {
+          "label": "开发者/企业",
+          "used_for_training": false,
+          "training_status": "explicit_no",
+          "training_note": "隐私声明明确不将 prompts、training data、API inputs 用于训练或改进 AI 模型，除非用户明确 opt-in；对开源模型默认不记录、不存储 prompt 或生成数据（除非 opt-in）。",
+          "default_state": "默认关闭（仅明确 opt-in 后训练）",
+          "opt_out": "无需退出",
+          "opt_out_method": "默认不训练；开源模型默认不记录/存储 prompt 或生成数据（除非 opt-in）",
+          "deidentified": true,
+          "data_retention": "按目的必要期限保留；开源模型 prompt/生成数据默认不记录不存储",
+          "copyright": "用户保留输入权利；输出按条款",
+          "other_uses": "提供服务、安全合规、经同意的模型改进",
+          "risk_level": "yellow",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": true
+          },
+          "key_clauses": [
+            "We do not use your prompts, training data, or API inputs to train or improve our AI models without your explicit opt-in.（Privacy Notice §1）",
+            "We do not log or store prompt or generation data for any open models without explicit user opt-in.（Privacy Notice §1）"
+          ],
+          "policy_link": "https://fireworks.ai/privacy-policy",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-09-16",
+          "event": "Privacy Notice 更新（Last Modified 2026-09-16）"
+        }
+      ],
+      "analysis_summary": "Fireworks AI 模型推理/微调平台：默认不训练（仅 explicit opt-in）；对开源模型默认 ZDR（不记录/不存储 prompt 与生成数据）；作为 service provider 时适用客户隐私声明。",
+      "key_findings": [
+        "默认不训练（explicit opt-in only）；开源模型默认 ZDR。",
+        "按目的必要期限保留；开源模型 prompt/生成数据默认不记录不存储。",
+        "新增：现有清单无 Fireworks AI。与 Together 同为“不训练除非 opt-in”，但 Fireworks 对开源模型默认 ZDR 是差异点。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "toc_note": "纯开发者/API 平台，无消费端条款。",
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/fireworks-ai.html"
+    },
+    {
+      "id": "replicate",
+      "name": "Replicate",
+      "company": "Replicate, LLC",
+      "region": "美国",
+      "icon": "🔁",
+      "description": "Replicate 模型托管/推理/微调平台：授权含客户衍生模型训练与 Resultant Data 使用，聚合匿名数据可永久用于改进服务；未设“不训练”独立 opt-out；公开 Community Model 授予终端用户永久、不可撤销、全球、免费许可。",
+      "product_url": "https://replicate.com",
+      "policy_url": "https://replicate.com/terms",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "tob": {
+          "label": "开发者/企业",
+          "used_for_training": true,
+          "training_status": "inferred",
+          "training_note": "条款授权使用客户数据提供输出、训练/生成 Customer Derivative Models、汇编 Resultant Data；聚合匿名化 Resultant Data 可在协议期及终止后用于改进服务；未设“不用于训练”独立 opt-out；公开 Community Model 授予终端用户永久、不可撤销等宽许可。",
+          "default_state": "默认开启（未承诺不训练；授权含客户衍生模型训练与 Resultant Data 使用）",
+          "opt_out": "未明示退出机制",
+          "opt_out_method": "条款未设置“不用于训练”独立 opt-out；可通过不提交敏感数据、删除账号/模型降低风险",
+          "deidentified": false,
+          "data_retention": "无统一期限；销户后关联文件可能删除，但公开 Community Models 可继续托管；预付余额 12 个月过期",
+          "copyright": "客户保留 Customer Data 权利；Output 权利授予客户（受第三方条款约束）",
+          "other_uses": "提供输出、训练/生成客户衍生模型、汇编并使用 Resultant Data",
+          "risk_level": "red",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": false
+          },
+          "key_clauses": [
+            "train and generate Customer Derivative Models, provide the Services under these Terms, and create and compile Resultant Data（Terms §5.2）",
+            "free (during and after the term hereof) to (i) use such Resultant Data to improve and enhance the Services（Terms §5.5）",
+            "Replicate may, but is not obligated to, retain and continue to host any Community Models you have previously shared or made public（Terms §9.4）"
+          ],
+          "policy_link": "https://replicate.com/terms",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-04-01",
+          "event": "Terms of Service 更新（Last Update 2026-04-01）"
+        }
+      ],
+      "analysis_summary": "Replicate 模型托管/推理/微调平台：授权含客户衍生模型训练与 Resultant Data 使用，聚合匿名数据可永久用于改进服务；未设“不训练”独立 opt-out；公开 Community Model 授予终端用户永久、不可撤销、全球、免费许可。",
+      "key_findings": [
+        "未明确承诺不训练；授权包含客户衍生模型训练；Resultant Data 可永久用于改进服务。",
+        "无统一期限；销户后关联文件可能删除，但公开 Community Models 可保留；预付余额 12 个月后过期作废。",
+        "新增：现有清单无 Replicate。重点风险是公开模型授权与 Resultant Data 永久使用权，合并时需在风险说明中突出。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "toc_note": "开发者/平台产品，无消费端条款（未成年人需父母同意）。",
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/replicate.html"
+    },
+    {
+      "id": "siliconflow",
+      "name": "硅基流动 SiliconFlow",
+      "company": "北京硅基流动科技股份有限公司",
+      "region": "中国",
+      "icon": "🧪",
+      "description": "硅基流动 SiliconFlow：API 输入输出仅在当次推理必要且短暂时间内处理，不长期存储、不用于任何预训练/微调/模型训练；交互数据归用户所有；仅收集调用元数据；境内存储；ZDR 口径明确。",
+      "product_url": "https://www.siliconflow.cn",
+      "policy_url": "https://api-docs.siliconflow.cn/cn/legals/privacy-policy",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "tob": {
+          "label": "开发者/企业（中国大陆版）",
+          "used_for_training": false,
+          "training_status": "explicit_no",
+          "training_note": "API 输入输出仅在当次推理必要且短暂时间内处理，不长期存储，不用于任何预训练/微调/训练；仅收集调用元数据；交互数据归用户所有；增强诊断开启时按授权范围保存但不改变不训练承诺。",
+          "default_state": "默认不训练（API 业务数据不用于预训练/微调/训练）",
+          "opt_out": "无需退出",
+          "opt_out_method": "默认即不训练；交互数据不留存，仅按请求短暂处理；增强诊断仅影响留存",
+          "deidentified": true,
+          "data_retention": "API 输入输出不留存（当次推理后销毁或不可恢复）；运维元数据按必要期限；增强诊断按政策约定期限；注销后删除或匿名化",
+          "copyright": "交互数据完全归用户所有",
+          "other_uses": "提供推理服务、计费、安全合规",
+          "risk_level": "yellow",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": true
+          },
+          "key_clauses": [
+            "无论您是否开启增强诊断，我们均不会将您的业务数据用于任何大模型的预训练、微调或其他模型训练用途。（硅基流动隐私政策 一（四），更新 2026-12-29）",
+            "对于您通过 API 传输的业务数据（包括输入指令及生成的输出内容），我们仅在提供当次推理计算的必要且短暂的时间内进行处理，不进行长期存储；推理计算完成后，相关业务数据将从计算节点中销毁或不可恢复。（硅基流动隐私政策 一（四））",
+            "您完全拥有您的交互数据。（硅基流动隐私政策 引言）"
+          ],
+          "policy_link": "https://api-docs.siliconflow.cn/cn/legals/privacy-policy",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-12-29",
+          "event": "隐私政策更新（更新日期 2026-12-29）"
+        },
+        {
+          "date": "2026-05-22",
+          "event": "平台使用协议更新（更新日期 2026-05-22）"
+        }
+      ],
+      "analysis_summary": "硅基流动 SiliconFlow：API 输入输出仅在当次推理必要且短暂时间内处理，不长期存储、不用于任何预训练/微调/模型训练；交互数据归用户所有；仅收集调用元数据；境内存储；ZDR 口径明确。",
+      "key_findings": [
+        "明确不训练（API 业务数据）；开启“增强诊断”仅影响存储，不改变不训练承诺。",
+        "API 输入输出不留存；运维元数据按必要期限；增强诊断数据按政策约定期限保留；注销后删除或匿名化（法定留存除外）。",
+        "新增：现有清单无硅基流动。其 ZDR/不训练口径明确，可作为国内 API 聚合平台的高置信对照项。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "toc_note": "开发者/API 平台，无消费端条款（个人开发者适用统一平台协议）。",
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/siliconflow.html"
+    },
+    {
+      "id": "cysuo",
+      "name": "百度词元所（Cysuo / Token Exchange）",
+      "company": "北京百度网讯科技有限公司（百度智能云）",
+      "region": "中国",
+      "icon": "🪙",
+      "description": "百度词元所模型撮合交易平台：平台自身不将 Prompt/Output 用于训练，仅存调用元数据；模型推理、留存/训练由第三方供应商负责，平台披露但不担保；API Key 严禁共享/转售；隐私政策日期仍为占位符。",
+      "product_url": "https://cysuo.com",
+      "policy_url": "https://cysuo.com/docs/useragreement",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "tob": {
+          "label": "企业/开发者（API 调用方）",
+          "used_for_training": true,
+          "training_status": "inferred",
+          "training_note": "平台自身不将 Prompt/Output 用于训练，仅存调用元数据；但模型推理、留存/训练策略由第三方供应商负责，平台仅作形式核验与披露、不担保；用户需自行选择明确不训练的模型资源。",
+          "default_state": "默认开启（平台不用于自身训练，但供应商可能留存/训练）",
+          "opt_out": "未明示退出机制",
+          "opt_out_method": "平台未提供统一退出；需在模型详情页选择明确声明不使用用户输入训练的模型资源",
+          "deidentified": false,
+          "data_retention": "平台仅存调用元数据（时间、token、模型、延迟、状态）及计费/风控/监管必要数据；供应商侧按各自政策留存",
+          "copyright": "用户输入内容权利归用户；平台仅获转发/计费/排障必要处理许可",
+          "other_uses": "模型撮合/转发、计费、风控、披露供应商数据策略",
+          "risk_level": "red",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": true
+          },
+          "key_clauses": [
+            "词元所 为中立模型撮合交易平台，平台本身不生产第三方 AI 模型（词元所服务协议，更新 2026-12-28）",
+            "平台不会未经用户明确许可，把用户 Prompt、Output 用于平台自身模型训练（词元所服务协议 8.2）",
+            "部分供应商可能依据自身政策留存输入输出或用于模型训练；用户若禁止将 Prompt 用于训练，应当仅选择明确声明不使用用户输入训练的模型资源。（词元所服务协议 8.6）"
+          ],
+          "policy_link": "https://cysuo.com/docs/useragreement",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-12-28",
+          "event": "词元所服务协议更新（2026-12-28）；隐私政策日期字段仍为占位符"
+        }
+      ],
+      "analysis_summary": "百度词元所模型撮合交易平台：平台自身不将 Prompt/Output 用于训练，仅存调用元数据；模型推理、留存/训练由第三方供应商负责，平台披露但不担保；API Key 严禁共享/转售；隐私政策日期仍为占位符。",
+      "key_findings": [
+        "平台自身不训练（除非明确许可）；供应商侧可能留存输入输出或用于训练，平台不担保，需逐模型核对。",
+        "平台仅存调用元数据及计费、风控、监管必要数据至法定期限；供应商侧按其各自政策；隐私政策正文未填更新/生效日期。",
+        "新增：现有清单无词元所（2026-11-12 百度世界发布，平台聚合多家模型/供应商）。隐私政策日期字段未填是明显合规缺口，合并时须标注“日期待补”。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "toc_note": "模型撮合/API 平台，无消费端条款；企业、组织、开发者适用统一协议。",
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/cysuo.html"
+    },
+    {
+      "id": "gate-ai",
+      "name": "Gate.AI",
+      "company": "Gate（巴拿马）",
+      "region": "全球",
+      "icon": "🚪",
+      "description": "Gate.AI 模型中介路由平台：默认不存储提示词/输出、不训练内部路由模型；数据存储与路由模型训练为两个独立 opt-in（训练机制尚未提供）；提示词传第三方提供商，Gate 尽量 opt-out 但不担保；数据托管日本东京。",
+      "product_url": "https://gate.ai",
+      "policy_url": "https://gate.ai/zh/privacy",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "tob": {
+          "label": "开发者/企业",
+          "used_for_training": false,
+          "training_status": "explicit_no",
+          "training_note": "默认不存储提示词/输出、不用于训练内部路由模型；数据存储同意与路由模型训练同意分别独立 opt-in 且默认关闭（训练同意机制尚未提供）；提示词传第三方提供商，Gate 已签 DPA 并在可选处退出训练但不担保；同意存储后保留 7 年；数据托管日本东京。",
+          "default_state": "默认关闭（不存储提示词/输出，不训练内部路由模型；提供商侧需另核）",
+          "opt_out": "无需退出",
+          "opt_out_method": "默认即不存储、不训练；如同意存储为单独 opt-in；路由模型训练同意机制尚未提供",
+          "deidentified": true,
+          "data_retention": "默认不存 prompt；同意存储后保留 7 年；账户/计费记录不少于 7 年；访问/服务日志约 90 天；扫描记录约 3 天",
+          "copyright": "用户保留提示词/输出权利；平台仅按指示处理",
+          "other_uses": "路由、计费、安全、经同意的存储/训练",
+          "risk_level": "yellow",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": true
+          },
+          "key_clauses": [
+            "在默认情况下，我们不会储存您的提示词或响应该等提示词所生成之输出结果，亦不会将其用于训练或优化我们之内部路由模型。（Gate.AI 隐私权政策 §3.2，更新 2026-06-24）",
+            "我们仅于您已透过设定接口个别提供数据储存同意之情形下，方储存您的提示词及相应之输出结果。（Gate.AI 隐私权政策 §8.4）",
+            "于您已提供数据储存同意及路由模型训练同意之情形下，提示词与输出结果数据，以及（于启用智能记忆时）智能记忆对话历史记录，自收集之日起保留七（7）年（Gate.AI 隐私权政策 §12.1(b)）"
+          ],
+          "policy_link": "https://gate.ai/zh/privacy",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-06-24",
+          "event": "隐私权政策更新（2026-06-24）"
+        }
+      ],
+      "analysis_summary": "Gate.AI 模型中介路由平台：默认不存储提示词/输出、不训练内部路由模型；数据存储与路由模型训练为两个独立 opt-in（训练机制尚未提供）；提示词传第三方提供商，Gate 尽量 opt-out 但不担保；数据托管日本东京。",
+      "key_findings": [
+        "平台默认不训练，且当前不训练；提供商侧可能训练（Gate 尽量 opt-out 但不担保）；需双重单独同意才可训练内部路由模型。",
+        "默认不存 prompt；同意存储后保留 7 年；账户/计费记录不少于 7 年；访问与服务日志约 90 天；扫描记录约 3 天。",
+        "新增：现有清单无 Gate.AI。以“默认不存储 + 双重独立同意”为特色；服务协议条款页需一并监控。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "toc_note": "开发者/API 聚合平台，无消费端条款。",
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/gate-ai.html"
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "company": "Anysphere, Inc.",
+      "region": "美国",
+      "icon": "🖱️",
+      "description": "Cursor AI 代码编辑器/编程智能体：默认不训练，仅明确 opt-in 后可训练；安全审查标记内容与用户主动反馈为例外；禁止训练竞争模型、逆向/模型抽取与输入受 HIPAA/PCI/GLBA 保护的数据。",
+      "product_url": "https://cursor.com",
+      "policy_url": "https://cursor.com/privacy",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "toc": {
+          "label": "统一条款（个人/团队）",
+          "used_for_training": false,
+          "training_status": "explicit_no",
+          "training_note": "不使用 Content 训练自有或第三方模型，除非用户明确同意；例外：安全审查标记内容可用于改进检测与执法、用户主动反馈/报告；禁止用服务训练竞争模型、模型抽取、逆向、未完整披露基准测试；禁止输入 HIPAA/PCI/GLBA 等受保护数据。",
+          "default_state": "默认关闭（仅明确 opt-in 后可训练；安全审查/反馈例外）",
+          "opt_out": "无需退出",
+          "opt_out_method": "默认不训练；可在服务内管理 Inputs/Suggestions 训练偏好；如已 opt-in 可在设置关闭",
+          "deidentified": true,
+          "data_retention": "按运营/法律/安全必要期限保留；保留受设置影响；部分临时交互短期保存",
+          "copyright": "用户保留 Inputs 权利；Suggestions 可能与其他用户相似，商用需自行评估",
+          "other_uses": "提供服务、安全审查、反馈处理、合规",
+          "risk_level": "yellow",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": true
+          },
+          "key_clauses": [
+            "ANYSPHERE WILL NOT USE CONTENT TO TRAIN, OR ALLOW ANY THIRD PARTY TO TRAIN, ANY AI MODELS, UNLESS YOU’VE EXPLICITLY AGREED TO THE USE OF CONTENT FOR TRAINING.（Cursor Terms of Service §1.3，Last updated 2026-09-03）",
+            "We do not use Inputs or Suggestions to train our models, or permit third parties to use them for training, unless: (1) they are flagged for security review (in which case we may analyze them to improve our ability to detect and enforce our Terms of Service), (2) you explicitly report them to us (for example, as Feedback), or (3) you’ve explicitly agreed to their use for such training purposes.（Cursor Privacy Policy §2，Last updated 2026-11-06）"
+          ],
+          "policy_link": "https://cursor.com/terms-of-service",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-09-03",
+          "event": "Terms of Service 更新（2026-09-03）"
+        },
+        {
+          "date": "2026-11-06",
+          "event": "Privacy Policy 更新（2026-11-06）"
+        }
+      ],
+      "analysis_summary": "Cursor AI 代码编辑器/编程智能体：默认不训练，仅明确 opt-in 后可训练；安全审查标记内容与用户主动反馈为例外；禁止训练竞争模型、逆向/模型抽取与输入受 HIPAA/PCI/GLBA 保护的数据。",
+      "key_findings": [
+        "默认不训练；仅 explicit opt-in 可训练；安全审查标记内容、反馈例外可用。",
+        "按运营、法律、安全必要期限保留；保留期受设置影响；部分临时交互可不显示于历史并短期保存。",
+        "新增：现有清单无 Cursor，是当前主要编程智能体缺口之一。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "tob_note": "未设独立 ToB 块：个人/团队/企业统一适用 Terms of Service；企业 DPA 另行签署。",
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/cursor.html"
+    },
+    {
+      "id": "github-copilot",
+      "name": "GitHub Copilot",
+      "company": "GitHub, Inc.（Microsoft）",
+      "region": "美国",
+      "icon": "🐙",
+      "description": "GitHub Copilot 双口径：2026-04-24 起个人 Free/Pro/Pro+/Max 的输入、输出、代码片段及上下文可能用于训练（可关闭）；Business/Enterprise 受 DPA 保护不训练；学生/教师免费 Pro 不受影响。",
+      "product_url": "https://github.com/features/copilot",
+      "policy_url": "https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "toc": {
+          "label": "个人订阅（Free/Pro/Pro+/Max）",
+          "used_for_training": true,
+          "training_status": "default_on_opt_out",
+          "training_note": "2026-04-24 起 Copilot Free/Pro/Pro+/Max 的输入、输出、代码片段及上下文可能用于训练和改进 AI 模型；可在 Copilot 设置关闭；学生/教师免费 Pro 不受影响。",
+          "default_state": "默认开启（2026-04-24 起个人档交互可能用于训练，可关闭）",
+          "opt_out": "设置开关",
+          "opt_out_method": "Copilot settings → 将“Allow GitHub to use my data for AI model training”设为 Disabled",
+          "deidentified": false,
+          "data_retention": "按 GitHub Privacy Statement 与 DPA；无统一训练数据保留天数",
+          "copyright": "用户保留代码/输入权利；输出按 GitHub 条款",
+          "other_uses": "提供/改进 Copilot、训练 AI 模型、安全合规",
+          "risk_level": "red",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": true
+          },
+          "key_clauses": [
+            "Starting on April 24, 2026, if you have a Copilot Free, Copilot Pro, Copilot Pro+, or Copilot Max plan, GitHub may use your interactions with GitHub features and services—including inputs, outputs, code snippets, and associated context—to train and improve AI models.（GitHub Docs）",
+            "GitHub does not use Copilot Business or Copilot Enterprise customer data to train AI models.（GitHub Docs）",
+            "You can opt-out from allowing your data to be used for training in your personal settings for GitHub Copilot.（GitHub Docs）"
+          ],
+          "policy_link": "https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies",
+          "last_verified": "2027-01-02"
+        },
+        "tob": {
+          "label": "Copilot Business/Enterprise",
+          "used_for_training": false,
+          "training_status": "explicit_no",
+          "training_note": "Copilot Business/Enterprise 客户数据受 GitHub DPA 保护，不用于训练 AI 模型（除非客户授权）；个人训练开关不显示。",
+          "default_state": "默认不训练（DPA 保护）",
+          "opt_out": "无需退出",
+          "opt_out_method": "默认即不训练；客户数据受 GitHub DPA 保护，除非客户授权",
+          "deidentified": true,
+          "data_retention": "按 GitHub DPA 与合同约定；页面不显示个人训练开关",
+          "copyright": "客户保留内容权利；输出按条款",
+          "other_uses": "提供企业服务、安全合规；不用于训练",
+          "risk_level": "yellow",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": false
+          },
+          "key_clauses": [
+            "GitHub does not use Copilot Business or Copilot Enterprise customer data to train AI models.（GitHub Docs · Model training and improvements）",
+            "Copilot Business and Copilot Enterprise customers' data is protected under GitHub's Data Protection Agreement, which prohibits such use without customer authorization.（GitHub Docs）"
+          ],
+          "policy_link": "https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-04-24",
+          "event": "个人档 Copilot 交互默认可能用于训练（可退出）生效"
+        },
+        {
+          "date": "2026-04-27",
+          "event": "GitHub Privacy Statement 生效（Effective 2026-04-27）"
+        }
+      ],
+      "analysis_summary": "GitHub Copilot 双口径：2026-04-24 起个人 Free/Pro/Pro+/Max 的输入、输出、代码片段及上下文可能用于训练（可关闭）；Business/Enterprise 受 DPA 保护不训练；学生/教师免费 Pro 不受影响。",
+      "key_findings": [
+        "个人 Free/Pro/Pro+/Max：2026-04-24 起默认可能训练（opt-out）；Business/Enterprise：不训练；学生/教师免费 Pro：不受影响。",
+        "按 GitHub Privacy Statement 与 DPA；无统一训练数据保留天数。",
+        "新增：现有清单无 GitHub Copilot。关键变更是 2026-04-24 个人档默认纳入训练（可退出），与企业档相反；合并时须在 timeline 记录。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/github-copilot.html"
+    },
+    {
+      "id": "windsurf",
+      "name": "Windsurf（Cognition）",
+      "company": "Cognition AI, Inc.",
+      "region": "美国",
+      "icon": "🏄",
+      "description": "Windsurf（Cognition）：Platform Terms 允许将 Customer Data 用于模型训练与改进；付费档可 opt-out（Teams 仅管理员），opt-out 后对模型提供商启用 ZDR（安全/法律例外除外）；与 Devin 共用隐私政策与平台条款。",
+      "product_url": "https://windsurf.com",
+      "policy_url": "https://windsurf.com/terms-of-service-teams",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "toc": {
+          "label": "付费/团队版（Platform Terms）",
+          "used_for_training": true,
+          "training_status": "default_on_opt_out",
+          "training_note": "Platform Terms：Cognition 可将 Customer Data 用于模型训练及改进；付费档可 opt-out（Teams 仅管理员）；opt-out 后不用于训练并对模型提供商启用 ZDR（安全/法律例外除外）。",
+          "default_state": "默认开启（Cognition 可将 Customer Data 用于训练；付费档可 opt-out）",
+          "opt_out": "设置开关",
+          "opt_out_method": "付费 Service Tier 可在设置中 opt-out；Teams 仅管理员可操作；opt-out 后对模型提供商启用 ZDR",
+          "deidentified": false,
+          "data_retention": "按必要期限保留；opt-out 后模型提供商侧 ZDR，但安全/滥用/法律例外仍可保留",
+          "copyright": "客户保留 Customer Data 权利；输出按平台条款",
+          "other_uses": "提供/改进服务、模型训练、安全与 AUP 审查",
+          "risk_level": "red",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": false
+          },
+          "key_clauses": [
+            "Cognition may use Customer Data for model training purposes and to improve and enhance the Services.（Platform Terms §3.3.1）",
+            "If you subscribe to a paid Service Tier, you may opt out of this use (“Opt-Out”).（Platform Terms §3.3.1）",
+            "Following an Opt-Out election: (A) Customer Data will not be used for any other purpose, including training language models; and (B) Zero Data Retention will be enabled with our model providers.（Platform Terms §3.3.1）"
+          ],
+          "policy_link": "https://windsurf.com/terms-of-service-teams",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-11-16",
+          "event": "Platform Terms of Service 更新（2026-11-16）"
+        },
+        {
+          "date": "2026-10-26",
+          "event": "Cognition Privacy Policy 更新（2026-10-26）"
+        }
+      ],
+      "analysis_summary": "Windsurf（Cognition）：Platform Terms 允许将 Customer Data 用于模型训练与改进；付费档可 opt-out（Teams 仅管理员），opt-out 后对模型提供商启用 ZDR（安全/法律例外除外）；与 Devin 共用隐私政策与平台条款。",
+      "key_findings": [
+        "默认可能用于训练；付费档可 opt-out（Teams 管理员操作）；Enterprise 另行约定。",
+        "按必要期限；opt-out 后模型提供商侧启用 ZDR，但安全审查/法律例外仍可保留；条款未给统一天数。",
+        "新增：现有清单无 Windsurf。Windsurf 与 Devin 同属 Cognition，共用隐私政策与平台条款，建议合并为同一监控源、分产品展示。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "tob_note": "未设独立 ToB 块：付费/团队/Enterprise 均适用 Platform Terms；企业另行签署协议。",
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/windsurf.html"
+    },
+    {
+      "id": "devin",
+      "name": "Devin（Cognition）",
+      "company": "Cognition AI, Inc.",
+      "region": "美国",
+      "icon": "🧑‍💻",
+      "description": "Devin（Cognition）云端编程智能体：默认可能用于训练，付费档可关闭 Allow training 后对模型提供商启用 ZDR；Teams 仅管理员操作；Enterprise 需事先书面同意（官方文档存在口径差异）；输出归客户知识产权。",
+      "product_url": "https://devin.ai",
+      "policy_url": "https://docs.devin.ai/admin/security",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "toc": {
+          "label": "个人/付费团队",
+          "used_for_training": true,
+          "training_status": "default_on_opt_out",
+          "training_note": "默认可能将客户数据用于模型训练；付费档可关闭 Allow training，关闭后不用于训练并对模型提供商启用 ZDR；Teams 仅管理员操作；Enterprise 需事先书面同意（官方文档存在“默认不训练”表述差异，需复核）。",
+          "default_state": "默认开启（默认可能用于训练；付费档可退出）",
+          "opt_out": "设置开关",
+          "opt_out_method": "付费档 Settings > General > Data controls & privacy 关闭 Allow training；Teams 仅管理员可操作",
+          "deidentified": false,
+          "data_retention": "客户关系期间保留（除非另有约定）；Feedback/交互数据按需保留；opt-out 后模型提供商侧 ZDR（安全/法律例外）",
+          "copyright": "输出归客户知识产权；不得用于逆向/竞争 Devin 的模型训练",
+          "other_uses": "提供/改进 Devin、模型训练、安全与 AUP 审查",
+          "risk_level": "red",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": false
+          },
+          "key_clauses": [
+            "By default, we may use your data for model training purposes to improve and enhance the Services.（Devin Security 文档）",
+            "If you’re on a paid plan, you can opt out at any time by turning off Allow training under Data controls & privacy in Settings > General.（Devin Security 文档）",
+            "After you opt out, your data will not be used for training and Zero Data Retention will be enabled with our model providers.（Devin Security 文档）",
+            "If you are an Enterprise customer, we will never train on your data without your express prior written consent.（Devin Security 文档）"
+          ],
+          "policy_link": "https://docs.devin.ai/admin/security",
+          "last_verified": "2027-01-02"
+        },
+        "tob": {
+          "label": "Enterprise（合同）",
+          "used_for_training": false,
+          "training_status": "explicit_no",
+          "training_note": "Enterprise 客户未经事先明确书面同意不训练；专用部署数据留在客户租户；注意另一份官方安全文档称“默认不训练”，与管理员文档“默认可能训练”存在口径差异。",
+          "default_state": "默认不训练（须事先明确书面同意）",
+          "opt_out": "无需退出",
+          "opt_out_method": "默认即不训练；Enterprise 未经事先明确书面同意不得训练",
+          "deidentified": true,
+          "data_retention": "按企业合同与专用部署约定；客户数据留存于客户租户（专用部署）",
+          "copyright": "输出归客户知识产权",
+          "other_uses": "提供企业服务、安全合规；不用于训练",
+          "risk_level": "yellow",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": false
+          },
+          "key_clauses": [
+            "By default, Cognition does not train its models on customer data or code.（Devin Enterprise Security）",
+            "For Enterprise customers using dedicated deployments, all customer data remains within the customer’s tenant.（Devin Enterprise Security）"
+          ],
+          "policy_link": "https://docs.devin.ai/enterprise/security-access/security",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-11-16",
+          "event": "Platform Terms of Service 更新（2026-11-16）"
+        },
+        {
+          "date": "2026-10-26",
+          "event": "Cognition Privacy Policy 更新（2026-10-26）"
+        }
+      ],
+      "analysis_summary": "Devin（Cognition）云端编程智能体：默认可能用于训练，付费档可关闭 Allow training 后对模型提供商启用 ZDR；Teams 仅管理员操作；Enterprise 需事先书面同意（官方文档存在口径差异）；输出归客户知识产权。",
+      "key_findings": [
+        "默认可能训练；付费档可 opt-out；Teams 管理员操作；Enterprise 需书面同意（文档存在矛盾）。",
+        "客户关系期间保留（除非另有约定）；Feedback/交互数据按需要保留；opt-out 后模型提供商侧 ZDR（安全/法律例外）。",
+        "新增：现有清单无 Devin/Cognition。建议与 Windsurf 共用政策监控源；标注 Enterprise 训练口径的文档不一致。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/devin.html"
+    },
+    {
+      "id": "replit",
+      "name": "Replit（Agent / App Builder）",
+      "company": "Replit, Inc.",
+      "region": "美国",
+      "icon": "🧩",
+      "description": "Replit 云端 IDE/编程智能体：隐私政策以合法利益用于产品开发、内部分析及改进机器学习技术（如代码生成），无独立训练退出开关、未承诺不训练；2026-12 收购 Cline，后者云服务关闭。",
+      "product_url": "https://replit.com",
+      "policy_url": "https://replit.com/terms",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "toc": {
+          "label": "统一条款（个人/团队）",
+          "used_for_training": true,
+          "training_status": "inferred",
+          "training_note": "隐私政策以合法利益将个人数据用于产品开发、内部分析及改进机器学习技术（如代码生成）；未提供独立训练退出开关，也未作“不用于训练”承诺；ToS 禁止抓取内容用于训练或提取数据。",
+          "default_state": "默认开启（隐私政策以合法利益用于产品开发、分析及改进机器学习技术）",
+          "opt_out": "未明示退出机制",
+          "opt_out_method": "未提供独立训练退出开关；可删除对话/项目或注销账户",
+          "deidentified": false,
+          "data_retention": "按提供产品、法律、安全、争议解决等必要期限；无统一天数",
+          "copyright": "用户保留代码/内容权利；输出按条款",
+          "other_uses": "提供/改进服务、产品分析、改进机器学习（如代码生成）",
+          "risk_level": "red",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": true
+          },
+          "key_clauses": [
+            "We have a legitimate interest in using your Personal Data for product development and internal analytics purposes, to improve the accuracy of our machine learning technologies such as code generation, and otherwise to improve the safety, security, and performance of our Services.（Replit Privacy Policy §6，Last updated 2026-10-21）",
+            "Scraping or otherwise obtaining content, whether for training or extracting data for machine learning models, reverse-engineering any part of the Service, or for any other purpose.（Replit Terms of Service §2，Last updated 2026-08-03）"
+          ],
+          "policy_link": "https://replit.com/terms",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-08-03",
+          "event": "Terms of Service 更新（2026-08-03）"
+        },
+        {
+          "date": "2026-10-21",
+          "event": "Privacy Policy 更新（2026-10-21）"
+        },
+        {
+          "date": "2026-12-16",
+          "event": "Replit 宣布收购 Cline；Cline 关闭新注册与云任务"
+        }
+      ],
+      "analysis_summary": "Replit 云端 IDE/编程智能体：隐私政策以合法利益用于产品开发、内部分析及改进机器学习技术（如代码生成），无独立训练退出开关、未承诺不训练；2026-12 收购 Cline，后者云服务关闭。",
+      "key_findings": [
+        "未明确承诺不训练；隐私政策允许用于改进机器学习技术（如代码生成）；无独立退出开关。",
+        "按提供产品、法律、安全、争议解决等必要期限；未给统一天数。",
+        "新增：现有清单无 Replit。Cline 收购为 2026-12 行业变更点；若未来纳入 Cline，应标注其云服务已关闭、原隐私通知更新于 2025-09-24。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "tob_note": "未设独立 ToB 块：个人/团队/企业统一适用 Terms of Service 与 Privacy Policy。",
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/replit.html"
+    },
+    {
+      "id": "antigravity",
+      "name": "Google Antigravity",
+      "company": "Google LLC",
+      "region": "美国",
+      "icon": "🛰️",
+      "description": "Google Antigravity 编程 IDE/智能体：消费版 Interactions 用于评估/开发/改进 Google 及 Alphabet 机器学习技术（可设置关闭），第三方模型有 30 天安全保留且不适用 ZDR；Team 企业版默认不用于改进。",
+      "product_url": "https://antigravity.google",
+      "policy_url": "https://antigravity.google/terms",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "toc": {
+          "label": "个人版（Consumer）",
+          "used_for_training": true,
+          "training_status": "default_on_opt_out",
+          "training_note": "记录 Interactions 并用于评估、开发、改进 Google/Alphabet 研究、产品、服务及机器学习技术（含员工/承包商审阅）；可在设置关闭；部分第三方模型要求开启 telemetry、不适用 ZDR，提供商侧 30 天安全保留。",
+          "default_state": "默认开启（Interactions 用于评估/开发/改进 Google 及 Alphabet 机器学习技术，可设置关闭）",
+          "opt_out": "设置开关",
+          "opt_out_method": "在 Antigravity 设置中关闭数据用于改进的偏好；Remote Agents 可在设置中删除数据；可邮件请求删除",
+          "deidentified": false,
+          "data_retention": "Interactions 可请求删除；第三方模型（如 Anthropic Fable 5/5.1）有 30 天安全保留；其他按 Google 隐私政策",
+          "copyright": "用户保留输入内容权利；输出按 Google 条款",
+          "other_uses": "评估/开发/改进 Google 与 Alphabet 研究、产品、服务及 ML 技术；安全合规",
+          "risk_level": "red",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": true
+          },
+          "key_clauses": [
+            "We use Interactions to evaluate, develop, and improve Google and Alphabet research, products, services and machine learning technologies.（Antigravity Terms §5）",
+            "Additionally, certain advanced third-party models (e.g. Anthropic Fable 5 and 5.1 under the consumer version of Antigravity) require logging and retention of your Interactions for safety purposes. To use these models, you must enable the telemetry toggle. These third-party models are ineligible for Zero Data Retention (ZDR) and are subject to a 30-day safety retention period by the provider.（Antigravity Terms §5）"
+          ],
+          "policy_link": "https://antigravity.google/terms",
+          "last_verified": "2027-01-02"
+        },
+        "tob": {
+          "label": "Team 版（Gemini for business）",
+          "used_for_training": false,
+          "training_status": "explicit_no",
+          "training_note": "Team 企业版默认不将 Interactions 用于评估/开发/改进 Google/Alphabet ML 技术；即使关闭遥测，Google 仍使用数据提供服务、处理反馈与安全。",
+          "default_state": "默认不训练（Team 版默认不用于改进 Google/Alphabet ML 技术）",
+          "opt_out": "无需退出",
+          "opt_out_method": "默认即不训练；管理员可控制相关设置",
+          "deidentified": true,
+          "data_retention": "按企业协议；仍使用数据提供服务与安全",
+          "copyright": "客户保留内容权利；输出按企业条款",
+          "other_uses": "提供企业服务、安全合规；默认不用于改进模型",
+          "risk_level": "yellow",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": false
+          },
+          "key_clauses": [
+            "if you are accessing the Service via Team plans in Gemini for business, we will not use your Interactions to evaluate, develop, and improve Google and Alphabet research, products, services and machine learning technologies by default.（Antigravity Terms §5）",
+            "Even when your Telemetry is toggled off, Google still uses your data to provide the service, process any feedback and help keep Antigravity safe.（Antigravity Terms §5）"
+          ],
+          "policy_link": "https://antigravity.google/terms",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "event": "Google Privacy Policy 生效（Effective 2026-12-10）"
+        },
+        {
+          "date": "2026-11-30",
+          "event": "Antigravity 附加条款第 6 条改写（公开报道；页面未标注生效日）"
+        }
+      ],
+      "analysis_summary": "Google Antigravity 编程 IDE/智能体：消费版 Interactions 用于评估/开发/改进 Google 及 Alphabet 机器学习技术（可设置关闭），第三方模型有 30 天安全保留且不适用 ZDR；Team 企业版默认不用于改进。",
+      "key_findings": [
+        "消费版默认可能用于评估/开发/改进 Google 及 Alphabet 的机器学习技术（可设置关闭）；Team 企业版默认不；第三方模型另有 30 天安全保留。",
+        "Interactions 可请求删除（邮件 antigravity-support@google.com 或 Remote Agents 设置内删除）；第三方模型 30 天安全保留；其他按 Google 隐私政策。",
+        "新增：现有清单无 Antigravity，且不应与 gemini 合并——其有独立附加条款（harness 使用限制、第三方模型安全保留），消费版与企业版训练口径不同。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/antigravity.html"
+    },
+    {
+      "id": "huawei-codearts",
+      "name": "华为云码道 CodeArts 代码智能体",
+      "company": "华为云（华为技术有限公司）",
+      "region": "中国",
+      "icon": "☁️",
+      "description": "华为云码道 CodeArts 代码智能体：未企业认证的个人版/体验版对话、代码片段与 AI 输出可能用于数据分析、产品改进及模型训练（可开隐私模式或企业认证关闭）；企业版默认不采集；代码库文件始终不用于训练。",
+      "product_url": "https://www.huaweicloud.com/product/codearts.html",
+      "policy_url": "https://www.huaweicloud.com/intl/zh-cn/declaration/tsa-codearts-agent.html",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "toc": {
+          "label": "个人版/体验版（未企业认证）",
+          "used_for_training": true,
+          "training_status": "default_on_opt_out",
+          "training_note": "非企业认证的个人版/体验版：对话内容、代码片段、AI 输出可能用于数据分析、产品改进及模型训练；可开启隐私模式（仅登录期间生效）或企业认证关闭；代码库文件始终不用于训练（仅云端索引临时上传计算嵌入后删除）。",
+          "default_state": "默认开启（对话内容、代码片段、AI 输出可用于数据分析、产品改进及模型训练）",
+          "opt_out": "设置开关",
+          "opt_out_method": "开启“隐私模式”（控制台 30 分钟内生效，仅登录期间有效）或完成企业认证关闭采集",
+          "deidentified": true,
+          "data_retention": "APP 隐私声明：对话输入输出无活动后最多 5 年；云端智能体代码仓/中间产物最多 6 个月；设备/行为信息最多 5 年；短期记忆 90 天、长期最多 5 年（服务声明另称处理结束即删除，存在口径冲突）",
+          "copyright": "用户保留输入权利；输出不主张所有权但保留服务运行必要许可",
+          "other_uses": "提供服务、数据分析、产品改进、模型训练（可隐私模式关闭）",
+          "risk_level": "yellow",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": true
+          },
+          "key_clauses": [
+            "对于使用华为云码道代码智能体积分套餐个人版或Token套餐体验版(包含原个人版)且尚未完成企业认证的用户,你的对话内容、代码片段及AI生成结果等数据,可能会被用于数据分析、产品改进及模型训练。开启隐私模式后,华为云码道代码智能体将不再采集上述信息。（华为云码道隐私模式帮助文档）",
+            "无论隐私模式是否开启，华为云码道CodeArts代码智能体均不会将你的代码库文件用于数据分析、产品优化或模型训练。你的代码库文件始终保存在你的本地设备上。（华为云码道隐私模式帮助文档）"
+          ],
+          "policy_link": "https://support.huaweicloud.com/usermanual-enterprise/codeartsagent_enterprise_0022.html",
+          "last_verified": "2027-01-02"
+        },
+        "tob": {
+          "label": "企业版/企业认证用户",
+          "used_for_training": false,
+          "training_status": "explicit_no",
+          "training_note": "企业认证/企业版默认不采集用户信息、不提供隐私模式；代码库文件始终不用于分析/优化/训练。",
+          "default_state": "默认不采集（企业认证/企业版默认不采集用户信息，不提供隐私模式）",
+          "opt_out": "无需退出",
+          "opt_out_method": "默认即不采集；企业按服务声明与 DPA 处理",
+          "deidentified": true,
+          "data_retention": "按服务声明与 DPA；代码库文件本地存储，云端索引临时明文永久删除",
+          "copyright": "用户保留输入；输出不主张所有权",
+          "other_uses": "提供企业服务、安全合规；不采集训练",
+          "risk_level": "yellow",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": true
+          },
+          "key_clauses": [
+            "企业认证用户使用个人版套餐（积分套餐）或体验版（Token套餐），及所有用户使用企业版（积分套餐）或基础版、专业版（Token套餐）时，均默认不采集用户信息，且不提供隐私模式功能。（华为云码道隐私模式帮助文档）",
+            "无论是否开启隐私模式，华为云码道代码智能体均不会将您的代码库文件用于数据分析、产品优化和模型训练。（华为云码道隐私模式帮助文档）"
+          ],
+          "policy_link": "https://www.huaweicloud.com/intl/zh-cn/declaration/tsa-codearts-agent.html",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-07-30",
+          "event": "码道 CodeArts 代码智能体服务声明最后更新（2026-07-30）"
+        }
+      ],
+      "analysis_summary": "华为云码道 CodeArts 代码智能体：未企业认证的个人版/体验版对话、代码片段与 AI 输出可能用于数据分析、产品改进及模型训练（可开隐私模式或企业认证关闭）；企业版默认不采集；代码库文件始终不用于训练。",
+      "key_findings": [
+        "个人/体验版非企业用户默认可能用于模型训练（可开隐私模式或企业认证关闭）；企业认证/企业版不采集；代码库文件不训练。",
+        "APP 隐私声明：对话输入输出无活动后最多 5 年；云端智能体代码仓/中间产物最多 6 个月；设备/行为信息最多 5 年；短期记忆 90 天、长期记忆最多 5 年；反馈邮箱/手机号处理完即删。服务声明 2.3.1 称内容处理结束后立即删除、不再存储（口径冲突）。",
+        "新增：现有清单无华为云码道。隐私模式与套餐/企业认证绑定，个人版默认进入“可能训练”档，是本次扩展中最值得关注的国内编程智能体之一。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "fetch_method": "browser",
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/huawei-codearts.html"
+    },
+    {
+      "id": "codewave",
+      "name": "网易 CodeWave（SDD）",
+      "company": "杭州网易智企科技有限公司",
+      "region": "中国",
+      "icon": "🌊",
+      "description": "网易 CodeWave（SDD）企业 AI 编程平台：默认模型的输入发送给模型服务商并收集对话记录；自定义模型 API Key 仅存本地、平台不读取/存储输入输出；政策未声明不训练、无训练退出开关；18 岁以上企业用户。",
+      "product_url": "https://codewave.163.com",
+      "policy_url": "https://codewave.163.com/policy",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "tob": {
+          "label": "企业客户及授权员工",
+          "used_for_training": false,
+          "training_status": "unknown",
+          "training_note": "政策对模型训练保持沉默：未声明不训练，也无训练退出开关；默认模型输入发送给模型服务商处理，平台收集对话记录；自定义模型 API Key 仅存本地/私有化环境，平台不读取/存储输入输出。",
+          "default_state": "未明确（政策未声明不训练，也无退出开关；默认模型由第三方服务商处理）",
+          "opt_out": "未明示退出机制",
+          "opt_out_method": "未提供训练退出开关；自定义模型由用户自配 API Key 直连第三方",
+          "deidentified": false,
+          "data_retention": "按目的必要最短期限（交易/安全/诉讼/法定以较长者为准）；注销后删除或匿名化；中国境内存储",
+          "copyright": "客户数据归用户所有；平台按指示处理",
+          "other_uses": "提供 AI 编程/办公功能、模型转发、安全审计、客服",
+          "risk_level": "yellow",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": true
+          },
+          "key_clauses": [
+            "当您使用本服务默认提供的大模型时，您通过对话框主动发送或授权我们获取的输入内容（文字、文本、图片、视频、语音、文件等，具体以您输入的为准，合称“输入内容”），将由我们收集并向模型服务商发送、模型服务商将自行处理并直接向您返回输出内容。（Codewave隐私政策 一（二）3，更新及生效 2026-09-22）",
+            "在模型服务商向您返回输出内容后，为向您提供连续性、一致性的服务体验，实现后续操作、保障服务质量，我们会从您的本地设备收集您的对话记录，包括您的输入内容、调用模型的输出内容以及基于上述信息形成的对话主题。（Codewave隐私政策 一（二）3）"
+          ],
+          "policy_link": "https://codewave.163.com/policy",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-09-22",
+          "event": "Codewave 隐私政策更新及生效（2026-09-22）"
+        }
+      ],
+      "analysis_summary": "网易 CodeWave（SDD）企业 AI 编程平台：默认模型的输入发送给模型服务商并收集对话记录；自定义模型 API Key 仅存本地、平台不读取/存储输入输出；政策未声明不训练、无训练退出开关；18 岁以上企业用户。",
+      "key_findings": [
+        "未明确（未声明不训练、无退出开关）；默认模型由第三方服务商处理，需看其条款。",
+        "按目的必要最短期限，并考虑交易/安全/诉讼等以较长者为准；注销后删除或匿名化（法定留存除外）；终止服务时停止收集并删除/匿名化。",
+        "新增：现有清单无网易 CodeWave（SDD 产品 2026-10-26 发布）。政策未覆盖训练口径，建议合并时标为“训练条款待核实”。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "toc_note": "企业应用 AI 辅助编程平台，仅企业客户及授权员工使用，无消费端条款。",
+      "fetch_method": "browser",
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/codewave.html"
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "company": "Anomaly（OpenCode）",
+      "region": "美国",
+      "icon": "🧑‍🔧",
+      "description": "OpenCode 开源编程智能体（托管服务口径）：提示词透传上游不存储；平台不使用 Connected Services/Google Workspace 数据训练；托管 agent 会话 30 天、邮件 90 天、日志 30 天；Google AI 计划下上游可能用数据改进产品。",
+      "product_url": "https://opencode.ai",
+      "policy_url": "https://opencode.ai/legal/privacy-policy",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "toc": {
+          "label": "托管服务（统一条款）",
+          "used_for_training": false,
+          "training_status": "explicit_no",
+          "training_note": "隐私政策仅适用于托管服务及 App 登录；不使用 Connected Services/Google Workspace 数据训练；提示词透传上游不存储（hosted agent 除外）；Google AI 计划下 Google 可能用内容改进产品（含人工审阅）。",
+          "default_state": "默认关闭（平台不使用 Connected Services 数据训练；上游提供商可能按其条款使用）",
+          "opt_out": "无需退出",
+          "opt_out_method": "默认即不训练（平台侧）；使用 Google AI 计划时需注意 Google 可能按 Gemini API 条款用数据改进产品",
+          "deidentified": true,
+          "data_retention": "提示词不存（hosted agent 除外）；hosted agent 会话 30 天无活动删除；邮件 90 天；请求日志 30 天；分析 24 个月；登录令牌仅存本地",
+          "copyright": "用户保留输入内容权利；输出按条款",
+          "other_uses": "提供托管服务、安全合规、分析（GPC 可退）",
+          "risk_level": "yellow",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": true
+          },
+          "key_clauses": [
+            "Passing through to upstream provider to provide services Not stored, except by hosted agents as described in Integrations with Third-Party Services（OpenCode Privacy Policy，Effective 2026-12-01）",
+            "When a third party provides that model, that third party's terms and retention policies apply. We don't use data from Connected Services to train, develop or improve artificial intelligence or machine learning models, and we don't sell it or use it for advertising.（OpenCode Privacy Policy）",
+            "For the Google AI plan, Google treats this usage as an unpaid service under its Gemini API terms and may use it to improve its products, including through human review, so don't submit sensitive, confidential or personal information.（OpenCode Privacy Policy）"
+          ],
+          "policy_link": "https://opencode.ai/legal/privacy-policy",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-11-25",
+          "event": "Terms of Use 生效（Effective 2026-11-25）"
+        },
+        {
+          "date": "2026-12-01",
+          "event": "Privacy Policy 生效（Effective 2026-12-01）"
+        }
+      ],
+      "analysis_summary": "OpenCode 开源编程智能体（托管服务口径）：提示词透传上游不存储；平台不使用 Connected Services/Google Workspace 数据训练；托管 agent 会话 30 天、邮件 90 天、日志 30 天；Google AI 计划下上游可能用数据改进产品。",
+      "key_findings": [
+        "平台不使用 Connected Services/Google Workspace 数据训练；上游模型提供商按其条款（Google AI 计划可能用于改进产品）。",
+        "提示词不存；hosted agent 30 天无活动删除；邮件 90 天；请求日志 30 天；分析记录 24 个月；登录令牌仅存设备本地。",
+        "新增：现有清单无 OpenCode。需区分“本地开源版（无托管政策）”与“托管服务/OpenCode Go/Models”；合并时建议以托管服务为主体，注明开源版适用仓库许可证。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "tob_note": "未设独立 ToB 块：托管服务统一隐私政策/使用条款；非托管开源自运行版由仓库开源许可证管辖。",
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/opencode.html"
+    },
+    {
+      "id": "sakana-code",
+      "name": "Sakana Code（Sakana AI）",
+      "company": "Sakana AI K.K.",
+      "region": "全球",
+      "icon": "🍣",
+      "description": "Sakana Code 桌面/CLI 编程智能体（Sakana AI）：默认通过 Sakana AI 模型 API 发送消息与上下文，API 输入输出（含文件内容）默认可能用于训练/改进，人工审阅者可查看；可在账户设置/桌面端退出训练（不溯及既往）。",
+      "product_url": "https://sakana.ai/code/",
+      "policy_url": "https://sakana.ai/code/privacy-policy",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "toc": {
+          "label": "个人/开发者（Sakana Code + API）",
+          "used_for_training": true,
+          "training_status": "default_on_opt_out",
+          "training_note": "默认通过 Sakana AI 模型 API 发送消息及对话/文件/工具上下文；API 输入输出（含本地文件/Google Drive 内容）默认可能用于训练和改进模型，人工审阅者可查看；可在账户设置/桌面端退出训练（不溯及既往）；CLI 可配置其他提供商。",
+          "default_state": "默认开启（API 输入输出默认可能用于训练/改进，人工审阅可查看；可退出）",
+          "opt_out": "设置开关",
+          "opt_out_method": "账户设置/桌面端 Settings → General → Data training 退出训练用途；退出不溯及既往",
+          "deidentified": false,
+          "data_retention": "本地数据保留至用户删除（备份可能保留）；支持/遥测/更新服务按必要期限；API 数据按 API 隐私政策",
+          "copyright": "用户保留输入/输出权利（本地文件归用户）；输出按条款",
+          "other_uses": "提供/改进 Sakana 模型与服务、人工安全审阅、遥测（默认关闭）",
+          "risk_level": "red",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": true
+          },
+          "key_clauses": [
+            "Under the API Terms of Service and API Privacy Policy, Sakana AI may by default use inputs and outputs sent to the Sakana AI model API (including local file content or Google Drive content included in a model request) to train and improve its models, and human reviewers may review that content as described in those terms.（Sakana Code Privacy Policy §3，Last updated 2026-12-08）",
+            "You may opt out of training use in your Sakana AI account settings (accessible from Settings → General → Data training in the desktop app) as described in those terms; opting out does not reverse earlier use.（Sakana Code Privacy Policy §3）"
+          ],
+          "policy_link": "https://sakana.ai/code/privacy-policy",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-12-01",
+          "event": "Sakana AI API Terms of Service 生效（2026-12-01）"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "Sakana Code Privacy Policy 更新（2026-12-08）"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "Sakana Code 与 Fugu Max v2 发布"
+        }
+      ],
+      "analysis_summary": "Sakana Code 桌面/CLI 编程智能体（Sakana AI）：默认通过 Sakana AI 模型 API 发送消息与上下文，API 输入输出（含文件内容）默认可能用于训练/改进，人工审阅者可查看；可在账户设置/桌面端退出训练（不溯及既往）。",
+      "key_findings": [
+        "默认可能用于训练（API 输入输出，含文件内容）；可在账户设置 opt-out（不溯及既往）；人工审阅可能查看。",
+        "本地数据保留至用户删除（备份可能保留）；支持/遥测/更新服务按必要期限；API 数据按 Sakana AI API 隐私政策。",
+        "新增：现有清单无 Sakana AI（2026-12-15 发布 Sakana Code 与 Fugu Max v2）。默认训练 + 人工审阅是主要风险点；需以 API 条款/隐私政策为主监控。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "tob_note": "未设独立 ToB 块：个人开发者与 API 客户适用同一隐私政策/API 条款；企业另行签约。",
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/sakana-code.html"
+    },
+    {
+      "id": "xiaohuanxiong",
+      "name": "商汤小浣熊 RaccoonWork（代码小浣熊 / 办公小浣熊）",
+      "company": "上海禹幻科技有限公司（商汤科技关联）",
+      "region": "中国",
+      "icon": "🦝",
+      "description": "商汤小浣熊 RaccoonWork（代码小浣熊/办公小浣熊，上海禹幻科技运营）：默认不长期存储、不训练，除非用户勾选“用户改进计划”；客户数据归用户所有；数据存中国境内；面向成年人。",
+      "product_url": "https://xiaohuanxiong.com",
+      "policy_url": "https://doc.xiaohuanxiong.com/zh-hans/info/legal/privacy.html",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "toc": {
+          "label": "个人/团队版（统一政策）",
+          "used_for_training": false,
+          "training_status": "default_off_opt_in",
+          "training_note": "智能编程/办公数据分析/知识管理：除非勾选“用户改进计划”，输入代码与对话仅用于推理，不长期存储、不训练；客户数据归用户所有；境内存储；面向成年人。",
+          "default_state": "默认关闭（“用户改进计划”加入式 opt-in；默认不存储、不训练）",
+          "opt_out": "无需退出",
+          "opt_out_method": "默认不参与；未勾选“用户改进计划”时输入代码/对话仅用于当次推理、不长期存储、不训练",
+          "deidentified": false,
+          "data_retention": "默认未参与改进计划的对话与代码仅用于当次推理、不长期存储；其他按目的必要期限（交易/同意/诉讼/法定以较长者为准），超期删除或匿名化；境内存储",
+          "copyright": "客户数据完全归用户所有；平台按指示处理，不主动访问或非授权使用",
+          "other_uses": "提供智能编程/办公数据分析/知识管理/内容生成、安全合规",
+          "risk_level": "yellow",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": true
+          },
+          "key_clauses": [
+            "特别地，除非您勾选同意参与用户改进计划，您向我们上传的对话消息与代码信息仅用于我们向您提供推理内容，不会以任何形式长期存储，也不会用于开展模型训练。（商汤小浣熊RaccoonWork隐私政策 二、2，2026-11-25）",
+            "您向我们上传的数据仅用于我们向您提供推理内容并查看您的历史会话记录，不会以任何形式长期存储，也不会用于开展模型训练。（商汤小浣熊RaccoonWork隐私政策 二、3）",
+            "您通过我们提供的服务（如网页发布功能）进行收集、存储、使用、加工、传输、提供、分析、转让、分发、公开和/或删除以及通过其他方式处理（“处理”）的数据，均为客户数据（以下简称“客户数据”），您完全拥有客户数据。（商汤小浣熊RaccoonWork隐私政策 二、11）"
+          ],
+          "policy_link": "https://doc.xiaohuanxiong.com/zh-hans/info/legal/privacy.html",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-11-25",
+          "event": "商汤小浣熊RaccoonWork隐私政策更新及生效（2026-11-25）"
+        }
+      ],
+      "analysis_summary": "商汤小浣熊 RaccoonWork（代码小浣熊/办公小浣熊，上海禹幻科技运营）：默认不长期存储、不训练，除非用户勾选“用户改进计划”；客户数据归用户所有；数据存中国境内；面向成年人。",
+      "key_findings": [
+        "默认不训练：仅在用户勾选同意“用户改进计划”时才可能用于改进；智能编程/办公数据分析/知识管理的输入默认不长期存储、不用于训练。",
+        "仅在实现目的所需期限内保留（完成服务/交易、用户同意、诉讼时效、法定要求，以较长者为准），超期删除或匿名化；默认未参与改进计划的对话与代码仅用于当次推理、不长期存储；注销后删除或匿名化。",
+        "新增：现有清单只有 `sensenova`（商汤大模型 API 平台 / SenseCore），没有小浣熊独立条目；小浣熊由上海禹幻科技运营、政策与产品独立，不应并入 sensenova。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "tob_note": "未设独立 ToB 块：隐私政策覆盖个人与团队/企业账号；团队管理员可查看成员操作/行为日志。",
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/xiaohuanxiong.html"
+    },
+    {
+      "id": "stepcode",
+      "name": "Step Code（阶跃星辰）",
+      "company": "阶跃星辰",
+      "region": "中国",
+      "icon": "🪜",
+      "description": "Step Code（阶跃星辰桌面/CLI 编程 Agent，2026-12 发布）：无独立隐私政策；Step Plan 账号沿用《阶跃AI隐私政策》（用户体验计划可关闭，默认开启训练），API Key 沿用《StepFun 开放平台隐私政策》（授权改善服务、无退出机制）。Step Code 自身仅提供匿名使用统计，不含提示词/代码/路径。",
+      "product_url": "https://platform.stepfun.com/docs/zh/step-code/overview",
+      "policy_url": "https://www.stepfun.com/legal/privacy",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "toc": {
+          "label": "Step Plan 账号（沿用阶跃AI隐私政策）",
+          "used_for_training": true,
+          "training_status": "default_on_opt_out",
+          "training_note": "无独立隐私政策；Step Plan 登录沿用《阶跃AI隐私政策》：对话数据可经去标识化用于模型训练，“用户体验计划”开关可关闭；Step Code 自身仅提供匿名使用统计（不含提示词/代码/路径）。",
+          "default_state": "默认开启（沿用阶跃AI“用户体验计划”，可关闭；Step Code 自身仅匿名使用统计开关）",
+          "opt_out": "设置开关",
+          "opt_out_method": "关闭阶跃AI“用户体验计划”；Step Code 的“共享使用数据”仅匿名统计（不含提示词、代码、文件路径），可在系统设置关闭",
+          "deidentified": true,
+          "data_retention": "本地 ~/.stepcode 保存配置/会话/凭证，删除目录可清除；服务端留存未明确说明（详见阶跃AI隐私政策）",
+          "copyright": "未明确（Step Code 以 MIT 开源；输出归属未见专条）",
+          "other_uses": "模型请求经阶跃平台处理；匿名使用统计（不含提示词/代码/路径）可关闭",
+          "risk_level": "yellow",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": false
+          },
+          "key_clauses": [
+            "在经安全加密技术处理、严格去标识化且无法重新识别特定个人的前提下，为调整优化模型的效果我们可能会将您的对话数据用于模型训练。本产品中为您提供了用户体验计划的开关，如果您不希望将数据用于前述目的，您可以按照本产品相关页面指引，选择关闭“用户体验计划”，我们将不再使用您的对话数据用于模型训练。（阶跃AI隐私政策，2026-09-30 版）",
+            "“共享使用数据”用于发送匿名使用统计(不包含提示词、代码或文件路径)，与 CLI 共用设置。（Step Code 文档 · 权限与安全）"
+          ],
+          "policy_link": "https://www.stepfun.com/legal/privacy",
+          "last_verified": "2027-01-02"
+        },
+        "tob": {
+          "label": "开放平台 API Key（沿用 StepFun 开放平台隐私政策）",
+          "used_for_training": true,
+          "training_status": "inferred",
+          "training_note": "无独立隐私政策；API Key 登录沿用《StepFun 开放平台隐私政策》：协议未明示训练但授权改善/优化服务，匿名化数据可商业化利用且无退出机制（按现有口径 inferred/red）；Step Code 本地配置存 ~/.stepcode。",
+          "default_state": "默认开启（同意协议即授权改善/优化服务；开放平台隐私政策允许匿名化商业化利用）",
+          "opt_out": "未明示退出机制",
+          "opt_out_method": "开放平台协议未载明训练退出路径；Step Code 侧仅可关闭匿名使用统计",
+          "deidentified": false,
+          "data_retention": "未明确具体期限（开放平台隐私政策：为提供服务必要期间保留，注销后删除或匿名化）；本地数据存 ~/.stepcode",
+          "copyright": "输出内容知识产权归用户或权利人（开放平台用户协议5.2）",
+          "other_uses": "提供/诊断/改善/优化/升级平台服务；匿名化数据分析与商业化利用",
+          "risk_level": "red",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": true
+          },
+          "key_clauses": [
+            "您特此授权我们在为您提供服务期间或者为提供、诊断、改善、优化、升级本服务之目的使用、处理您使用本平台服务产生的相关数据。（阶跃开放平台用户协议6.5，2026-09-28 生效）",
+            "进行匿名化处理后，可能会使用已经匿名化处理的信息，进行数据分析并可能予以商业化的利用。（开放平台隐私政策第一条第10款(1)，2026-05-25 生效）",
+            "对于您使用本平台提供的相关生成式人工智能服务而输出的内容，在适用法律允许的范围内，输出的内容的知识产权及产生的其他财产权益（如有）归属于您或适用法律规定的权利人。（阶跃开放平台用户协议5.2）"
+          ],
+          "policy_link": "https://platform.stepfun.com/docs/zh/agreement/userprivacy",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "event": "Step Code v0.2.1 发布（官方 Release Notes）"
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Step Code v0.3.1 发布（官方 Release Notes）"
+        }
+      ],
+      "analysis_summary": "Step Code（阶跃星辰桌面/CLI 编程 Agent，2026-12 发布）：无独立隐私政策；Step Plan 账号沿用《阶跃AI隐私政策》（用户体验计划可关闭，默认开启训练），API Key 沿用《StepFun 开放平台隐私政策》（授权改善服务、无退出机制）。Step Code 自身仅提供匿名使用统计，不含提示词/代码/路径。",
+      "key_findings": [
+        "Step Plan：默认开启训练（可关用户体验计划）；API Key：inferred（授权改善服务，无退出机制）",
+        "本地 ~/.stepcode 保存配置/会话/凭证；服务端按阶跃AI/开放平台隐私政策（未明确具体期限）",
+        "新增占位条目：无独立政策，按登录方式继承 yuewen / stepfun-api 条款；monitor=false 避免重复抓取"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "monitor": false,
+      "sources": [
+        {
+          "id": "overview",
+          "role": "product_docs",
+          "url": "https://platform.stepfun.com/docs/zh/step-code/overview",
+          "monitored": false
+        },
+        {
+          "id": "permissions",
+          "role": "docs",
+          "url": "https://platform.stepfun.com/docs/zh/step-code/desktop/permissions",
+          "monitored": false
+        },
+        {
+          "id": "datapaths",
+          "role": "docs",
+          "url": "https://platform.stepfun.com/docs/zh/step-code/configuration/data-paths",
+          "monitored": false
+        }
+      ],
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/stepcode.html"
+    },
+    {
+      "id": "kiro",
+      "name": "Kiro（AWS）",
+      "company": "Amazon Web Services, Inc.",
+      "region": "美国",
+      "icon": "🔧",
+      "description": "Kiro（AWS）规格驱动编程智能体：被列入 Amazon Bedrock 驱动的生成式 AI 服务清单，可能适用滥用检测与跨区域推理；AWS 通用条款未对 Kiro 训练作单独承诺，无专属退出机制（待补专项文档）。",
+      "product_url": "https://kiro.dev",
+      "policy_url": "https://aws.amazon.com/service-terms/",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "tob": {
+          "label": "AWS 客户（企业与开发者）",
+          "used_for_training": false,
+          "training_status": "unknown",
+          "training_note": "通用条款未明示 Kiro 内容是否用于训练：仅承诺不使用 Your Content 与客户竞争、使用信息可用于改进服务（improve）；未检索到 Kiro 专属训练/退出条款（unknown/medium）。",
+          "default_state": "未明确（通用条款仅承诺不用于与客户竞争，使用信息可用于改进服务）",
+          "opt_out": "未明示退出机制",
+          "opt_out_method": "未检索到 Kiro 专属训练退出机制；部分 AWS AI 服务可通过 Organizations AI services opt-out policy 退出",
+          "deidentified": false,
+          "data_retention": "按适用服务技术文档；账户关闭后按文档删除 Your Content；无统一期限",
+          "copyright": "Your Content 归客户；输出按 AWS 条款",
+          "other_uses": "提供 Kiro 服务、Bedrock 生成式功能、滥用检测、跨区域推理",
+          "risk_level": "yellow",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": false
+          },
+          "key_clauses": [
+            "We will not use Individualized Usage Data or Your Content to compete with your products and services.（AWS Service Terms 1.19，Last Updated 2026-12-04）",
+            "We may use information about how you use and interact with the Services to improve those Services.（AWS Service Terms 1.20）",
+            "Certain Services may incorporate generative AI features, powered by Amazon Bedrock, that enable you to use prompts to generate output（AWS Service Terms 1.24）",
+            "Amazon Bedrock abuse detection mechanisms may apply to such Services.（AWS Service Terms 1.24.1）"
+          ],
+          "policy_link": "https://aws.amazon.com/service-terms/",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-12-04",
+          "event": "AWS Service Terms 更新（2026-12-04）"
+        },
+        {
+          "date": "2026-11-17",
+          "event": "AWS Privacy Notice 更新（2026-11-17）"
+        }
+      ],
+      "analysis_summary": "Kiro（AWS）规格驱动编程智能体：被列入 Amazon Bedrock 驱动的生成式 AI 服务清单，可能适用滥用检测与跨区域推理；AWS 通用条款未对 Kiro 训练作单独承诺，无专属退出机制（待补专项文档）。",
+      "key_findings": [
+        "未单独明示；通用条款仅承诺不用于与客户竞争、使用信息改进服务；中等置信度，需补 Kiro 专项文档。",
+        "按适用服务技术文档；无统一期限；条款仅明确账户关闭后按文档删除。",
+        "新增：现有清单无 Kiro。证据仅到 AWS 通用条款，建议列为“部分覆盖/待补 Kiro 专项文档”，避免把通用条款误读为 Kiro 专属训练承诺。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "toc_note": "AI IDE/编程智能体，面向企业与开发者，无消费端条款。",
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/kiro.html"
+    },
+    {
+      "id": "jetbrains-junie",
+      "name": "JetBrains Junie",
+      "company": "JetBrains s.r.o.",
+      "region": "全球",
+      "icon": "🧠",
+      "description": "JetBrains Junie 编程智能体（JetBrains AI）：AI 条款承诺不训练除非同意，但产品数据通知称详细代码相关数据可用于训练（个人非商业可能默认收集，商业须明确同意，保留 1 年）；AI 条款仍为 EAP 版本（2025-05-19）。",
+      "product_url": "https://www.jetbrains.com/junie/",
+      "policy_url": "https://www.jetbrains.com/legal/docs/terms/jetbrains-ai/",
+      "last_verified": "2027-01-02",
+      "versions": {
+        "toc": {
+          "label": "个人/组织（JetBrains AI 条款）",
+          "used_for_training": true,
+          "training_status": "default_on_opt_out",
+          "training_note": "AI 条款承诺不将 Inputs/Data/Outputs 用于训练 JetBrains AI，除非用户同意；但产品数据通知称详细代码相关数据（含发送给 LLM 的完整输入与响应）可用于产品改进和训练 AI 模型，商业用户须事先明确知情同意（组织需公司级许可），个人非商业可能默认收集，保留 1 年——两套官方文件存在口径张力。",
+          "default_state": "口径冲突：AI 条款承诺不训练除非同意；产品数据通知称详细代码数据可用于训练（个人非商业可能默认收集）",
+          "opt_out": "设置开关",
+          "opt_out_method": "在产品设置中关闭详细代码相关数据共享；商业用户须事先明确知情同意，组织需公司级许可",
+          "deidentified": true,
+          "data_retention": "详细代码相关数据保留 1 年；输入输出由 AI 服务提供商有限期存储；其他按 DPA/隐私声明；数据存 EEA",
+          "copyright": "用户保留输入权利；输出按条款",
+          "other_uses": "提供 AI 功能、产品改进、模型训练（须同意/特定许可）",
+          "risk_level": "yellow",
+          "criteria": {
+            "retention_clear_30": false,
+            "copyright_user": true
+          },
+          "key_clauses": [
+            "We undertake that We will not use Your Inputs, Data, and Outputs for training JetBrains AI unless You agree to it.（JetBrains AI EAP Terms of Service §5(c)，Effective 2025-05-19）",
+            "Detailed code-related data can be used for product improvement and training AI models. We do not collect Detailed code-related data from our commercial users unless explicit, informed consent has been obtained in advance.（Product Data Collection and Usage Notice §1(f)，Version 1.5，2026-06-01）",
+            "We apply a 1-year data retention period for this data.（Product Data Collection and Usage Notice §1(f)）"
+          ],
+          "policy_link": "https://www.jetbrains.com/legal/docs/terms/jetbrains-ai/",
+          "last_verified": "2027-01-02"
+        }
+      },
+      "timeline": [
+        {
+          "date": "2025-05-19",
+          "event": "JetBrains AI EAP Terms of Service v2.0 生效"
+        },
+        {
+          "date": "2026-06-01",
+          "event": "Product Data Collection Notice v1.5 更新"
+        }
+      ],
+      "analysis_summary": "JetBrains Junie 编程智能体（JetBrains AI）：AI 条款承诺不训练除非同意，但产品数据通知称详细代码相关数据可用于训练（个人非商业可能默认收集，商业须明确同意，保留 1 年）；AI 条款仍为 EAP 版本（2025-05-19）。",
+      "key_findings": [
+        "AI 条款：不训练除非同意；但产品数据通知允许详细代码相关数据用于训练（个人非商业可能默认收集）——两套文件口径存在张力，需核实是否同一数据流。",
+        "详细代码相关数据保留 1 年；输入输出由 AI 服务提供商有限期存储；其他按 DPA 与隐私声明。",
+        "新增：现有清单无 JetBrains。AI 条款仍是 EAP 版本，需确认 GA 正式条款；合并时标注“不训练承诺 vs 详细代码数据可用于训练”的冲突。"
+      ],
+      "recommendations": [
+        "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+        "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+      ],
+      "tob_note": "未设独立 ToB 块：个人/组织均适用 JetBrains AI 条款，企业另行签署 DPA/协议。",
+      "sources": [
+        {
+          "id": "data_notice",
+          "role": "policy",
+          "url": "https://www.jetbrains.com/legal/docs/terms/product_data_collection/",
+          "monitored": true
+        }
+      ],
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/jetbrains-junie.html"
     }
   ]
 }

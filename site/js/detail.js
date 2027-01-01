@@ -512,6 +512,9 @@
         var policyUrl = PT.safeUrl(data.policy_url);
         if (policyUrl) {
           link.href = policyUrl;
+          if (data.monitor === false) {
+            link.textContent = "查看沿用政策（无独立政策）";
+          }
         } else {
           link.style.display = "none";
           // .label 是 .value 的兄弟节点，不是后代；且取不到时不能让整页崩掉

@@ -1,0 +1,59 @@
+{
+  "id": "windsurf",
+  "name": "Windsurf（Cognition）",
+  "company": "Cognition AI, Inc.",
+  "region": "美国",
+  "icon": "🏄",
+  "description": "Windsurf（Cognition）：Platform Terms 允许将 Customer Data 用于模型训练与改进；付费档可 opt-out（Teams 仅管理员），opt-out 后对模型提供商启用 ZDR（安全/法律例外除外）；与 Devin 共用隐私政策与平台条款。",
+  "product_url": "https://windsurf.com",
+  "policy_url": "https://windsurf.com/terms-of-service-teams",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "toc": {
+      "label": "付费/团队版（Platform Terms）",
+      "used_for_training": true,
+      "training_status": "default_on_opt_out",
+      "training_note": "Platform Terms：Cognition 可将 Customer Data 用于模型训练及改进；付费档可 opt-out（Teams 仅管理员）；opt-out 后不用于训练并对模型提供商启用 ZDR（安全/法律例外除外）。",
+      "default_state": "默认开启（Cognition 可将 Customer Data 用于训练；付费档可 opt-out）",
+      "opt_out": "设置开关",
+      "opt_out_method": "付费 Service Tier 可在设置中 opt-out；Teams 仅管理员可操作；opt-out 后对模型提供商启用 ZDR",
+      "deidentified": false,
+      "data_retention": "按必要期限保留；opt-out 后模型提供商侧 ZDR，但安全/滥用/法律例外仍可保留",
+      "copyright": "客户保留 Customer Data 权利；输出按平台条款",
+      "other_uses": "提供/改进服务、模型训练、安全与 AUP 审查",
+      "risk_level": "red",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": false
+      },
+      "key_clauses": [
+        "Cognition may use Customer Data for model training purposes and to improve and enhance the Services.（Platform Terms §3.3.1）",
+        "If you subscribe to a paid Service Tier, you may opt out of this use (“Opt-Out”).（Platform Terms §3.3.1）",
+        "Following an Opt-Out election: (A) Customer Data will not be used for any other purpose, including training language models; and (B) Zero Data Retention will be enabled with our model providers.（Platform Terms §3.3.1）"
+      ],
+      "policy_link": "https://windsurf.com/terms-of-service-teams",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "timeline": [
+    {
+      "date": "2026-11-16",
+      "event": "Platform Terms of Service 更新（2026-11-16）"
+    },
+    {
+      "date": "2026-10-26",
+      "event": "Cognition Privacy Policy 更新（2026-10-26）"
+    }
+  ],
+  "analysis_summary": "Windsurf（Cognition）：Platform Terms 允许将 Customer Data 用于模型训练与改进；付费档可 opt-out（Teams 仅管理员），opt-out 后对模型提供商启用 ZDR（安全/法律例外除外）；与 Devin 共用隐私政策与平台条款。",
+  "key_findings": [
+    "默认可能用于训练；付费档可 opt-out（Teams 管理员操作）；Enterprise 另行约定。",
+    "按必要期限；opt-out 后模型提供商侧启用 ZDR，但安全审查/法律例外仍可保留；条款未给统一天数。",
+    "新增：现有清单无 Windsurf。Windsurf 与 Devin 同属 Cognition，共用隐私政策与平台条款，建议合并为同一监控源、分产品展示。"
+  ],
+  "recommendations": [
+    "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+    "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+  ],
+  "tob_note": "未设独立 ToB 块：付费/团队/Enterprise 均适用 Platform Terms；企业另行签署协议。"
+}

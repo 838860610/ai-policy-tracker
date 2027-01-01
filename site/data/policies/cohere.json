@@ -1,0 +1,58 @@
+{
+  "id": "cohere",
+  "name": "Cohere（Command / North）",
+  "company": "Cohere Inc.",
+  "region": "全球",
+  "icon": "🧭",
+  "description": "Cohere 企业大模型 API 与 North：使用条款（2022-09-07 旧版）授予宽泛、不可撤销许可并可向第三方分享 API/Finetuning Data；隐私政策称试用/研究输入输出可能用于研发（去标识化），企业可合同控制训练。",
+  "product_url": "https://cohere.com",
+  "policy_url": "https://cohere.com/terms-of-use",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "tob": {
+      "label": "企业/商业客户",
+      "used_for_training": true,
+      "training_status": "inferred",
+      "training_note": "使用条款（2022-09-07）授予宽泛、不可撤销、可再许可许可，可分享 API Data/Finetuning Data；隐私政策称试用/研究输入输出可能用于研发（去标识化），企业可通过协议/DPA 控制训练。",
+      "default_state": "默认开启（ToU 授权改进/基准测试；企业可另行约定）",
+      "opt_out": "合同约定",
+      "opt_out_method": "企业用户可通过商业协议与 DPA 控制训练；试用/研究用户输入输出可能用于研发（去标识化）",
+      "deidentified": true,
+      "data_retention": "ToU 未规定具体保留期限或删除义务；隐私政策另行说明",
+      "copyright": "Custom Model 不向第三方分享；Finetuning Data 可能分享给第三方",
+      "other_uses": "提供服务、改进/增强产品、基准测试、研发",
+      "risk_level": "yellow",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": false
+      },
+      "key_clauses": [
+        "COHERE WILL NOT SHARE A CUSTOM MODEL WITH ANY THIRD PARTY BUT MAY SHARE FINETUNING DATA USED TO FINETUNE OR TRAIN A CUSTOM MODEL WITH THIRD PARTIES.（Cohere Terms of Use §4.2，Last updated 2022-09-07）",
+        "For Enterprise Users: Enterprise Users can control how we train on their data and can request a DPA if personal information will be processed in the course of using Cohere Products.（Cohere Privacy Policy §2.3，Last Updated 2026-05-01）"
+      ],
+      "policy_link": "https://cohere.com/terms-of-use",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "timeline": [
+    {
+      "date": "2026-05-01",
+      "event": "Privacy Policy 更新（Last Updated 2026-05-01）"
+    },
+    {
+      "date": "2022-09-07",
+      "event": "Terms of Use 最后更新（页面仍为该版本）"
+    }
+  ],
+  "analysis_summary": "Cohere 企业大模型 API 与 North：使用条款（2022-09-07 旧版）授予宽泛、不可撤销许可并可向第三方分享 API/Finetuning Data；隐私政策称试用/研究输入输出可能用于研发（去标识化），企业可合同控制训练。",
+  "key_findings": [
+    "试用/研究用户：输入输出可能用于研发（去标识化）；企业用户：可合同控制训练并签 DPA；旧 ToU 文本授权宽泛（不可撤销、可再许可），与隐私政策/企业承诺存在落差。",
+    "ToU 未规定具体保留期限或删除义务；隐私政策另行说明；终止条款未要求删除数据。",
+    "新增：现有清单无 Cohere。提示使用条款为 2022 旧版，存在“文本授权宽泛 / 企业实践另行承诺”的落差，合并时应标注条款滞后风险。"
+  ],
+  "recommendations": [
+    "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+    "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+  ],
+  "toc_note": "企业/商业产品，无消费端条款。"
+}

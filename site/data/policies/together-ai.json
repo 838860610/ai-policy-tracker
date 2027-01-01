@@ -1,0 +1,55 @@
+{
+  "id": "together-ai",
+  "name": "Together AI",
+  "company": "Together Computer, Inc.",
+  "region": "美国",
+  "icon": "🤝",
+  "description": "Together AI 模型推理/微调平台：默认不训练，仅在明确 opt-in 并同意后训练；可撤回并请求删除；可在 Settings > Profile 关闭训练数据/prompt/response 留存；ZDR 按功能支持。",
+  "product_url": "https://www.together.ai",
+  "policy_url": "https://www.together.ai/privacy",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "tob": {
+      "label": "开发者/企业",
+      "used_for_training": false,
+      "training_status": "explicit_no",
+      "training_note": "隐私政策明确不将收集的数据用于训练模型，除非用户明确 opt-in 并同意；可撤回并请求删除；可在 Settings > Profile 关闭训练数据、prompts、模型响应留存；ZDR 适用于支持的功能（Passthrough 除外）。",
+      "default_state": "默认关闭（仅明确 opt-in 并同意后训练）",
+      "opt_out": "无需退出",
+      "opt_out_method": "默认不训练；可随时撤回同意并要求删除；可在 Settings > Profile 关闭训练数据/prompt/response 留存",
+      "deidentified": true,
+      "data_retention": "按收集目的必要期限保留；Usage Data 通常较短；支持 ZDR（按功能）",
+      "copyright": "用户保留输入权利；输出按条款",
+      "other_uses": "提供服务、安全合规、经同意的模型改进",
+      "risk_level": "yellow",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": true
+      },
+      "key_clauses": [
+        "We do not use any data collected from you to train our models without your explicit opt-in and consent.（Together AI Privacy Policy §1，Updated 2026-12-21）",
+        "You may revoke that consent at any time and request deletion of information we have collected.（Together AI Privacy Policy §1）",
+        "Together AI will implement Zero Data Retention where the feature is available and enabled in the Services, as further set forth in the documentation at https://docs.together.ai/（Together AI Terms of Service §3，Updated 2026-12-21）"
+      ],
+      "policy_link": "https://www.together.ai/terms-of-service",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "timeline": [
+    {
+      "date": "2026-12-21",
+      "event": "Terms of Service 与 Privacy Policy 更新（Updated 2026-12-21）"
+    }
+  ],
+  "analysis_summary": "Together AI 模型推理/微调平台：默认不训练，仅在明确 opt-in 并同意后训练；可撤回并请求删除；可在 Settings > Profile 关闭训练数据/prompt/response 留存；ZDR 按功能支持。",
+  "key_findings": [
+    "默认不训练（仅 explicit opt-in 后训练）；可撤回并请求删除。",
+    "按收集目的必要期限保留；Usage Data 通常较短；用户可在设置中关闭训练数据/prompt/response 留存。",
+    "新增：现有清单无 Together AI。其“默认不训练、需明确 opt-in”且可关闭留存的表述，是聚合平台中较强承诺。"
+  ],
+  "recommendations": [
+    "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+    "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+  ],
+  "toc_note": "纯开发者/API 平台，无消费端条款。"
+}

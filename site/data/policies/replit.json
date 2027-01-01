@@ -1,0 +1,62 @@
+{
+  "id": "replit",
+  "name": "Replit（Agent / App Builder）",
+  "company": "Replit, Inc.",
+  "region": "美国",
+  "icon": "🧩",
+  "description": "Replit 云端 IDE/编程智能体：隐私政策以合法利益用于产品开发、内部分析及改进机器学习技术（如代码生成），无独立训练退出开关、未承诺不训练；2026-12 收购 Cline，后者云服务关闭。",
+  "product_url": "https://replit.com",
+  "policy_url": "https://replit.com/terms",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "toc": {
+      "label": "统一条款（个人/团队）",
+      "used_for_training": true,
+      "training_status": "inferred",
+      "training_note": "隐私政策以合法利益将个人数据用于产品开发、内部分析及改进机器学习技术（如代码生成）；未提供独立训练退出开关，也未作“不用于训练”承诺；ToS 禁止抓取内容用于训练或提取数据。",
+      "default_state": "默认开启（隐私政策以合法利益用于产品开发、分析及改进机器学习技术）",
+      "opt_out": "未明示退出机制",
+      "opt_out_method": "未提供独立训练退出开关；可删除对话/项目或注销账户",
+      "deidentified": false,
+      "data_retention": "按提供产品、法律、安全、争议解决等必要期限；无统一天数",
+      "copyright": "用户保留代码/内容权利；输出按条款",
+      "other_uses": "提供/改进服务、产品分析、改进机器学习（如代码生成）",
+      "risk_level": "red",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": true
+      },
+      "key_clauses": [
+        "We have a legitimate interest in using your Personal Data for product development and internal analytics purposes, to improve the accuracy of our machine learning technologies such as code generation, and otherwise to improve the safety, security, and performance of our Services.（Replit Privacy Policy §6，Last updated 2026-10-21）",
+        "Scraping or otherwise obtaining content, whether for training or extracting data for machine learning models, reverse-engineering any part of the Service, or for any other purpose.（Replit Terms of Service §2，Last updated 2026-08-03）"
+      ],
+      "policy_link": "https://replit.com/terms",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "timeline": [
+    {
+      "date": "2026-08-03",
+      "event": "Terms of Service 更新（2026-08-03）"
+    },
+    {
+      "date": "2026-10-21",
+      "event": "Privacy Policy 更新（2026-10-21）"
+    },
+    {
+      "date": "2026-12-16",
+      "event": "Replit 宣布收购 Cline；Cline 关闭新注册与云任务"
+    }
+  ],
+  "analysis_summary": "Replit 云端 IDE/编程智能体：隐私政策以合法利益用于产品开发、内部分析及改进机器学习技术（如代码生成），无独立训练退出开关、未承诺不训练；2026-12 收购 Cline，后者云服务关闭。",
+  "key_findings": [
+    "未明确承诺不训练；隐私政策允许用于改进机器学习技术（如代码生成）；无独立退出开关。",
+    "按提供产品、法律、安全、争议解决等必要期限；未给统一天数。",
+    "新增：现有清单无 Replit。Cline 收购为 2026-12 行业变更点；若未来纳入 Cline，应标注其云服务已关闭、原隐私通知更新于 2025-09-24。"
+  ],
+  "recommendations": [
+    "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+    "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+  ],
+  "tob_note": "未设独立 ToB 块：个人/团队/企业统一适用 Terms of Service 与 Privacy Policy。"
+}

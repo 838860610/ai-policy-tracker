@@ -1,0 +1,82 @@
+{
+  "id": "github-copilot",
+  "name": "GitHub Copilot",
+  "company": "GitHub, Inc.（Microsoft）",
+  "region": "美国",
+  "icon": "🐙",
+  "description": "GitHub Copilot 双口径：2026-04-24 起个人 Free/Pro/Pro+/Max 的输入、输出、代码片段及上下文可能用于训练（可关闭）；Business/Enterprise 受 DPA 保护不训练；学生/教师免费 Pro 不受影响。",
+  "product_url": "https://github.com/features/copilot",
+  "policy_url": "https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "toc": {
+      "label": "个人订阅（Free/Pro/Pro+/Max）",
+      "used_for_training": true,
+      "training_status": "default_on_opt_out",
+      "training_note": "2026-04-24 起 Copilot Free/Pro/Pro+/Max 的输入、输出、代码片段及上下文可能用于训练和改进 AI 模型；可在 Copilot 设置关闭；学生/教师免费 Pro 不受影响。",
+      "default_state": "默认开启（2026-04-24 起个人档交互可能用于训练，可关闭）",
+      "opt_out": "设置开关",
+      "opt_out_method": "Copilot settings → 将“Allow GitHub to use my data for AI model training”设为 Disabled",
+      "deidentified": false,
+      "data_retention": "按 GitHub Privacy Statement 与 DPA；无统一训练数据保留天数",
+      "copyright": "用户保留代码/输入权利；输出按 GitHub 条款",
+      "other_uses": "提供/改进 Copilot、训练 AI 模型、安全合规",
+      "risk_level": "red",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": true
+      },
+      "key_clauses": [
+        "Starting on April 24, 2026, if you have a Copilot Free, Copilot Pro, Copilot Pro+, or Copilot Max plan, GitHub may use your interactions with GitHub features and services—including inputs, outputs, code snippets, and associated context—to train and improve AI models.（GitHub Docs）",
+        "GitHub does not use Copilot Business or Copilot Enterprise customer data to train AI models.（GitHub Docs）",
+        "You can opt-out from allowing your data to be used for training in your personal settings for GitHub Copilot.（GitHub Docs）"
+      ],
+      "policy_link": "https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies",
+      "last_verified": "2027-01-02"
+    },
+    "tob": {
+      "label": "Copilot Business/Enterprise",
+      "used_for_training": false,
+      "training_status": "explicit_no",
+      "training_note": "Copilot Business/Enterprise 客户数据受 GitHub DPA 保护，不用于训练 AI 模型（除非客户授权）；个人训练开关不显示。",
+      "default_state": "默认不训练（DPA 保护）",
+      "opt_out": "无需退出",
+      "opt_out_method": "默认即不训练；客户数据受 GitHub DPA 保护，除非客户授权",
+      "deidentified": true,
+      "data_retention": "按 GitHub DPA 与合同约定；页面不显示个人训练开关",
+      "copyright": "客户保留内容权利；输出按条款",
+      "other_uses": "提供企业服务、安全合规；不用于训练",
+      "risk_level": "yellow",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": false
+      },
+      "key_clauses": [
+        "GitHub does not use Copilot Business or Copilot Enterprise customer data to train AI models.（GitHub Docs · Model training and improvements）",
+        "Copilot Business and Copilot Enterprise customers' data is protected under GitHub's Data Protection Agreement, which prohibits such use without customer authorization.（GitHub Docs）"
+      ],
+      "policy_link": "https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "timeline": [
+    {
+      "date": "2026-04-24",
+      "event": "个人档 Copilot 交互默认可能用于训练（可退出）生效"
+    },
+    {
+      "date": "2026-04-27",
+      "event": "GitHub Privacy Statement 生效（Effective 2026-04-27）"
+    }
+  ],
+  "analysis_summary": "GitHub Copilot 双口径：2026-04-24 起个人 Free/Pro/Pro+/Max 的输入、输出、代码片段及上下文可能用于训练（可关闭）；Business/Enterprise 受 DPA 保护不训练；学生/教师免费 Pro 不受影响。",
+  "key_findings": [
+    "个人 Free/Pro/Pro+/Max：2026-04-24 起默认可能训练（opt-out）；Business/Enterprise：不训练；学生/教师免费 Pro：不受影响。",
+    "按 GitHub Privacy Statement 与 DPA；无统一训练数据保留天数。",
+    "新增：现有清单无 GitHub Copilot。关键变更是 2026-04-24 个人档默认纳入训练（可退出），与企业档相反；合并时须在 timeline 记录。"
+  ],
+  "recommendations": [
+    "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+    "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "openrouter",
+  "name": "OpenRouter",
+  "company": "OpenRouter, Inc.",
+  "region": "美国",
+  "icon": "🔀",
+  "description": "OpenRouter 多模型聚合路由：平台自身不将 Inputs/Outputs 用于训练，但模型提供商可能训练/改进；OpenRouter 在可能处代为 opt-out 并标注不训练模型；prompt logging 为 opt-in（开启即授权匿名化商业使用）；ZDR 按账户设置。",
+  "product_url": "https://openrouter.ai",
+  "policy_url": "https://openrouter.ai/privacy",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "tob": {
+      "label": "开发者/企业（组织账户）",
+      "used_for_training": true,
+      "training_status": "default_on_opt_out",
+      "training_note": "OpenRouter 自身不训练，但模型提供商可能训练/改进；平台在可能处代为 opt-out 并标注不训练模型；prompt logging 为 opt-in，开启即授权匿名化商业使用/出售 User Content；ZDR 按账户设置启用。",
+      "default_state": "默认开启（模型提供商可能训练；OpenRouter 自身不训练并尽量代为 opt-out）",
+      "opt_out": "设置开关",
+      "opt_out_method": "选择标注“不用于训练”的模型/提供商以降低训练风险；组织账户管理员可配置 ZDR、prompt logging、chat logging",
+      "deidentified": false,
+      "data_retention": "多模态输入仅保留路由所需；Files API 文件保留至删除或销户；广告标识最长 24 个月；一般按必要期限",
+      "copyright": "用户保留 Input 版权；Output 归属按所用模型 Model Terms",
+      "other_uses": "路由/转发推理、滥用检测、计费、广告测量（退出选项）",
+      "risk_level": "red",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": true
+      },
+      "key_clauses": [
+        "OpenRouter does not use your Inputs or Outputs for model training.（OpenRouter Privacy Policy，Last Updated 2026-12-02）",
+        "Some Models may store or train on your Inputs for improving their own large language models and may allow you to opt-out of model training, as described in their Model Terms.（OpenRouter Terms of Service §6，Last Updated 2026-08-31）",
+        "Where possible, OpenRouter has opted out of model training with the Models it uses.（OpenRouter Terms of Service §6）"
+      ],
+      "policy_link": "https://openrouter.ai/terms",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "timeline": [
+    {
+      "date": "2026-08-31",
+      "event": "Terms of Service 更新（Last Updated 2026-08-31）"
+    },
+    {
+      "date": "2026-12-02",
+      "event": "Privacy Policy 更新（Last Updated 2026-12-02）"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "四档 ZDR（Provisional/Safety Retention/Standard ZDR/Verified ZDR）生效（需以公告复核）"
+    }
+  ],
+  "analysis_summary": "OpenRouter 多模型聚合路由：平台自身不将 Inputs/Outputs 用于训练，但模型提供商可能训练/改进；OpenRouter 在可能处代为 opt-out 并标注不训练模型；prompt logging 为 opt-in（开启即授权匿名化商业使用）；ZDR 按账户设置。",
+  "key_findings": [
+    "平台自身不训练；模型提供商侧按各自 Model Terms（可能训练）；prompt logging 开启后授权匿名化商业使用/出售；DPA 客户按协议。",
+    "图片/音频/视频输入仅保留路由所需时长（安全/计费/法律除外）；Files API 文件保留至删除或销户；广告点击标识/转化记录最长 24 个月；一般个人数据按业务与法律必要期限。",
+    "新增：现有清单无 OpenRouter。2026-12 的 ZDR 分档（Provisional / Safety Retention / Standard ZDR / Verified ZDR）是新增合规点，建议为 ZDR 文档单设 source 监控。"
+  ],
+  "recommendations": [
+    "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+    "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+  ],
+  "toc_note": "开发者/企业 API 平台，无独立消费端条款（个人开发者按统一条款）。"
+}

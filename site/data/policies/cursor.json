@@ -1,0 +1,58 @@
+{
+  "id": "cursor",
+  "name": "Cursor",
+  "company": "Anysphere, Inc.",
+  "region": "美国",
+  "icon": "🖱️",
+  "description": "Cursor AI 代码编辑器/编程智能体：默认不训练，仅明确 opt-in 后可训练；安全审查标记内容与用户主动反馈为例外；禁止训练竞争模型、逆向/模型抽取与输入受 HIPAA/PCI/GLBA 保护的数据。",
+  "product_url": "https://cursor.com",
+  "policy_url": "https://cursor.com/privacy",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "toc": {
+      "label": "统一条款（个人/团队）",
+      "used_for_training": false,
+      "training_status": "explicit_no",
+      "training_note": "不使用 Content 训练自有或第三方模型，除非用户明确同意；例外：安全审查标记内容可用于改进检测与执法、用户主动反馈/报告；禁止用服务训练竞争模型、模型抽取、逆向、未完整披露基准测试；禁止输入 HIPAA/PCI/GLBA 等受保护数据。",
+      "default_state": "默认关闭（仅明确 opt-in 后可训练；安全审查/反馈例外）",
+      "opt_out": "无需退出",
+      "opt_out_method": "默认不训练；可在服务内管理 Inputs/Suggestions 训练偏好；如已 opt-in 可在设置关闭",
+      "deidentified": true,
+      "data_retention": "按运营/法律/安全必要期限保留；保留受设置影响；部分临时交互短期保存",
+      "copyright": "用户保留 Inputs 权利；Suggestions 可能与其他用户相似，商用需自行评估",
+      "other_uses": "提供服务、安全审查、反馈处理、合规",
+      "risk_level": "yellow",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": true
+      },
+      "key_clauses": [
+        "ANYSPHERE WILL NOT USE CONTENT TO TRAIN, OR ALLOW ANY THIRD PARTY TO TRAIN, ANY AI MODELS, UNLESS YOU’VE EXPLICITLY AGREED TO THE USE OF CONTENT FOR TRAINING.（Cursor Terms of Service §1.3，Last updated 2026-09-03）",
+        "We do not use Inputs or Suggestions to train our models, or permit third parties to use them for training, unless: (1) they are flagged for security review (in which case we may analyze them to improve our ability to detect and enforce our Terms of Service), (2) you explicitly report them to us (for example, as Feedback), or (3) you’ve explicitly agreed to their use for such training purposes.（Cursor Privacy Policy §2，Last updated 2026-11-06）"
+      ],
+      "policy_link": "https://cursor.com/terms-of-service",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "timeline": [
+    {
+      "date": "2026-09-03",
+      "event": "Terms of Service 更新（2026-09-03）"
+    },
+    {
+      "date": "2026-11-06",
+      "event": "Privacy Policy 更新（2026-11-06）"
+    }
+  ],
+  "analysis_summary": "Cursor AI 代码编辑器/编程智能体：默认不训练，仅明确 opt-in 后可训练；安全审查标记内容与用户主动反馈为例外；禁止训练竞争模型、逆向/模型抽取与输入受 HIPAA/PCI/GLBA 保护的数据。",
+  "key_findings": [
+    "默认不训练；仅 explicit opt-in 可训练；安全审查标记内容、反馈例外可用。",
+    "按运营、法律、安全必要期限保留；保留期受设置影响；部分临时交互可不显示于历史并短期保存。",
+    "新增：现有清单无 Cursor，是当前主要编程智能体缺口之一。"
+  ],
+  "recommendations": [
+    "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+    "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+  ],
+  "tob_note": "未设独立 ToB 块：个人/团队/企业统一适用 Terms of Service；企业 DPA 另行签署。"
+}

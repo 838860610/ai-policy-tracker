@@ -1,0 +1,61 @@
+{
+  "id": "amazon-bedrock",
+  "name": "Amazon Bedrock / Nova / Ergo（AWS）",
+  "company": "Amazon Web Services, Inc.",
+  "region": "美国",
+  "icon": "☁️",
+  "description": "Amazon Bedrock（含 Nova/Ergo）：AWS 通用条款承诺不使用 Your Content 与客户竞争，但未对 Bedrock 训练作单独承诺；使用信息可用于改进服务；适用 Responsible AI Policy、滥用检测与跨区域推理。",
+  "product_url": "https://aws.amazon.com/bedrock/",
+  "policy_url": "https://aws.amazon.com/service-terms/",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "tob": {
+      "label": "AWS 客户（企业与开发者）",
+      "used_for_training": false,
+      "training_status": "unknown",
+      "training_note": "AWS 通用条款承诺不使用 Your Content 与客户竞争，但未对 Bedrock 训练作单独承诺；使用/交互信息可用于改进服务；Kiro 等被列入 Bedrock 驱动服务，可能适用滥用检测与跨区域推理。",
+      "default_state": "未明确（通用条款仅承诺不用于与客户竞争，使用信息可用于改进服务）",
+      "opt_out": "未明示退出机制",
+      "opt_out_method": "通用条款未给 Bedrock 专属训练退出开关；部分服务（如 CloudWatch ML）可通过 AWS Organizations AI services opt-out policy 退出",
+      "deidentified": false,
+      "data_retention": "账户关闭后按服务技术文档删除 Your Content；无统一保留天数",
+      "copyright": "Your Content 归客户；输出可能跨客户不唯一（部分服务）",
+      "other_uses": "提供服务、防滥用检测、跨区域推理、安全合规",
+      "risk_level": "yellow",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": false
+      },
+      "key_clauses": [
+        "We will not use Individualized Usage Data or Your Content to compete with your products and services.（AWS Service Terms 1.19，Last Updated 2026-12-04）",
+        "We may use information about how you use and interact with the Services to improve those Services.（AWS Service Terms 1.20）",
+        "Certain Services may incorporate generative AI features, powered by Amazon Bedrock, that enable you to use prompts to generate output（AWS Service Terms 1.24）",
+        "Amazon Bedrock abuse detection mechanisms may apply to such Services.（AWS Service Terms 1.24.1）",
+        "such services may use cross-region inference, using the optimal AWS Region to process your Content when running model inference.（AWS Service Terms 1.24.2）"
+      ],
+      "policy_link": "https://aws.amazon.com/service-terms/",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "timeline": [
+    {
+      "date": "2026-12-04",
+      "event": "AWS Service Terms 更新（Last Updated 2026-12-04）"
+    },
+    {
+      "date": "2026-11-17",
+      "event": "AWS Privacy Notice 更新（Last Updated 2026-11-17）"
+    }
+  ],
+  "analysis_summary": "Amazon Bedrock（含 Nova/Ergo）：AWS 通用条款承诺不使用 Your Content 与客户竞争，但未对 Bedrock 训练作单独承诺；使用信息可用于改进服务；适用 Responsible AI Policy、滥用检测与跨区域推理。",
+  "key_findings": [
+    "通用条款未对 Bedrock 作单独的“不训练”承诺；仅承诺不用于与客户竞争、使用信息改进服务；具体训练/留存规则需结合 Bedrock 服务文档与 DPA。",
+    "账户关闭后按适用服务技术文档删除 Your Content；条款未给统一保留天数；Bedrock 请求/日志留存需查服务文档。",
+    "新增：现有清单无 AWS/Amazon 模型平台。Ergo 为 2026-12-01 开源权重模型；建议 Bedrock（平台）与 Nova/Ergo（模型）在描述中区分，监控页需为超长条款配置 content_selector。"
+  ],
+  "recommendations": [
+    "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
+    "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+  ],
+  "toc_note": "纯云/开发者平台，无消费端条款。"
+}
