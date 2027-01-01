@@ -106,7 +106,7 @@
 - `content_selector`：CSS 选择器，正文不在 `<main>`/`<article>` 内时指定；命中多个时自动取文本最长的
 - `wait_for_selector`：browser 抓取时等该节点出现视为已渲染
 - `min_body_chars`：该目标正文下限（默认 500）
-- `monitor_scope`：`ci`（默认）/ `local`（仅本地跑，见下；**当前无在用 local 目标**，仅作备用机制）
+- `monitor_scope`：`ci`（默认）/ `local`（仅本地跑，见下；**当前在用 1 个 local 目标：`codewave:main`**（网易 CodeWave 隐私政策页在 GitHub runner 上 TLS/连接层被拒，见下））
 
 默认使用 `requests`；**仅配置为 `browser` 的目标**才启用 Playwright，不会在请求失败时
 自动兜底。提取、去噪与渲染策略只能降低漏抓 / 误报概率，**不承诺零漏报**。
@@ -121,13 +121,13 @@
 
 有些站点 GitHub runner **连接层根本连不上**（`describe_shell()` 显示"实际拿到：空文档"），
 且找不到静态可读的等价入口时，可标记 `monitor_scope: "local"`，由本地跑、以本地结果为准。
-**当前无在用 local 目标**：原 `trae:main` 曾因入口 `www.trae.cn/privacy-policy` 对美国 runner
+**当前在用 local 目标：`codewave:main`**：GitHub runner 访问 `https://codewave.163.com/policy` 在 requests 与 Playwright 下均报 `SSLError` / 连接重置（连接层失败，非 JS 挑战），本地浏览器可渲染出 3.8 万字正文，故标 `monitor_scope: "local"` 并保留 `fetch_method: "browser"`。原 `trae:main` 曾因入口 `www.trae.cn/privacy-policy` 对美国 runner
 返回 403 而标 local，2026-12-02 换源到 `docs.trae.cn/ide_privacy-policy` 后已取消 local 回归 CI；
 那段 403 来自字节自有 CDN（无 `cf-ray`、非 Cloudflare 挑战页）。local 机制作为备用保留。
 
 ```bash
 ./scripts/local_monitor.sh                    # 跑全部 local 目标，自动 commit 不 push
-./scripts/local_monitor.sh --only <pid>:<key> # 只跑一个（如将来出现 local 目标）
+./scripts/local_monitor.sh --only codewave:main     # 只跑一个
 git push origin main                          # 想让首页更新再手动推（触发 CI 与线上部署）
 ```
 

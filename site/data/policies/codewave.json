@@ -51,5 +51,10 @@
     "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
   ],
   "toc_note": "企业应用 AI 辅助编程平台，仅企业客户及授权员工使用，无消费端条款。",
-  "fetch_method": "browser"
+  "fetch_method": "browser",
+  "targets": {
+    "main": {
+      "monitor_scope": "local"
+    }
+  }
 }

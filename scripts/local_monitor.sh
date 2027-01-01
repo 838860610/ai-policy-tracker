@@ -1,13 +1,14 @@
 #!/usr/bin/env bash
 # 本地专属监控：只跑 monitor_scope=local 的目标，并自动提交结果（不 push）。
 #
-# 用途：GitHub runner 连不上的站点（目前是 trae —— Cloudflare 拒绝数据中心 IP，
+# 用途：GitHub runner 连不上的站点（目前是 codewave:main —— runner 访问该站 TLS/连接层被拒；
+# 历史上还有 trae —— Cloudflare 拒绝数据中心 IP，
 # describe_shell() 显示"实际拿到：空文档"），改由本地跑，以本地结果为准。
 # 见 site/docs/update-monitoring.md 的"本地专属监控"一节。
 #
 # 用法：
 #   ./scripts/local_monitor.sh              # 跑全部本地专属目标
-#   ./scripts/local_monitor.sh --only trae:main --timeout 60   # 只跑一个目标
+#   ./scripts/local_monitor.sh --only codewave:main --timeout 60  # 只跑一个目标
 #
 # 只提交监控产物（状态/队列/快照），不会捎带上工作区里其他未提交改动；
 # push 留给你手动确认——push 到 main 会触发 CI 与线上部署。

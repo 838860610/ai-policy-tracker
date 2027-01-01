@@ -1,23 +1,23 @@
 {
   "meta": {
     "last_run": "2027-01-02T02:23:55.677289+08:00",
-    "last_local_run": "2026-11-28T20:08:19.181801+08:00",
+    "last_local_run": "2027-01-02T02:34:10.862298+08:00",
     "hash_scheme": "text-v6-bs4",
-    "scope": "ci",
-    "local_only_targets": 0,
+    "scope": "local",
+    "local_only_targets": 1,
     "local_targets_skipped": 0,
     "total_products": 75,
     "total_targets": 108,
     "changed": 3,
     "failed": 1,
     "failed_targets": 1,
-    "suspicious": 3,
+    "suspicious": 2,
     "skipped": 1,
-    "health_issues": 4,
+    "health_issues": 3,
     "health_blocked": 1,
     "health_degraded": 0,
-    "health_no_baseline": 3,
-    "partial_run": false
+    "health_no_baseline": 2,
+    "partial_run": true
   },
   "products": {
     "tencent-yuanbao": {
@@ -2309,26 +2309,28 @@
     },
     "codewave": {
       "name": "网易 CodeWave（SDD）",
-      "status": "suspicious",
-      "health": "no_baseline",
-      "health_issues": 1,
+      "status": "ok",
+      "health": "ok",
+      "health_issues": 0,
       "url": "https://codewave.163.com/policy",
-      "message": "正文疑似空壳（主监控页），未记录基线，需人工确认抓取目标（1 个目标抓取降级，已保留上次有效快照）",
-      "last_checked": "2027-01-02T02:23:48.659501+08:00",
+      "message": "内容未变化",
+      "last_checked": "2027-01-02T02:34:10.812991+08:00",
       "targets": {
         "main": {
           "url": "https://codewave.163.com/policy",
           "hash_scheme": "text-v6-bs4",
-          "last_checked": "2027-01-02T02:23:48.658914+08:00",
+          "last_checked": "2027-01-02T02:34:10.812965+08:00",
           "last_changed_date": null,
-          "last_good_at": null,
-          "health": "no_baseline",
-          "monitor_scope": "ci",
-          "current_hash": null,
-          "status": "suspicious",
-          "health_reason": "empty_body",
-          "message": "抓取正文过短（0 字符 < 500），疑似 JS 渲染或反爬，无可验证基线；实际拿到：空文档",
-          "fetch_method": "browser"
+          "last_good_at": "2027-01-02T02:34:10.762974+08:00",
+          "health": "initialized",
+          "monitor_scope": "local",
+          "current_hash": "e50619ee71641a41d228942c6736ea0a44fb5d293ce2c6601c41fe634eea4b8b",
+          "status": "ok",
+          "health_reason": "first_baseline",
+          "message": "首次检查，已记录基线（下一轮开始比较）",
+          "fetch_method": "browser",
+          "content_etag": null,
+          "content_last_modified": null
         }
       }
     },

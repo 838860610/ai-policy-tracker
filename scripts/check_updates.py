@@ -551,7 +551,7 @@ def safe_fetch_url(url, resolve_dns=True, fail_open=True):
     return True
 
 
-def fetch_url(url, etag=None, last_modified=None, timeout=30):
+def fetch_url(url, etag=None, last_modified=None, timeout=30, user_agent=None):
     """带条件请求的抓取。返回 (response, was_304)。
 
     超时拆成 (连接, 读取)：连接超时单独收紧到 CONNECT_TIMEOUT_CAP。
@@ -559,7 +559,8 @@ def fetch_url(url, etag=None, last_modified=None, timeout=30):
     地址依次连接，若沿用整体 timeout，单个目标可能耗掉数分钟——3 个 Gemini
     目标就能吃掉一轮监控的大部分时间预算。连接快速失败后由重试逻辑统一判定。
     """
-    headers = {"User-Agent": USER_AGENT}
+    ua = user_agent or USER_AGENT
+    headers = {"User-Agent": ua}
     if etag:
         headers["If-None-Match"] = etag
     if last_modified:
@@ -569,7 +570,7 @@ def fetch_url(url, etag=None, last_modified=None, timeout=30):
     for _ in range(6):
         if not safe_fetch_url(current_url):
             raise requests.exceptions.InvalidURL("仅允许解析到公网地址的 HTTPS URL")
-        request_headers = headers if current_url == url else {"User-Agent": USER_AGENT}
+        request_headers = headers if current_url == url else {"User-Agent": ua}
         resp = requests.get(current_url, timeout=(connect_timeout, timeout),
                             headers=request_headers, allow_redirects=False, stream=True)
         if resp.status_code in (301, 302, 303, 307, 308):
@@ -637,7 +638,7 @@ def response_text(resp):
     return text
 
 
-def fetch_with_retry(url, etag, last_modified, timeout, budget=RETRY_BUDGET_SECONDS):
+def fetch_with_retry(url, etag, last_modified, timeout, budget=RETRY_BUDGET_SECONDS, user_agent=None):
     """网络类错误（超时/连接失败）按线性退避重试（间隔 = RETRY_BACKOFF × 尝试序号）；
 HTTP 4xx/5xx 不重试直接抛出。
 
@@ -651,7 +652,9 @@ HTTP 4xx/5xx 不重试直接抛出。
     started = time.monotonic()
     for attempt in range(RETRY_TIMES + 1):
         try:
-            return fetch_url(url, etag, last_modified, timeout)
+            if user_agent is None:
+                return fetch_url(url, etag, last_modified, timeout)
+            return fetch_url(url, etag, last_modified, timeout, user_agent=user_agent)
         except (requests.exceptions.Timeout, requests.exceptions.ConnectionError) as e:
             last_exc = e
             if attempt >= RETRY_TIMES:
@@ -740,7 +743,7 @@ def pick_longest_render(renders):
     return best_html, best_len
 
 
-def fetch_browser(url, timeout=30, wait_selector=None, content_selector=None):
+def fetch_browser(url, timeout=30, wait_selector=None, content_selector=None, user_agent=None):
     """无头浏览器抓取，用于 Cloudflare 等反爬挑战页。
 
     仅当目标 fetch_method=browser 时调用，依赖可选 playwright（不在主依赖中）。
@@ -772,7 +775,7 @@ def fetch_browser(url, timeout=30, wait_selector=None, content_selector=None):
             headless=True,
             args=["--disable-blink-features=AutomationControlled"],
         )
-        ctx = browser.new_context(user_agent=USER_AGENT, locale="zh-CN")
+        ctx = browser.new_context(user_agent=user_agent or USER_AGENT, locale="zh-CN")
         if cf_token:
             ctx.add_cookies([{
                 "name": "cf_clearance",
@@ -833,7 +836,7 @@ def fetch_browser(url, timeout=30, wait_selector=None, content_selector=None):
         return best_html, False
 
 
-FETCH_CONFIG_FIELDS = ("fetch_method", "content_selector", "wait_for_selector", "min_body_chars")
+FETCH_CONFIG_FIELDS = ("fetch_method", "content_selector", "wait_for_selector", "min_body_chars", "user_agent")
 SUPPORTED_FETCH_METHODS = ("requests", "browser")
 
 # 监控范围：默认 ci（CI 与本地都跑）；local 表示只能在指定环境本地跑——
@@ -876,6 +879,7 @@ def resolve_fetch_config(policy, target_source=None):
         "content_selector": str(pick("content_selector", "") or "").strip() or None,
         "wait_for_selector": str(pick("wait_for_selector", "") or "").strip() or None,
         "monitor_scope": scope,
+        "user_agent": str(pick("user_agent", USER_AGENT) or USER_AGENT),
     }
 
 
@@ -899,6 +903,7 @@ def collect_target_specs(policy):
             "content_selector": config["content_selector"],
             "wait_for_selector": config["wait_for_selector"],
             "monitor_scope": config["monitor_scope"],
+            "user_agent": config["user_agent"],
         })
         seen.add(url)
 
@@ -1005,6 +1010,8 @@ def check_target(pid, name, key, url, prev_target, timeout, method="requests", c
     content_selector = config.get("content_selector")
     wait_for_selector = config.get("wait_for_selector")
     monitor_scope = config.get("monitor_scope") or DEFAULT_MONITOR_SCOPE
+    custom_ua = config.get("user_agent")
+    user_agent = custom_ua or USER_AGENT
     label = TARGET_LABELS.get(key, key)
     prev_hash = prev_target.get("current_hash") if prev_target.get("hash_scheme") == HASH_SCHEME else None
     baseline = load_baseline_text(pid, key)
@@ -1040,7 +1047,8 @@ def check_target(pid, name, key, url, prev_target, timeout, method="requests", c
     if method == "browser":
         try:
             raw_html, was_304 = fetch_browser(url, timeout, wait_selector=wait_for_selector,
-                                             content_selector=content_selector)
+                                             content_selector=content_selector,
+                                             user_agent=user_agent)
             print(f"  [浏览器] {name} ({pid}·{label}): 已用无头浏览器抓取")
         except Exception as e:
             print(f"  [失败] {name} ({pid}·{label}): 浏览器抓取失败 - {e}")
@@ -1053,7 +1061,11 @@ def check_target(pid, name, key, url, prev_target, timeout, method="requests", c
         now = now_iso()
 
         if method != "browser":
-            resp, was_304 = fetch_with_retry(url, etag, last_modified, timeout)
+            if custom_ua is None:
+                resp, was_304 = fetch_with_retry(url, etag, last_modified, timeout)
+            else:
+                resp, was_304 = fetch_with_retry(url, etag, last_modified, timeout,
+                                                 user_agent=user_agent)
 
             if was_304:
                 if not baseline_ready or not scheme_matches or not url_matches:

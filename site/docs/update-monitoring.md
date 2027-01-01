@@ -448,7 +448,7 @@ sudo systemctl enable --now ai-policy-check.timer
 
 有些站点在 GitHub runner 上**根本连不上**——不是反爬挑战，是连接层就失败（`describe_shell()` 显示"实际拿到：空文档"，Chromium 没拿到任何响应 HTML）。这类目标用 `targets.<key>.monitor_scope: "local"` 标记，表示**只能在本地跑，以本地结果为准**。
 
-**当前仓库没有任何在用 local 目标**（`local_only_targets=0`，47 款产品的 71 个目标全部在 CI 监控）。曾经 `trae` 的个人版入口 `www.trae.cn/privacy-policy` 对美国 runner 返回 403，被标为 local；实测那是字节自有 CDN 拒绝数据中心 IP（响应无 `cf-ray`，并非 Cloudflare 挑战页），且该 URL 会 302 重定向至 `docs.trae.cn/ide_privacy-policy`——后者在 runner 上 `requests` 即可抓到完整正文。2026-12-02 已换源并取消 local 标记，回归 CI。**这是备用机制**：若将来遇到连接层失败，先排查能否换到静态可读的等价入口，再考虑 local。
+**当前仓库在用 1 个 local 目标**：`codewave:main`（`local_only_targets=1`，75 款产品共 108 个目标，其中 107 个在 CI 监控，1 个由本地监控负责）。网易 CodeWave 隐私政策页在 GitHub runner 上 requests 与 Playwright 均报 `SSLError` / 连接重置（连接层失败），本地 Playwright 可渲染完整正文，因此标 `monitor_scope: "local"` 并保留 `fetch_method: "browser"`。曾经 `trae` 的个人版入口 `www.trae.cn/privacy-policy` 对美国 runner 返回 403，被标为 local；实测那是字节自有 CDN 拒绝数据中心 IP（响应无 `cf-ray`，并非 Cloudflare 挑战页），且该 URL 会 302 重定向至 `docs.trae.cn/ide_privacy-policy`——后者在 runner 上 `requests` 即可抓到完整正文。2026-12-02 已换源并取消 local 标记，回归 CI。**这是备用机制**：若将来遇到连接层失败，先排查能否换到静态可读的等价入口，再考虑 local。
 
 配置示例（仅示意，当前无在用目标）：
 

@@ -1958,6 +1958,16 @@ class TestFetchHealth(unittest.TestCase):
         specs = {spec["key"]: spec for spec in CHECK_UPDATES.collect_target_specs(bad)}
         self.assertEqual(specs["main"]["monitor_scope"], "ci")
 
+    def test_user_agent_override_is_target_scoped(self):
+        """反爬站点需为目标单独指定浏览器 UA，不能改变其他目标的默认 UA。"""
+        ua = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0.0.0 Safari/537.36"
+        policy = {"policy_url": "https://example.com/main",
+                  "versions": {"toc": {"policy_link": "https://example.com/toc"}},
+                  "targets": {"main": {"fetch_method": "browser", "user_agent": ua}}}
+        specs = {spec["key"]: spec for spec in CHECK_UPDATES.collect_target_specs(policy)}
+        self.assertEqual(specs["main"]["user_agent"], ua)
+        self.assertEqual(specs["toc"]["user_agent"], CHECK_UPDATES.USER_AGENT)
+
     def test_ci_scope_skips_local_targets_and_carries_last_result(self):
         """CI 连不上的目标（trae）由本地跑：CI 必须跳过它，且**沿用上次结果**——
         若写成 skipped，监控覆盖率会在状态文件里凭空缩水，快照也会被当孤儿删掉。"""
