@@ -3,195 +3,16 @@
   <id>https://838860610.github.io/ai-policy-tracker/</id>
   <title>AI 用户政策追踪器 · 政策变更动态</title>
   <subtitle>47 款 AI 产品隐私政策 / 训练条款的变更与核实记录</subtitle>
-  <updated>2027-01-02T02:34:10.813051+08:00</updated>
+  <updated>2027-01-05T00:00:00+08:00</updated>
   <link rel="self" href="https://838860610.github.io/ai-policy-tracker/feed.xml"/>
   <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/"/>
   <generator>ai-policy-tracker gen_feed.py</generator>
   <entry>
-    <id>https://838860610.github.io/ai-policy-tracker/pending/tencent-yuanbao%3Atoc/2027-01-02T02%3A23%3A55.667768%2B08%3A00</id>
-    <title>待核实：腾讯元宝（个人版条款）检测到政策页面变化</title>
-    <updated>2027-01-02T02:34:10.813051+08:00</updated>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/tencent-yuanbao/2027-01-05/8</id>
+    <title>腾讯元宝：2026-12-29版《元宝用户服务协议》生效（发布时标注「已发布待生效」）：新增第8章“服务费用”（8.1 腾讯保留收…</title>
+    <updated>2027-01-05T00:00:00+08:00</updated>
     <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/tencent-yuanbao.html"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;腾讯元宝&lt;/strong&gt;（个人版条款）的监控目标检测到正文变化，尚未人工核实。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://privacy.qq.com/document/preview/eb9be56572ab4886b6ca124e72abf413&quot;&gt;https://privacy.qq.com/document/preview/eb9be56572ab4886b6ca124e72abf413&lt;/a&gt;&lt;/p&gt;&lt;pre&gt;--- 上一版快照（tencent-yuanbao:toc）
-+++ 当前快照
-@@ -10,24 +10,25 @@
- 8. 未成年人保护
- 9. 其他
- 10. 联系我们
--更新日期：2026-12-17
--生效日期：2026-12-17
-+更新日期：2026-12-31
-+生效日期：2026-12-31
- 下载
- 概要
- 我们充分理解个人信息对您来说至关重要，我们承诺将严格遵守法律法规，遵循隐私保护原则，竭尽全力保护您的个人信息安全，为您提供安全、可靠的服务。
--元宝（以下简称“本服务”）是由深圳市腾讯计算机系统有限公司（以下简称“我们”）提供的，依托于腾讯混元大模型等大语言模型（具体算法及模型信息详见《
--元宝算法及模型备案信息说明
--》）
--，
--基于跨知识领域和自然语言理解能力、通过产品化的功能和界面，理解用户输入的文字、语音、文件、图片、按键操作等指令并执行任务的大语言模型平台产品（以下简称“本服务”）。
-+元宝是由深圳市腾讯计算机系统有限公司（以下简称“我们”）提供的，依托于腾讯混元大模型等大语言模型（具体算法及模型信息详见
-+《元宝算法及模型备案信息说明》
-+） ，基于跨知识领域和自然语言理解能力、通过产品化的功能和界面，理解用户输入的文字、语音、文件、图片、按键操作等指令并执行任务的大语言模型平台产品。
-+我们提供的服务形态包括但不限于：元宝 App、元宝 PC 端、元宝网站、元宝小程序、元宝浏览器插件、小元 App 等客户端关联版本，以及随技术发展可能出现的其他创新形态。如无特别说明，元宝的各关联版本均使用统一的元宝账号服务。您可以使用元宝账号便捷地登录、使用元宝各关联版本，以使用对应的服务或功能。为了保证在元宝各关联版本中服务的一致性与连续性，我们可能会在关联版本同步您的账号信息，包括：昵称、头像等；同步您的个性化内容配置状态、以及其他保证服务一致性与连续性的必要信息，具体以各版本实际支持的功能为准。
- 我们的注册地为深圳市南山区粤海街道麻岭社区科技中一路腾讯大厦35层。如果您对本隐私政策或相关问题有任何疑问或顾虑，请通过本隐私政策“10. 联系我们”中所提供的联系方式与我们联系。
- 您可以通过阅读本隐私政策详细了解我们对个人信息的收集和处理方式，以便您更好地了解我们的服务并作出适当的选择。同时，
- 我们对可能收集的您的敏感信息及相关重点内容，已采用粗体特别提示，希望您在阅读时特别关注
- 。在您使用元宝过程中，为便利您的使用体验，我们会在必要的前提下申请调用系统权限以收集和使用您的个人信息。特别地，即使经过授权获得了这些权限，我们也不会在相关功能或服务不需要时收集您的信息，具体请见《
- 元宝应用权限清单
- 》。
-+向境外提供您的任何个人信息。
- 需要特别说明的是，我们会根据最小必要原则，仅在您使用特定功能时，为实现向您提供服务的目的，处理您的相关个人信息。
--除非有特别声明或单独制定隐私政策条款，本政策适用于元宝以App、PC端、网站、小程序、浏览器插件以及随着技术发展可能出现的创新形态向您提供的各项功能和服务。请您注意，不同的版本提供的功能或服务可能会有略有差异，具体请以实际提供为准，如部分版本无相关功能的，则不涉及对应个人信息的收集、处理。
-+除非有特别声明或单独制定隐私政策条款，本政策适用于元宝以App、PC端、网站、小程序、浏览器插件以及随着技术发展可能出现的各种创新服务形态。请您注意，不同的版本提供的功能或服务可能会有略有差异，具体请以实际提供为准，如部分版本无相关功能的，则不涉及对应个人信息的收集、处理。如我们的某一特定版本服务单独设置了隐私政策的，单独的隐私政策优先于本隐私政策适用。
-+除本隐私政策外，在特定场景下，我们还会通过及时告知（含弹窗、页面提示等）、功能更新说明等方式，向你说明对应的信息收集目的、范围及使用方式，这些即时告知及功能更新说明等构成本隐私政策的一部分，并与本隐私政策具有同等效力。
- 您可以通过阅读以下概要来了解我们的隐私政策：
- 1. 个人信息的收集和使用
- 2. 如何使用cookie和同类技术
-@@ -461,24 +462,25 @@
- 我们将尽快审核所涉问题，并在15日或法律法规规定的期限内予以反馈。
- 深圳市腾讯计算机系统有限公司
- 元宝隐私政策
--更新日期：2026-12-17
--生效日期：2026-12-17
-+更新日期：2026-12-31
-+生效日期：2026-12-31
- 下载
- 概要
- 我们充分理解个人信息对您来说至关重要，我们承诺将严格遵守法律法规，遵循隐私保护原则，竭尽全力保护您的个人信息安全，为您提供安全、可靠的服务。
--元宝（以下简称“本服务”）是由深圳市腾讯计算机系统有限公司（以下简称“我们”）提供的，依托于腾讯混元大模型等大语言模型（具体算法及模型信息详见《
--元宝算法及模型备案信息说明
--》）
--，
--基于跨知识领域和自然语言理解能力、通过产品化的功能和界面，理解用户输入的文字、语音、文件、图片、按键操作等指令并执行任务的大语言模型平台产品（以下简称“本服务”）。
-+元宝是由深圳市腾讯计算机系统有限公司（以下简称“我们”）提供的，依托于腾讯混元大模型等大语言模型（具体算法及模型信息详见
-+《元宝算法及模型备案信息说明》
-+） ，基于跨知识领域和自然语言理解能力、通过产品化的功能和界面，理解用户输入的文字、语音、文件、图片、按键操作等指令并执行任务的大语言模型平台产品。
-+我们提供的服务形态包括但不限于：元宝 App、元宝 PC 端、元宝网站、元宝小程序、元宝浏览器插件、小元 App 等客户端关联版本，以及随技术发展可能出现的其他创新形态。如无特别说明，元宝的各关联版本均使用统一的元宝账号服务。您可以使用元宝账号便捷地登录、使用元宝各关联版本，以使用对应的服务或功能。为了保证在元宝各关联版本中服务的一致性与连续性，我们可能会在关联版本同步您的账号信息，包括：昵称、头像等；同步您的个性化内容配置状态、以及其他保证服务一致性与连续性的必要信息，具体以各版本实际支持的功能为准。
- 我们的注册地为深圳市南山区粤海街道麻岭社区科技中一路腾讯大厦35层。如果您对本隐私政策或相关问题有任何疑问或顾虑，请通过本隐私政策“10. 联系我们”中所提供的联系方式与我们联系。
- 您可以通过阅读本隐私政策详细了解我们对个人信息的收集和处理方式，以便您更好地了解我们的服务并作出适当的选择。同时，
- 我们对可能收集的您的敏感信息及相关重点内容，已采用粗体特别提示，希望您在阅读时特别关注
- 。在您使用元宝过程中，为便利您的使用体验，我们会在必要的前提下申请调用系统权限以收集和使用您的个人信息。特别地，即使经过授权获得了这些权限，我们也不会在相关功能或服务不需要时收集您的信息，具体请见《
-…（共 70 行 diff，已截断；完整对比本地运行 policy_verify.py）&lt;/pre&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/tencent-yuanbao.html&quot;&gt;腾讯元宝 详情页&lt;/a&gt; · 来源：自动监控（待核实队列）&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://838860610.github.io/ai-policy-tracker/pending/tencent-yuanbao%3Amain/2027-01-02T02%3A23%3A55.667768%2B08%3A00</id>
-    <title>待核实：腾讯元宝（主监控页）检测到政策页面变化</title>
-    <updated>2027-01-02T02:34:10.813051+08:00</updated>
-    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/tencent-yuanbao.html"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;腾讯元宝&lt;/strong&gt;（主监控页）的监控目标检测到正文变化，尚未人工核实。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://rule.tencent.com/rule/202403110001&quot;&gt;https://rule.tencent.com/rule/202403110001&lt;/a&gt;&lt;/p&gt;&lt;pre&gt;--- 上一版快照（tencent-yuanbao:main）
-+++ 当前快照
-@@ -1,8 +1,11 @@
- 元宝用户服务协议
-+【当前规则为「已发布待生效」版本，可前往查看
-+现行有效版本
-+】
- 更新日期：
--2026-10-29
-+2026-12-29
- 生效日期：
--2026-11-05
-+2027-01-05
- 导言
- 1.关于本服务
- 2.账号注册与管理
-@@ -11,13 +14,14 @@
- 5.知识产权与其他权利
- 6.用户个人信息
- 7.违约责任与责任限制
--8.第三方软件、产品或服务
--9.违规信息投诉、举报
--10.服务的变更和终止
--11.未成年人使用提示
--12.法律适用与争议解决
--13.联系方式
--14.其他
-+8. 服务费用
-+9.第三方软件、产品或服务
-+10.违规信息投诉、举报
-+11.服务的变更和终止
-+12.未成年人使用提示
-+13.法律适用与争议解决
-+14.联系方式
-+15.其他
- 导言
- 欢迎使用元宝软件及服务（以下简称“本服务”）！
- 为使用本服务，您应当阅读、理解《元宝用户服务协议》（以下简称“本协议”）、
-@@ -232,24 +236,28 @@
- 鉴于此，针对本服务生成的内容请您注意甄别并根据您的实际情况做出理性判断。请审慎理性和依法使用本服务。
- 7.6
- 除非本服务相关界面另有说明，或您与我们另有约定，或法律有明确规定，我们不对由于使用本服务给您引起的损害承担责任。
--8.第三方软件、产品或服务
--8.1
-+8. 服务费用
-+8.1 腾讯保留根据业务发展及服务运营需要，对本软件及相关服务实行收费的权利。您有权自行决定是否使用收费服务。对于收费服务，您应在了解相关服务内容、收费标准及收费方式后，自行决定是否购买或使用；如您选择购买或使用收费服务，应按照腾讯公布的收费标准支付相应费用。
-+8.2 腾讯有权根据实际情况调整收费服务的收费标准、收费方式及服务内容等，并提前七（7）日通过服务页面公告、站内通知或其他适当方式通知您。如您不同意前述调整，可以停止使用相关服务；如您继续使用调整后的收费服务，视为您接受调整后的相关规则。
-+8.3 腾讯可能基于产品推广、测试体验、营销活动等向用户提供限时免费、免费试用等优惠（以下简称&amp;quot;限免服务&amp;quot;），该等限免服务为暂时性、附条件的特别优惠，不构成腾讯持续免费提供相关服务的承诺，限免服务涉及到的具体范围、期限、额度、适用条件、回收时间等以届时产品页面或活动规则为准。腾讯有权根据实际情况调整、暂停、取消或收回限免服务，并有权决定相应服务转为收费服务，如您不同意前述调整，可以停止使用相关服务。
-+9.第三方软件、产品或服务
-+9.1
- 本服务可能包含第三方软件、产品或服务，腾讯和第三方在法律法规规定的范围内各自承担责任。您在使用第三方软件、产品或服务时应当遵守第三方的相关要求，否则该第三方或者国家机关可能会对您提起诉讼、罚款或采取其他制裁措施，并要求腾讯公司给予协助，您应当自行承担法律责任。
--8.2
-+9.2
- 本服务生成内容可能包含第三方网站链接，此类链接仅是出于为您提供访问便利，您访问第三方网站及后续的操作行为与我们无关，我们不对第三方网站的内容或服务负责。请您审慎访问，注意查阅其协议或文件并保护好您的信息及财产安全。
--8.3
-+9.3
- 本服务使用的开源软件信息请参考
- 《
- 开源条款
- 》
-…（共 145 行 diff，已截断；完整对比本地运行 policy_verify.py）&lt;/pre&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/tencent-yuanbao.html&quot;&gt;腾讯元宝 详情页&lt;/a&gt; · 来源：自动监控（待核实队列）&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://838860610.github.io/ai-policy-tracker/pending/keling-api%3Amain/2026-12-28T15%3A59%3A58.151095%2B08%3A00</id>
-    <title>待核实：可灵 AI 开放平台（主监控页）检测到政策页面变化</title>
-    <updated>2027-01-02T02:34:10.813051+08:00</updated>
-    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/keling-api.html"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;可灵 AI 开放平台&lt;/strong&gt;（主监控页）的监控目标检测到正文变化，尚未人工核实。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.klingai.com/document-api/guides/protocols/paid-service&quot;&gt;https://www.klingai.com/document-api/guides/protocols/paid-service&lt;/a&gt;&lt;/p&gt;&lt;pre&gt;--- 上一版快照（keling-api:main）
-+++ 当前快照
-@@ -1,6 +1,4 @@
- Kling AI API Guides Protocols Paid Service
--Kling 4.5 Preview API 正式发布！
--查看详情
- 前往购买
- 控制台
- 登录&lt;/pre&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/keling-api.html&quot;&gt;可灵 AI 开放平台 详情页&lt;/a&gt; · 来源：自动监控（待核实队列）&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://838860610.github.io/ai-policy-tracker/pending/doubao%3Atob/2026-12-28T15%3A59%3A58.151095%2B08%3A00</id>
-    <title>待核实：豆包（企业版条款）检测到政策页面变化</title>
-    <updated>2027-01-02T02:34:10.813051+08:00</updated>
-    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/doubao.html"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;豆包&lt;/strong&gt;（企业版条款）的监控目标检测到正文变化，尚未人工核实。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.doubao.com/legal/privacy&quot;&gt;https://www.doubao.com/legal/privacy&lt;/a&gt;&lt;/p&gt;&lt;pre&gt;--- 上一版快照（doubao:tob）
-+++ 当前快照
-@@ -1,6 +1,6 @@
- 隐私政策
--更新日期：2026 年 12 月 2 日
--生效日期：2026 年 12 月 9 日
-+更新日期：2026 年 12 月 21 日
-+生效日期：2026 年 12 月 28 日
- 豆包（简称“我们”）深知个人信息对你的重要性，你的信任对我们非常重要，我们将按照法律法规的规定并参照行业最佳实践保护你的个人信息及隐私安全。我们制定本“隐私政策”并特别提示：希望你在使用豆包及相关服务前仔细阅读并理解本隐私政策，以便做出适当的选择。
- 本隐私政策将帮助你了解：
- 我们会遵循隐私政策收集、使用你的信息，但不会仅因你同意本隐私政策而采用强制捆绑的方式一揽子收集个人信息。
-@@ -84,7 +84,9 @@
- 有用细节
- ，作为回复生成时的背景信息进行参考。你可以通过豆包客户端【设置-记忆】页面的记忆开关来关闭或重新开启记忆功能，也可以在功能开启时通过该页面或对话指令对豆包已记住的记忆进行查阅和管理。更多关于记忆机制的说明，详见《
- 记忆功能FAQ
--》
-+》。
-+1.2.8 运动健康功能：
-+为了向你提供健康查询、运动目标管理等可选服务（如“华为运动健康”、“OPPO 运动健康”等），在你的授权范围内，我们可能会收集你的日常活动数据（步数数据、距离/爬高与海拔、热量数据、中高强度数据、活动小时数据、日常活动数据）、锻炼记录（锻炼记录概要、锻炼记录详情数据、锻炼记录位置详情数据）、健康数据（体脂、心率、压力、睡眠、血糖、血压、血氧数、体温、心脏健康数据、肺功能数据、营养数据、生育健康数据、情绪数据）、手动同步记录、个人基本信息（性别，年龄、具体以你实际填写的为准）。如你同意同步历史记录，我们将会读取你的最长一年历史数据用于展示近期趋势。具体数据处理情况以不同机型的页面展示为准。
- 1.3 AI创作
- 1.3.1 使用AI生图/视频功能进行AI创作时，
- 为了辅助创作 ，当你选择上传参考素材时，我们会读取你设备中的图片、视频、音频数据。
-@@ -309,7 +311,7 @@
- 鸿蒙如ODID、OAID。
- 不同的标识符在有效期、是否可由用户重置以及获取方式方面会有所不同）、
- SIM卡信息（MCC、MNC）、GAID、
--IP 地址、WLAN接入点（如SSID，BSSID）、蓝牙（Bluetooth）、基站、软件版本号、网络接入方式、类型、状态、网络质量数据、操作、使用、服务日志、设备传感器数据（如加速度传感器、陀螺仪传感器）。
-+IP 地址、WLAN接入点（如SSID，BSSID）、蓝牙（Bluetooth）、基站、软件版本号、网络接入方式、类型、状态、网络质量数据、操作、使用、服务日志、设备传感器数据（如加速度传感器、陀螺仪传感器、光线传感器）。
- b.为了预防恶意程序、保障运营质量及效率，在你使用豆包的过程中，我们会收集安装的应用列表信息、软件列表或正在运行的进程信息、页面的总体运行、使用情况与频率、页面崩溃情况、总体使用情况、性能数据。
- 1.13
- 收集、使用个人信息目的变更&lt;/pre&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/doubao.html&quot;&gt;豆包 详情页&lt;/a&gt; · 来源：自动监控（待核实队列）&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;strong&gt;腾讯元宝&lt;/strong&gt; · 2027-01-05&lt;/p&gt;&lt;p&gt;2026-12-29版《元宝用户服务协议》生效（发布时标注「已发布待生效」）：新增第8章“服务费用”（8.1 腾讯保留收费权，8.2 调整收费标准/方式/内容提前7日通知、继续使用视为接受，8.3 限免服务为附条件特别优惠、不构成持续免费承诺且可调整/取消或转为收费），原第8–14章顺延为第9–15章；训练条款（5.4）与个人信息条款未变&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/tencent-yuanbao.html&quot;&gt;腾讯元宝 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://838860610.github.io/ai-policy-tracker/timeline/perplexity/2027-01-01/0</id>
@@ -199,6 +20,13 @@
     <updated>2027-01-01T00:00:00+08:00</updated>
     <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/perplexity.html"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;Perplexity（含 Perplexity for Engineering）&lt;/strong&gt; · 2027-01-01&lt;/p&gt;&lt;p&gt;Privacy Notice 更新（Last updated 2027-01-01）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/perplexity.html&quot;&gt;Perplexity（含 Perplexity for Engineering） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/tencent-yuanbao/2026-12-31/7</id>
+    <title>腾讯元宝：元宝隐私政策更新（2026-12-31生效）：服务形态扩展至元宝 App/PC/网站/小程序/浏览器插件/小元 App …</title>
+    <updated>2026-12-31T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/tencent-yuanbao.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;腾讯元宝&lt;/strong&gt; · 2026-12-31&lt;/p&gt;&lt;p&gt;元宝隐私政策更新（2026-12-31生效）：服务形态扩展至元宝 App/PC/网站/小程序/浏览器插件/小元 App 等客户端关联版本，统一元宝账号并同步昵称、头像与个性化内容配置状态；明确单独隐私政策优先适用，弹窗/页面提示/功能更新说明等即时告知构成隐私政策一部分并具同等效力；训练条款（1.12）与退出机制未变&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/tencent-yuanbao.html&quot;&gt;腾讯元宝 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://838860610.github.io/ai-policy-tracker/timeline/microsoft-copilot/2026-12-31/1</id>
@@ -220,6 +48,13 @@
     <updated>2026-12-28T00:00:00+08:00</updated>
     <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/stepcode.html"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;Step Code（阶跃星辰）&lt;/strong&gt; · 2026-12-28&lt;/p&gt;&lt;p&gt;Step Code v0.3.1 发布（官方 Release Notes）&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/stepcode.html&quot;&gt;Step Code（阶跃星辰） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/doubao/2026-12-28/2</id>
+    <title>豆包：隐私政策更新（更新2026-12-21/生效2026-12-28）：新增 1.2.8 运动健康功能，在授权范围内收集日常…</title>
+    <updated>2026-12-28T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/doubao.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;豆包&lt;/strong&gt; · 2026-12-28&lt;/p&gt;&lt;p&gt;隐私政策更新（更新2026-12-21/生效2026-12-28）：新增 1.2.8 运动健康功能，在授权范围内收集日常活动数据、锻炼记录、健康数据（体脂、心率、压力、睡眠、血糖、血压、血氧数、体温、心脏健康数据、肺功能数据、营养数据、生育健康数据、情绪数据）、手动同步记录及性别/年龄，同意同步历史记录时读取最长一年历史数据；设备传感器新增光线传感器；训练条款（1.11）与四类开关、企业版 1.6 数据归属条款未变&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/doubao.html&quot;&gt;豆包 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>https://838860610.github.io/ai-policy-tracker/timeline/cysuo/2026-12-28/0</id>
@@ -584,5 +419,12 @@
     <updated>2026-11-13T00:00:00+08:00</updated>
     <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/minimax.html"/>
     <content type="html">&lt;p&gt;&lt;strong&gt;MiniMax（海螺 AI / 开放平台）&lt;/strong&gt; · 2026-11-13&lt;/p&gt;&lt;p&gt;开放平台主体由'上海稀宇科技有限公司'更名为'上海稀宇极智科技有限公司'（用户协议2026-11-13生效、隐私政策同批）；条款无实质变化，训练相关表述保持沉默&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/minimax.html&quot;&gt;MiniMax（海螺 AI / 开放平台） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://838860610.github.io/ai-policy-tracker/timeline/glm-coding-plan/2026-11-13/0</id>
+    <title>GLM Coding Plan（智谱）：订阅及自动续费协议新版生效：新增'单次购买套餐特别条款'专章（额度到期自动失效不退还、禁标准 API 调用、违规转售 5…</title>
+    <updated>2026-11-13T00:00:00+08:00</updated>
+    <link rel="alternate" href="https://838860610.github.io/ai-policy-tracker/p/glm-coding-plan.html"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;GLM Coding Plan（智谱）&lt;/strong&gt; · 2026-11-13&lt;/p&gt;&lt;p&gt;订阅及自动续费协议新版生效：新增'单次购买套餐特别条款'专章（额度到期自动失效不退还、禁标准 API 调用、违规转售 5 倍违约金）；责任限额由'最近一个自然月消费总额'收窄为'引发责任的单产品实际消耗费用（不含赠送/优惠券/预付未消耗）'&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://838860610.github.io/ai-policy-tracker/p/glm-coding-plan.html&quot;&gt;GLM Coding Plan（智谱） 详情页&lt;/a&gt; · 来源：人工核实（timeline）&lt;/p&gt;</content>
   </entry>
 </feed>

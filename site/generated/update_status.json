@@ -8,7 +8,7 @@
     "local_targets_skipped": 1,
     "total_products": 75,
     "total_targets": 108,
-    "changed": 3,
+    "changed": 0,
     "failed": 0,
     "failed_targets": 0,
     "suspicious": 0,
@@ -22,42 +22,44 @@
   "products": {
     "tencent-yuanbao": {
       "name": "腾讯元宝",
-      "status": "changed",
+      "status": "ok",
       "health": "ok",
       "health_issues": 0,
       "url": "https://rule.tencent.com/rule/202403110001",
-      "message": "⚠️ 政策可能已更新，待人工核实",
+      "message": "内容未变化（本次核实后已确认）",
       "last_checked": "2027-01-02T02:37:35.346467+08:00",
       "targets": {
         "main": {
           "url": "https://rule.tencent.com/rule/202403110001",
           "hash_scheme": "text-v6-bs4",
           "last_checked": "2027-01-02T02:37:20.629602+08:00",
-          "last_changed_date": "2027-01-02T02:09:44.315401+08:00",
+          "last_changed_date": null,
           "last_good_at": "2027-01-02T02:37:20.586833+08:00",
           "health": "ok",
           "monitor_scope": "ci",
           "current_hash": "3ea971a24593bc23d9cade3ebac898ddd0e718dcf91eafb12ed3e8606348b514",
-          "status": "changed",
-          "message": "此前检测到政策变化，仍待人工核实",
+          "status": "ok",
+          "message": "已人工核实（policy_verify --resolve）",
           "fetch_method": "browser",
           "content_etag": null,
-          "content_last_modified": null
+          "content_last_modified": null,
+          "resolved_at": "2027-01-02T16:53:34.664770"
         },
         "toc": {
           "url": "https://privacy.qq.com/document/preview/eb9be56572ab4886b6ca124e72abf413",
           "hash_scheme": "text-v6-bs4",
           "last_checked": "2027-01-02T02:37:35.346434+08:00",
-          "last_changed_date": "2027-01-02T02:10:00.705075+08:00",
+          "last_changed_date": null,
           "last_good_at": "2027-01-02T02:37:35.311581+08:00",
           "health": "ok",
           "monitor_scope": "ci",
           "current_hash": "056cf5f7bd787882b7f22a4b4bf88946dd396c29a7b93001f692f9057b71b284",
-          "status": "changed",
-          "message": "此前检测到政策变化，仍待人工核实",
+          "status": "ok",
+          "message": "已人工核实（policy_verify --resolve）",
           "fetch_method": "browser",
           "content_etag": null,
-          "content_last_modified": null
+          "content_last_modified": null,
+          "resolved_at": "2027-01-02T16:53:34.664770"
         }
       }
     },
@@ -182,11 +184,11 @@
     },
     "doubao": {
       "name": "豆包",
-      "status": "changed",
+      "status": "ok",
       "health": "ok",
       "health_issues": 0,
       "url": "https://www.doubao.com/legal/terms",
-      "message": "⚠️ 政策可能已更新，待人工核实",
+      "message": "内容未变化（本次核实后已确认）",
       "last_checked": "2027-01-02T02:38:55.905831+08:00",
       "targets": {
         "main": {
@@ -208,16 +210,17 @@
           "url": "https://www.doubao.com/legal/privacy",
           "hash_scheme": "text-v6-bs4",
           "last_checked": "2027-01-02T02:38:52.233830+08:00",
-          "last_changed_date": "2027-01-02T02:11:10.292649+08:00",
+          "last_changed_date": null,
           "last_good_at": "2027-01-02T02:38:51.711340+08:00",
           "health": "ok",
           "monitor_scope": "ci",
           "current_hash": "79db9b974df8bbef2d8fbe102e99868bf297cf9490d0b3b7d2db8d75b014afd4",
-          "status": "changed",
-          "message": "此前检测到政策变化，仍待人工核实",
+          "status": "ok",
+          "message": "已人工核实（policy_verify --resolve）",
           "fetch_method": "requests",
           "content_etag": "W/\"1f57b4fe3b0914ea469ab105cf2d4bce\"",
-          "content_last_modified": "Wed, 30 Dec 2026 09:53:24 GMT"
+          "content_last_modified": "Wed, 30 Dec 2026 09:53:24 GMT",
+          "resolved_at": "2027-01-02T16:53:34.434725"
         },
         "source_training_faq": {
           "url": "https://doubao.com/legal/model_training_faq",
@@ -1191,27 +1194,28 @@
     },
     "keling-api": {
       "name": "可灵 AI 开放平台",
-      "status": "changed",
+      "status": "ok",
       "health": "ok",
       "health_issues": 0,
       "url": "https://www.klingai.com/document-api/guides/protocols/paid-service",
-      "message": "⚠️ 政策可能已更新，待人工核实",
+      "message": "内容未变化（本次核实后已确认）",
       "last_checked": "2027-01-02T02:47:05.561736+08:00",
       "targets": {
         "main": {
           "url": "https://www.klingai.com/document-api/guides/protocols/paid-service",
           "hash_scheme": "text-v6-bs4",
           "last_checked": "2027-01-02T02:46:38.988938+08:00",
-          "last_changed_date": "2026-12-28T15:55:35.698063+08:00",
+          "last_changed_date": null,
           "last_good_at": "2027-01-02T02:46:38.980228+08:00",
           "health": "ok",
           "monitor_scope": "ci",
           "current_hash": "9886e8c43dfc55e6c26c37d532863e74881339e40d26f2d59ca083bf5b89aac9",
-          "status": "changed",
-          "message": "此前检测到政策变化，仍待人工核实",
+          "status": "ok",
+          "message": "已人工核实（policy_verify --resolve）",
           "fetch_method": "browser",
           "content_etag": null,
-          "content_last_modified": null
+          "content_last_modified": null,
+          "resolved_at": "2027-01-02T16:53:34.214171"
         },
         "source_api_privacy": {
           "url": "https://www.klingai.com/document-api/guides/protocols/privacy-policy",
