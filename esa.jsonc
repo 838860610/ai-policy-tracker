@@ -1,0 +1,9 @@
+{
+  "name": "ai-policy-tracker",
+  "installCommand": "",
+  "buildCommand": "",
+  "assets": {
+    "directory": "./site",
+    "notFoundStrategy": "404Page"
+  }
+}
