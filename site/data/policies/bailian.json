@@ -1,7 +1,7 @@
 {
   "id": "bailian",
   "name": "阿里云百炼（Model Studio）",
-  "company": "阿里云",
+  "company": "阿里巴巴",
   "region": "中国",
   "icon": "☁️",
   "description": "阿里云大模型 API 与应用开发平台（Model Studio）。纯开发者产品（个人/企业统一条款，已原文验证），从通义/千问条目拆分独立",

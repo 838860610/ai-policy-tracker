@@ -6,7 +6,7 @@
     "scope": "ci",
     "local_only_targets": 1,
     "local_targets_skipped": 1,
-    "total_products": 75,
+    "total_products": 76,
     "total_targets": 108,
     "changed": 0,
     "failed": 0,
@@ -1235,7 +1235,7 @@
       }
     },
     "minimax": {
-      "name": "MiniMax（海螺 AI / 开放平台）",
+      "name": "海螺 AI",
       "status": "ok",
       "health": "ok",
       "health_issues": 0,
@@ -1257,36 +1257,6 @@
           "content_last_modified": "Mon, 28 Dec 2026 06:07:00 GMT",
           "message": "内容未变化（304 Not Modified）",
           "fetch_method": "requests"
-        },
-        "tob": {
-          "url": "https://platform.minimaxi.com/protocol/user-agreement",
-          "hash_scheme": "text-v6-bs4",
-          "last_checked": "2027-01-02T02:47:21.405982+08:00",
-          "last_changed_date": null,
-          "last_good_at": "2027-01-02T02:47:21.397813+08:00",
-          "health": "ok",
-          "monitor_scope": "ci",
-          "current_hash": "d041cdc8fc783eeaed8f933c055361704e565b2f2c4bcc54a4bf1ab7080c1ca0",
-          "status": "ok",
-          "message": "内容未变化",
-          "fetch_method": "browser",
-          "content_etag": null,
-          "content_last_modified": null
-        },
-        "source_platform_privacy": {
-          "url": "https://platform.minimaxi.com/protocol/privacy-policy",
-          "hash_scheme": "text-v6-bs4",
-          "last_checked": "2027-01-02T02:47:33.201890+08:00",
-          "last_changed_date": null,
-          "last_good_at": "2027-01-02T02:47:33.157161+08:00",
-          "health": "ok",
-          "monitor_scope": "ci",
-          "current_hash": "20b301baa702af56e83503a8ecf75d0d3496d666b73d681b9c6eb194404b0037",
-          "status": "ok",
-          "message": "内容未变化",
-          "fetch_method": "browser",
-          "content_etag": null,
-          "content_last_modified": null
         }
       }
     },
@@ -2468,6 +2438,47 @@
           "status": "ok",
           "message": "内容未变化",
           "fetch_method": "requests",
+          "content_etag": null,
+          "content_last_modified": null
+        }
+      }
+    },
+    "minimax-platform": {
+      "name": "MiniMax 开放平台",
+      "status": "ok",
+      "health": "ok",
+      "health_issues": 0,
+      "url": "https://platform.minimaxi.com/protocol/privacy-policy",
+      "message": "内容未变化",
+      "last_checked": "2027-01-02T02:47:33.201890+08:00",
+      "targets": {
+        "main": {
+          "url": "https://platform.minimaxi.com/protocol/privacy-policy",
+          "hash_scheme": "text-v6-bs4",
+          "last_checked": "2027-01-02T02:47:33.201890+08:00",
+          "last_changed_date": null,
+          "last_good_at": "2027-01-02T02:47:33.157161+08:00",
+          "health": "ok",
+          "monitor_scope": "ci",
+          "current_hash": "20b301baa702af56e83503a8ecf75d0d3496d666b73d681b9c6eb194404b0037",
+          "status": "ok",
+          "message": "内容未变化",
+          "fetch_method": "browser",
+          "content_etag": null,
+          "content_last_modified": null
+        },
+        "tob": {
+          "url": "https://platform.minimaxi.com/protocol/user-agreement",
+          "hash_scheme": "text-v6-bs4",
+          "last_checked": "2027-01-02T02:47:21.405982+08:00",
+          "last_changed_date": null,
+          "last_good_at": "2027-01-02T02:47:21.397813+08:00",
+          "health": "ok",
+          "monitor_scope": "ci",
+          "current_hash": "d041cdc8fc783eeaed8f933c055361704e565b2f2c4bcc54a4bf1ab7080c1ca0",
+          "status": "ok",
+          "message": "内容未变化",
+          "fetch_method": "browser",
           "content_etag": null,
           "content_last_modified": null
         }

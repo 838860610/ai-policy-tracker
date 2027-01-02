@@ -1,7 +1,7 @@
 {
   "id": "kimi",
   "name": "Kimi",
-  "company": "月之暗面",
+  "company": "月之暗面（Moonshot AI）",
   "region": "中国",
   "description": "现行协议将输入输出内容用于模型服务优化（默认开启，退出需联系官方）；2025年旧版'全球、永久、可转让'授权表述已移除。开放平台（API）另授予'模型服务优化'授权",
   "policy_url": "https://platform.kimi.com/docs/agreement/userservice",

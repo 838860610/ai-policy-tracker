@@ -22,8 +22,9 @@ The rest of this guide is in Chinese. The essentials:
    .venv/bin/python -m unittest discover -s tests         # 全量回归测试
    ```
 
-4. **Commit message**: `update: ...` / `add: ...` / `fix: ...` / `docs: ...` / `feat: ...`
-5. In the PR description, always include the official source URL(s) you verified against.
+4. **Privacy check is mandatory on every commit and push** (hard rule): staged content and commit messages must not contain personal data (real names, personal emails, phone numbers, local paths) or credentials (API keys, tokens, passwords, private keys). Public contact details quoted from the official policies are fine. CI runs a repository-wide secret scan (`TestSecretLeakGuard`) on every push; if a credential ever leaks, revoke and rotate it immediately — never hide it by rewriting history (see `SECURITY.md`).
+5. **Commit message**: `update: ...` / `add: ...` / `fix: ...` / `docs: ...` / `feat: ...`
+6. In the PR description, always include the official source URL(s) you verified against.
 
 Questions are welcome via Issues — use the "数据纠错" template if you spotted wrong data.
 
@@ -59,7 +60,7 @@ Questions are welcome via Issues — use the "数据纠错" template if you spot
 
 | 情形 | 处理方式 | 监控 | 示例 |
 |---|---|---|---|
-| **独立面向用户的产品/平台 + 独立政策或协议文件**（含独立运营主体、独立训练/留存/合规条款） | **单列新 ID**，写入独立 `policy_url` 与 `sources[]` | 正常纳入监控（`monitor` 默认为开） | `zcode` vs `bigmodel`、`doubao-api` vs `doubao`、`keling-api` vs `keling-ai`、`minimax-code` vs `minimax` |
+| **独立面向用户的产品/平台 + 独立政策或协议文件**（含独立运营主体、独立训练/留存/合规条款） | **单列新 ID**，写入独立 `policy_url` 与 `sources[]` | 正常纳入监控（`monitor` 默认为开） | `zcode` vs `bigmodel`、`doubao-api` vs `doubao`、`keling-api` vs `keling-ai`、`minimax-code` vs `minimax`（海螺 AI）、`minimax-platform` vs `minimax`（海螺 AI） |
 | **独立产品，但暂无独立政策**，按登录方式/套餐沿用已有产品条款 | **仍单列新 ID**，作为占位条目：`policy_url` 指向所沿用的官方政策，`monitor: false`，`sources[]` 记录产品文档且 `monitored: false` | 不重复抓取；前端显示「↪ 无独立政策」徽标，详情页按钮改为「查看沿用政策（无独立政策）」，不计入「未监控」异常 | `stepcode`（沿用 `yuewen` / `stepfun-api`）；`perplexity-for-engineering`、`cohere-north-code`、`grok-5-beta-api`（待补一手条款后转正式监控） |
 | **同一产品的功能/模型/版本迭代**，未形成独立产品形态或独立协议 | **不单列**，在现有条目 `timeline` / 描述中记录；若是替换原协议的版本升级，则切换 `policy_url` 并更新 `versions.*` | 沿用原目标 | Qoder QBot → `qoder-cn`；Claude 5.6 → `claude`；JetBrains Air Platform ToS v3.1 取代 v2.1 → `jetbrains-junie` |
 
@@ -68,6 +69,14 @@ Questions are welcome via Issues — use the "数据纠错" template if you spot
 - **以政策文件与产品形态为准，不以公司主体为准**。即使属于同一集团，只要有独立协议与独立条款，就应单列；反之同一协议覆盖多个入口时不重复建条目。
 - **占位条目（`monitor: false`）不是「未公开」**：沿用条款本身是公开且可核验的，只是该产品无专属政策；待其发布独立政策后，改为 `monitor` 开启并替换 `policy_url`，同时在 `timeline` 记录政策上线时间。
 - 新增占位条目同样必须加入 `products.json` 并重新生成全部产物（见下节），否则 sitemap / bundle 与索引不一致会导致 CI 红灯。
+
+### 2.1 `company` 字段命名规范（厂商归类，2027-01-02 起统一）
+
+首页分组、详情页「同厂商其他产品」与 README「厂商」列都以 `company`（经 `vendorOf` 归一化）为准。**同一厂商的所有条目必须使用完全一致的规范厂商名**，不要在 `company` 里写法定全称、括号后缀或运营主体别名——写法不一致会把同一厂商拆成多个分组（历史上出过 MiniMax Code 被单归到「上海稀宇科技」、商汤小浣熊脱离「商汤科技」、百度词元所脱离「百度」的事故）。运营主体信息写进 `description` / `analysis_summary`（如「上海禹幻科技运营」「北京百度网讯科技有限公司运营」），`timeline` 记录主体更名。
+
+国内厂商规范名：腾讯、字节跳动、阿里巴巴、百度、华为、智谱AI、月之暗面（Moonshot AI）、DeepSeek（深度求索）、科大讯飞、快手、MiniMax、阶跃星辰、昆仑万维、商汤科技、360、百川智能、零一万物、硅基流动、网易。海外条目用一致的品牌/主体名（如 Google、Cohere、OpenAI、Anthropic）。
+
+新增厂商时：在 `site/js/common.js` 与 `scripts/gen_readme_table.py` 的 `VENDOR_RULES` 各加一条同名兜底规则（**两处必须保持同步**），并在 `site/js/app.js` 与 `scripts/gen_readme_table.py` 的 `VENDOR_SORT` 补排序键（国内厂商用拼音键）。
 
 ### 3. 新增产品
 
@@ -117,6 +126,9 @@ git checkout -b update/xxx-policy
 .venv/bin/python scripts/gen_api.py --check
 .venv/bin/python -m unittest discover -s tests -q
 
+# 隐私泄漏自检（铁律：每次提交/推送必做；机器扫描 TestSecretLeakGuard 由 CI 兜底）
+git diff --staged | grep -iE "本机用户名|私人邮箱|/Users/|api[_-]?key|token|secret" && echo "⚠️ 发现疑似隐私内容，请逐条人工确认" || echo "暂存内容未见明显隐私痕迹（仍请过目 diff）"
+
 # 提交
 git add -A
 git commit -m "update: 更新 XXX 产品政策信息"
@@ -124,6 +136,8 @@ git commit -m "update: 更新 XXX 产品政策信息"
 # 推送并创建 PR
 git push origin update/xxx-policy
 ```
+
+**🔒 隐私泄漏检验铁律（每次 `git commit` / `git push` 前必做）**：暂存内容与提交信息不得包含个人隐私（真实姓名、个人邮箱、电话、住址、`/Users/...` 本地路径、调试日志）与凭据密钥（API key、token、密码、私钥）；`key_clauses` 与快照中引用的政策原文（含官方公开的客服邮箱）不算泄漏。全量测试中的 `TestSecretLeakGuard` 会在 CI 每次推送时全仓扫描；凭据一旦泄漏**立即作废并轮换**，并按 `SECURITY.md` 渠道报告，不要试图删提交掩盖。
 
 ## 数据格式规范
 

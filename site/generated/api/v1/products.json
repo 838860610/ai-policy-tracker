@@ -3,7 +3,7 @@
   "generated_at": "2027-01-02",
   "description": "AI 用户政策追踪器只读 API v1：47 款 AI 产品的隐私政策 / 训练条款结构化数据。字段语义见 https://github.com/838860610/ai-policy-tracker（policy_schema.md / methodology.md）。v1 承诺向后兼容：只增字段、不删字段、不改已有字段语义。",
   "disclaimer": "本数据仅供参考，不构成法律建议。各产品政策可能随时变更，请以官方最新政策为准。",
-  "count": 79,
+  "count": 80,
   "products": [
     {
       "id": "tencent-yuanbao",
@@ -256,7 +256,7 @@
       "id": "workbuddy",
       "fetch_method": "browser",
       "name": "WorkBuddy（AI 办公智能体）",
-      "company": "腾讯（腾讯云运营）",
+      "company": "腾讯",
       "region": "中国",
       "icon": "🤖",
       "description": "腾讯云 AI 办公智能体（2026-03-09 发布）。隐私指引4)：加密和脱敏前提下使用输入输出来优化模型（默认参与，'设置-通用-体验优化计划'开关可关闭）；企业数据由企业用户决定处理目的（1.5）；境内存储不跨境",
@@ -361,7 +361,7 @@
     {
       "id": "codebuddy",
       "name": "CodeBuddy（AI 编程助手）",
-      "company": "腾讯（腾讯云）",
+      "company": "腾讯",
       "region": "中国",
       "icon": "🧩",
       "description": "腾讯云 AI 编程助手（2026-12-17 隐私保护声明更名为《腾讯云 WorkBuddy Code 隐私保护声明》，官网 workbuddy.cn/code、联系邮箱 workbuddycode@tencent.com）。非代码输入输出默认参与模型优化，退出为设置内「WorkBuddy Code 设置-通用偏好-体验优化计划」开关；代码信息不存储、不用于其他未经授权场景（2.7.3）；个人免费版授予输入输出“模型服务优化”使用权（用户协议4）；企业版接入腾讯统一身份，企业为最终用户数据履行告知义务；2.6.2 浏览器指纹信息移除“用于个性化推荐”括注",
@@ -579,7 +579,7 @@
     {
       "id": "doubao-api",
       "name": "豆包大模型 API（火山方舟）",
-      "company": "火山引擎（字节跳动）",
+      "company": "字节跳动",
       "region": "中国",
       "icon": "🛠️",
       "description": "火山引擎火山方舟平台提供的豆包大模型 API 服务。纯开发者产品（个人/企业开发者统一条款，协议无个人与企业区分），从豆包条目拆分独立",
@@ -762,7 +762,7 @@
     {
       "id": "jimeng",
       "name": "即梦 AI（Dreamina）",
-      "company": "字节跳动（脸萌科技）",
+      "company": "字节跳动",
       "region": "中国",
       "icon": "🎨",
       "description": "字节 AI 图像视频创作平台（剪映团队，Seedream/Seedance 模型）。输入内容、生成内容授予全球、免费、非独家、可多层次再许可权利，用于提供服务、优化产品服务及模型、确保安全稳定；2026-12-10 生效版把退出范围收窄为仅'模型优化'，并新增依指令执行本地文件/软件操作的能力；付费协议覆盖个人版/团队版会员与 API 服务",
@@ -938,7 +938,7 @@
     {
       "id": "tongyi-qianwen",
       "name": "千问 App（原通义千问）",
-      "company": "阿里云",
+      "company": "阿里巴巴",
       "region": "中国",
       "description": "阿里官方 AI 助手（2025-11 由通义 App 更名千问，C 端月活 3 亿+）。训练为去标识化抽取评测优化（默认），退出走隐私政策第九条联系方式；音视频通话有独立开关；知识库内容单独授权不训练",
       "policy_url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20231011201348415/20231011201348415.html",
@@ -987,7 +987,7 @@
     {
       "id": "qoder-cn",
       "name": "Qoder CN（AI 编程智能体，原通义灵码）",
-      "company": "阿里巴巴（通义云启运营）",
+      "company": "阿里巴巴",
       "region": "中国",
       "icon": "🧑‍💻",
       "description": "阿里 AI 编程智能体（2026-05 由通义灵码更名，个人/企业统一协议，通义云启（杭州）信息技术有限公司运营）。协议对训练保持沉默：去标识化后用于'服务改善和优化'（未用'训练'字样）；企业场景组织承担数据合规责任",
@@ -1103,7 +1103,7 @@
     {
       "id": "bailian",
       "name": "阿里云百炼（Model Studio）",
-      "company": "阿里云",
+      "company": "阿里巴巴",
       "region": "中国",
       "icon": "☁️",
       "description": "阿里云大模型 API 与应用开发平台（Model Studio）。纯开发者产品（个人/企业统一条款，已原文验证），从通义/千问条目拆分独立",
@@ -1153,7 +1153,7 @@
     {
       "id": "deepseek",
       "name": "DeepSeek",
-      "company": "深度求索",
+      "company": "DeepSeek（深度求索）",
       "region": "中国",
       "description": "在去标识化后用于服务优化，明确披露训练数据来源",
       "policy_url": "https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html",
@@ -1841,7 +1841,7 @@
     {
       "id": "kimi",
       "name": "Kimi",
-      "company": "月之暗面",
+      "company": "月之暗面（Moonshot AI）",
       "region": "中国",
       "description": "现行协议将输入输出内容用于模型服务优化（默认开启，退出需联系官方）；2025年旧版'全球、永久、可转让'授权表述已移除。开放平台（API）另授予'模型服务优化'授权",
       "policy_url": "https://platform.kimi.com/docs/agreement/userservice",
@@ -2221,24 +2221,13 @@
     },
     {
       "id": "minimax",
-      "name": "MiniMax（海螺 AI / 开放平台）",
-      "company": "MiniMax（上海稀宇极智科技）",
+      "name": "海螺 AI",
+      "company": "MiniMax",
       "region": "中国",
       "icon": "🌊",
-      "description": "海螺 AI（视频/对话，ToC）与 MiniMax 开放平台（API）。海螺：去标识化输入输出明确用于模型训练，且用户协议授予永久、可转让、全球范围许可（含品牌推广），退出需联系官方；开放平台：2026-12-25 生效版隐私政策新增 1.11.2，去标识化输入/输出/行为信息用于模型训练（默认开启，可通过第九条联系方式撤回授权）",
+      "description": "海螺 AI（视频/对话，ToC，上海稀宇极智科技有限公司运营）：去标识化输入输出明确用于模型训练，且用户协议授予永久、可转让、全球范围许可（含品牌推广），退出需联系官方。",
       "product_url": "https://hailuoai.com/",
       "policy_url": "https://hailuoai.com/doc/zh/privacy-policy.html",
-      "sources": [
-        {
-          "id": "platform_privacy",
-          "role": "privacy",
-          "url": "https://platform.minimaxi.com/protocol/privacy-policy",
-          "monitored": true,
-          "fetch_method": "browser",
-          "note": "选源教训（2026-09-27）：该 URL 本身是 Next.js 空壳（静态 HTML 只有 <div id=\"__next\"> 与 __NEXT_DATA__ 的 i18n 文案，协议正文在客户端组件里），一度让监控目标从 1 个空壳变成 2 个空壳。现已配 fetch_method=browser 抓取成功。登记 sources[] 前务必先确认来源本身静态可读，否则等于换了个同样抓不到的页面。",
-          "last_verified": "2026-12-22"
-        }
-      ],
       "last_verified": "2026-12-22",
       "versions": {
         "toc": {
@@ -2275,7 +2264,42 @@
             "2026-11-28 依据已核实快照更新：隐私政策2026-11-17发布、2026-11-24生效，新增注册性别与网络类型收集；1.6.4明确训练等授权可经第七条联系方式撤回，第七条载明个人信息保护负责人邮箱 PIPO@minimax.cn；5.1改为未成年人请不要注册使用。逐字对比 prev/latest，1.6.2训练授权与3.1.2删除规则未实质变化，风险维持红色",
             "2026-12-22 核实2026-12-04更新、2026-12-11生效版：删除设备标识 IMEI/MEID 及“*人脸信息”星号标注，回复时限由“十五个工作日/15个工作日”改为“十五日/15日”；1.6.2 训练条款、1.6.4 撤回渠道与 3.1.2 留存规则未变"
           ]
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-11-24",
+          "event": "海螺AI隐私政策新版生效：新增性别、网络类型收集；1.6.4明确训练授权撤回渠道，第七条新增个人信息保护负责人邮箱 PIPO@minimax.cn；未成年人请不要注册使用。训练和删除规则未实质变化，风险维持红色"
         },
+        {
+          "date": "2026-12-11",
+          "event": "海螺AI隐私政策更新（2026-12-04更新、2026-12-11生效）：删除设备标识 IMEI/MEID 及“*人脸信息”标注，回复时限由“十五个工作日/15个工作日”改为“十五日/15日”；训练与删除规则未实质变化，风险维持红色"
+        }
+      ],
+      "analysis_summary": "海螺 AI 为强授权模式：隐私政策明确去标识化输入输出用于模型训练（默认），用户协议叠加永久、可转让、全球范围（含品牌推广）的内容许可，退出仅能联系官方——与 Kimi 同型且授权更宽，评为高风险。",
+      "key_findings": [
+        "海螺：去标识化输入输出明确用于模型训练（隐私政策）",
+        "海螺：永久、可转让、全球范围许可，含品牌推广和宣传（用户协议）",
+        "海螺：退出为联系式，无产品内开关"
+      ],
+      "recommendations": [
+        "海螺个人版用户在意训练与授权范围的，通过隐私政策列明方式联系撤回"
+      ],
+      "tob_note": "海螺 AI 为纯消费端产品（隐私政策与用户协议对个人用户统一适用），无独立企业版条款块；MiniMax 的开发者服务条款见 minimax-platform 条目。",
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/minimax.html"
+    },
+    {
+      "id": "minimax-platform",
+      "name": "MiniMax 开放平台",
+      "company": "MiniMax",
+      "region": "中国",
+      "icon": "🛠️",
+      "description": "MiniMax 开放平台（API/开发者服务，上海稀宇极智科技有限公司运营）：2026-12-25 生效版隐私政策新增 1.11.2，去标识化输入/输出/行为信息用于模型训练（默认开启，可通过第九条联系方式撤回授权）；1.11.1 去标识化信息可分析并商业化利用。",
+      "product_url": "https://platform.minimaxi.com/",
+      "policy_url": "https://platform.minimaxi.com/protocol/privacy-policy",
+      "toc_note": "纯 API/开发者产品，无消费端条款；本条目仅含开发者服务条款块（原为 minimax 条目 ToB 块，2027-01-02 按产品粒度拆分独立）。协议页为 Next.js 客户端渲染（选源教训 2026-09-27：静态 HTML 只有 __NEXT_DATA__ 空壳），main 与 tob 目标均需 browser 抓取。",
+      "last_verified": "2026-12-22",
+      "versions": {
         "tob": {
           "label": "开发者服务（个人/企业统一条款）",
           "used_for_training": true,
@@ -2312,37 +2336,31 @@
           ]
         }
       },
+      "targets": {
+        "main": {
+          "fetch_method": "browser"
+        }
+      },
       "timeline": [
         {
           "date": "2026-11-13",
           "event": "开放平台主体由'上海稀宇科技有限公司'更名为'上海稀宇极智科技有限公司'（用户协议2026-11-13生效、隐私政策同批）；条款无实质变化，训练相关表述保持沉默"
         },
         {
-          "date": "2026-11-24",
-          "event": "海螺AI隐私政策新版生效：新增性别、网络类型收集；1.6.4明确训练授权撤回渠道，第七条新增个人信息保护负责人邮箱 PIPO@minimax.cn；未成年人请不要注册使用。训练和删除规则未实质变化，风险维持红色"
-        },
-        {
-          "date": "2026-12-11",
-          "event": "海螺AI隐私政策更新（2026-12-04更新、2026-12-11生效）：删除设备标识 IMEI/MEID 及“*人脸信息”标注，回复时限由“十五个工作日/15个工作日”改为“十五日/15日”；训练与删除规则未实质变化，风险维持红色"
-        },
-        {
           "date": "2026-12-25",
           "event": "MiniMax开放平台隐私政策与用户协议更新（2026-12-18发布、2026-12-25生效）：隐私政策新增 1.10 商务合作、1.11.2 去标识化输入/输出/行为信息用于模型训练（可通过第九条联系方式撤回授权），原 1.10.1 顺延为 1.11.1；用户协议 1.7 扩充为 AI 标识规则"
         }
       ],
-      "analysis_summary": "海螺 AI 为强授权模式：隐私政策明确去标识化输入输出用于模型训练（默认），用户协议叠加永久、可转让、全球范围（含品牌推广）的内容许可，退出仅能联系官方——与 Kimi 同型且授权更宽，评为高风险。开放平台 2026-12-25 生效版隐私政策新增 1.11.2：去标识化输入内容、输出内容、行为信息用于模型训练（默认开启），可通过第九条联系方式（api@minimaxi.com/客服）撤回授权；此前对训练沉默，现明确为训练+联系式退出+已去标识化，维持中风险。",
+      "analysis_summary": "MiniMax 开放平台（API/开发者服务）：2026-12-25 生效版隐私政策新增 1.11.2：去标识化输入内容、输出内容、行为信息用于模型训练（默认开启），可通过第九条联系方式（api@minimaxi.com/客服）撤回授权；此前对训练沉默，现明确为训练+联系式退出+已去标识化，评为中风险。",
       "key_findings": [
-        "海螺：去标识化输入输出明确用于模型训练（隐私政策）",
-        "海螺：永久、可转让、全球范围许可，含品牌推广和宣传（用户协议）",
-        "海螺：退出为联系式，无产品内开关",
         "开放平台：2026-12-25 生效版隐私政策新增 1.11.2，去标识化输入/输出/行为信息用于模型训练（默认开启，联系式撤回）",
+        "开放平台：1.11.1 去标识化信息可分析并商业化利用，匿名化信息可流通、无需另行通知（4.5）",
         "开放平台：用户协议 1.7 要求对 AI 生成内容添加显式/隐式标识"
       ],
       "recommendations": [
-        "海螺个人版用户在意训练与授权范围的，通过隐私政策列明方式联系撤回",
         "开放平台开发者如不同意训练授权，按隐私政策1.11.2通过第九条联系方式（api@minimaxi.com/客服）撤回"
       ],
-      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/minimax.html"
+      "detail_url": "https://838860610.github.io/ai-policy-tracker/p/minimax-platform.html"
     },
     {
       "id": "yuewen",
@@ -2953,7 +2971,7 @@
     {
       "id": "siliconflow",
       "name": "硅基流动 SiliconFlow",
-      "company": "北京硅基流动科技股份有限公司",
+      "company": "硅基流动",
       "region": "中国",
       "icon": "🧪",
       "description": "硅基流动 SiliconFlow：API 输入输出仅在当次推理必要且短暂时间内处理，不长期存储、不用于任何预训练/微调/模型训练；交互数据归用户所有；仅收集调用元数据；境内存储；ZDR 口径明确。",
@@ -3013,10 +3031,10 @@
     {
       "id": "cysuo",
       "name": "百度词元所（Cysuo / Token Exchange）",
-      "company": "北京百度网讯科技有限公司（百度智能云）",
+      "company": "百度",
       "region": "中国",
       "icon": "🪙",
-      "description": "百度词元所模型撮合交易平台：平台自身不将 Prompt/Output 用于训练，仅存调用元数据；模型推理、留存/训练由第三方供应商负责，平台披露但不担保；API Key 严禁共享/转售；隐私政策日期仍为占位符。",
+      "description": "百度词元所模型撮合交易平台（北京百度网讯科技有限公司运营，百度智能云旗下）：平台自身不将 Prompt/Output 用于训练，仅存调用元数据；模型推理、留存/训练由第三方供应商负责，平台披露但不担保；API Key 严禁共享/转售；隐私政策日期仍为占位符。",
       "product_url": "https://cysuo.com",
       "policy_url": "https://cysuo.com/docs/useragreement",
       "last_verified": "2027-01-02",
@@ -3053,7 +3071,7 @@
           "event": "词元所服务协议更新（2026-12-28）；隐私政策日期字段仍为占位符"
         }
       ],
-      "analysis_summary": "百度词元所模型撮合交易平台：平台自身不将 Prompt/Output 用于训练，仅存调用元数据；模型推理、留存/训练由第三方供应商负责，平台披露但不担保；API Key 严禁共享/转售；隐私政策日期仍为占位符。",
+      "analysis_summary": "百度词元所模型撮合交易平台（北京百度网讯科技有限公司运营，百度智能云旗下）：平台自身不将 Prompt/Output 用于训练，仅存调用元数据；模型推理、留存/训练由第三方供应商负责，平台披露但不担保；API Key 严禁共享/转售；隐私政策日期仍为占位符。",
       "key_findings": [
         "平台自身不训练（除非明确许可）；供应商侧可能留存输入输出或用于训练，平台不担保，需逐模型核对。",
         "平台仅存调用元数据及计费、风控、监管必要数据至法定期限；供应商侧按其各自政策；隐私政策正文未填更新/生效日期。",
@@ -3069,7 +3087,7 @@
     {
       "id": "huawei-codearts",
       "name": "华为云码道 CodeArts 代码智能体",
-      "company": "华为云（华为技术有限公司）",
+      "company": "华为",
       "region": "中国",
       "icon": "☁️",
       "description": "华为云码道 CodeArts 代码智能体：未企业认证的个人版/体验版对话、代码片段与 AI 输出可能用于数据分析、产品改进及模型训练（可开隐私模式或企业认证关闭）；企业版默认不采集；代码库文件始终不用于训练。",
@@ -3148,7 +3166,7 @@
     {
       "id": "codewave",
       "name": "网易 CodeWave（SDD）",
-      "company": "杭州网易智企科技有限公司",
+      "company": "网易",
       "region": "中国",
       "icon": "🌊",
       "description": "网易 CodeWave（SDD）企业 AI 编程平台：默认模型的输入发送给模型服务商并收集对话记录；自定义模型 API Key 仅存本地、平台不读取/存储输入输出；政策未声明不训练、无训练退出开关；18 岁以上企业用户。",
@@ -3209,7 +3227,7 @@
     {
       "id": "xiaohuanxiong",
       "name": "商汤小浣熊 RaccoonWork（代码小浣熊 / 办公小浣熊）",
-      "company": "上海禹幻科技有限公司（商汤科技关联）",
+      "company": "商汤科技",
       "region": "中国",
       "icon": "🦝",
       "description": "商汤小浣熊 RaccoonWork（代码小浣熊/办公小浣熊，上海禹幻科技运营）：默认不长期存储、不训练，除非用户勾选“用户改进计划”；客户数据归用户所有；数据存中国境内；面向成年人。",
@@ -3369,10 +3387,10 @@
     {
       "id": "minimax-code",
       "name": "MiniMax Code 企业版",
-      "company": "上海稀宇科技有限公司（MiniMax）",
+      "company": "MiniMax",
       "region": "中国",
       "icon": "💻",
-      "description": "MiniMax Code 企业版（Coding & Work 双模式、MCode Team、Agent 沙盒与浏览器代理）：独立企业版隐私政策与用户协议；去标识化输入/输出/行为信息可能用于模型训练，可联系撤回；禁止用输出蒸馏/训练竞品模型、禁止倒卖 API Key；对外托管空间须自行履行 AI 标识与备案义务。",
+      "description": "MiniMax Code 企业版（独立运营主体上海稀宇科技有限公司；Coding & Work 双模式、MCode Team、Agent 沙盒与浏览器代理）：独立企业版隐私政策与用户协议；去标识化输入/输出/行为信息可能用于模型训练，可联系撤回；禁止用输出蒸馏/训练竞品模型、禁止倒卖 API Key；对外托管空间须自行履行 AI 标识与备案义务。",
       "product_url": "https://code.minimax.cn/enterprise_home/",
       "policy_url": "https://code.minimax.cn/enterprise_home/doc/zh/enterprise-privacy-policy.html",
       "last_verified": "2027-01-02",
@@ -4054,7 +4072,7 @@
     {
       "id": "cohere",
       "name": "Cohere（Command / North）",
-      "company": "Cohere Inc.",
+      "company": "Cohere",
       "region": "全球",
       "icon": "🧭",
       "description": "Cohere 企业大模型 API 与 North：使用条款（2022-09-07 旧版）授予宽泛、不可撤销许可并可向第三方分享 API/Finetuning Data；隐私政策称试用/研究输入输出可能用于研发（去标识化），企业可合同控制训练。",
@@ -4965,7 +4983,7 @@
     {
       "id": "antigravity",
       "name": "Google Antigravity",
-      "company": "Google LLC",
+      "company": "Google",
       "region": "美国",
       "icon": "🛰️",
       "description": "Google Antigravity 编程 IDE/智能体：消费版 Interactions 用于评估/开发/改进 Google 及 Alphabet 机器学习技术（可设置关闭），第三方模型有 30 天安全保留且不适用 ZDR；Team 企业版默认不用于改进。",
@@ -5368,7 +5386,7 @@
     {
       "id": "cohere-north-code",
       "name": "Cohere North Code",
-      "company": "Cohere Inc.（加拿大）",
+      "company": "Cohere",
       "region": "全球",
       "icon": "🧩",
       "description": "Cohere North Code（2026-12-17 发布的企业级 AI 软件开发平台）：基于 OpenCode/T3 Code 与 cubic 技术，提供模型/工具/命令/MCP 白名单、人工审批、预算上限与审计日志；沿用 Cohere Enterprise Data Commitments（30 天自动删除、可申请 ZDR），专属条款原文待核，monitor=false 占位。",

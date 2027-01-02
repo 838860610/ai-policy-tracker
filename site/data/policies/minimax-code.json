@@ -1,10 +1,10 @@
 {
   "id": "minimax-code",
   "name": "MiniMax Code 企业版",
-  "company": "上海稀宇科技有限公司（MiniMax）",
+  "company": "MiniMax",
   "region": "中国",
   "icon": "💻",
-  "description": "MiniMax Code 企业版（Coding & Work 双模式、MCode Team、Agent 沙盒与浏览器代理）：独立企业版隐私政策与用户协议；去标识化输入/输出/行为信息可能用于模型训练，可联系撤回；禁止用输出蒸馏/训练竞品模型、禁止倒卖 API Key；对外托管空间须自行履行 AI 标识与备案义务。",
+  "description": "MiniMax Code 企业版（独立运营主体上海稀宇科技有限公司；Coding & Work 双模式、MCode Team、Agent 沙盒与浏览器代理）：独立企业版隐私政策与用户协议；去标识化输入/输出/行为信息可能用于模型训练，可联系撤回；禁止用输出蒸馏/训练竞品模型、禁止倒卖 API Key；对外托管空间须自行履行 AI 标识与备案义务。",
   "product_url": "https://code.minimax.cn/enterprise_home/",
   "policy_url": "https://code.minimax.cn/enterprise_home/doc/zh/enterprise-privacy-policy.html",
   "last_verified": "2027-01-02",

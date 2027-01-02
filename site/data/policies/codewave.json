@@ -1,7 +1,7 @@
 {
   "id": "codewave",
   "name": "网易 CodeWave（SDD）",
-  "company": "杭州网易智企科技有限公司",
+  "company": "网易",
   "region": "中国",
   "icon": "🌊",
   "description": "网易 CodeWave（SDD）企业 AI 编程平台：默认模型的输入发送给模型服务商并收集对话记录；自定义模型 API Key 仅存本地、平台不读取/存储输入输出；政策未声明不训练、无训练退出开关；18 岁以上企业用户。",

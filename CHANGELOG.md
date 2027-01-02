@@ -11,6 +11,11 @@
 
 ### Changed
 
+- **按厂商归一化分类并拆分 MiniMax 产品线（79 → 80 个产品）**：统一 19 个条目的 `company` 为规范厂商名（腾讯、字节跳动、阿里巴巴、百度、华为、MiniMax、商汤科技、月之暗面（Moonshot AI）、DeepSeek（深度求索）、百川智能、硅基流动、网易、Google、Cohere），修复前端 `vendorOf` 前缀匹配断点导致同一厂商被拆成多个分组的问题（MiniMax Code 曾单归「上海稀宇科技」、商汤小浣熊脱离「商汤科技」、百度词元所脱离「百度」、Cohere 两条拆成两组）；README「厂商」列改用归一化输出与首页分组一致，`VENDOR_RULES`/`VENDOR_SORT`（js+py 四处）补键，规范固化进 `CONTRIBUTING.md`「2.1 `company` 字段命名规范」，运营主体信息保留在各条目 description；按拆分口径将 `minimax` 拆为「海螺 AI」（个人版条款）与新增 `minimax-platform`（MiniMax 开放平台，开发者服务条款，browser 抓取），监控目标与历史快照原样迁移（`source_platform_privacy→main`、`tob→tob`，全部 ok 无健康/待核实项），`ASSET_VERSION` 递增，产品数 80 同步 README（中/英）、首页与方法论页，重生成 bundle/80 个产品页/sitemap/feed/API，全量校验通过
+- **新增提交/推送隐私泄漏检验铁律（机器强制）**：`AGENTS.md` §9 铁律段升格为「化名身份 + 隐私泄漏检验（每次 commit/push 必做）」，§6 红线、`CONTRIBUTING.md`（英文速查 + 提交 PR 章节）与 `SECURITY.md` 新增「提交与推送的隐私检查（铁律）」节，明确三类自检对象（个人隐私 / 凭据密钥 / 内部信息）、政策原文公开联系方式不算泄漏、泄漏后立即作废轮换而非删提交；新增回归测试 `TestSecretLeakGuard` 全仓扫描 git 跟踪文件的高置信度凭据模式（私钥块、云厂商 key、token 格式）、私人邮箱域名与密钥类文件名，CI 每次 push 随全量测试强制运行（当前 633 个跟踪文件 0 命中）
+
+### Fixed
+
 - **页面排序改为国内优先、海外靠后**：`site/data/products.json` 按地区稳定重排（中国 50 款在前、美国/全球 29 款在后，组内保持原顺序）；首页 `site/js/app.js` 厂商分组排序增加地区桶（含国内产品的厂商组优先，组内厂商按拼音/字母排序，海外厂商名统一小写比较，修正 Anthropic/Google/OpenAI 排在 SpaceX 之后的问题）；`scripts/gen_readme_table.py` 海外排序键同步小写化，README 海外表顺序与页面一致；`ASSET_VERSION` 递增并在 `CONTRIBUTING.md`、`AGENTS.md` 记录「国内在前、海外在后」排序约定；重生成 bundle/79 个产品页/sitemap/feed/API，全量测试与 `--check` 通过
 - **按固化拆分口径处理原 6 条现有条目变更点（75 → 79 个产品）**：独立产品 + 独立协议单列正式条目 `minimax-code`（MiniMax Code 企业版两份专属协议、独立运营主体上海稀宇科技有限公司）；独立产品暂无一手专属条款单列 `monitor=false` 占位条目 `grok-5-beta-api`、`cohere-north-code`、`perplexity-for-engineering`（前端「↪ 无独立政策」，不重复抓取、不计监控异常）；`jetbrains-junie` 切换 `policy_url` 至 JetBrains Air Platform ToS v3.1（2026-12-15 生效，取代 v2.1）并更新默认不训练口径与 timeline；`antigravity` 补第 6 条官方现行文本（2026-12-01 核验）逐字引文与时间线。同步在 `CONTRIBUTING.md`「2. 拆分口径」与 `AGENTS.md` §6 固化长期拆分约定；重生成 bundle/79 个产品页/sitemap/feed/API/README 汇总表，全量校验通过。`jetbrains-junie` 换链触发的下轮 `changed` 需在监控后 `--resolve`
 

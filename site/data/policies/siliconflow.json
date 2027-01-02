@@ -1,7 +1,7 @@
 {
   "id": "siliconflow",
   "name": "硅基流动 SiliconFlow",
-  "company": "北京硅基流动科技股份有限公司",
+  "company": "硅基流动",
   "region": "中国",
   "icon": "🧪",
   "description": "硅基流动 SiliconFlow：API 输入输出仅在当次推理必要且短暂时间内处理，不长期存储、不用于任何预训练/微调/模型训练；交互数据归用户所有；仅收集调用元数据；境内存储；ZDR 口径明确。",

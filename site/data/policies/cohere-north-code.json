@@ -1,7 +1,7 @@
 {
   "id": "cohere-north-code",
   "name": "Cohere North Code",
-  "company": "Cohere Inc.（加拿大）",
+  "company": "Cohere",
   "region": "全球",
   "icon": "🧩",
   "description": "Cohere North Code（2026-12-17 发布的企业级 AI 软件开发平台）：基于 OpenCode/T3 Code 与 cubic 技术，提供模型/工具/命令/MCP 白名单、人工审批、预算上限与审计日志；沿用 Cohere Enterprise Data Commitments（30 天自动删除、可申请 ZDR），专属条款原文待核，monitor=false 占位。",

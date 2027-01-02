@@ -157,6 +157,9 @@ CI 跑 `--scope ci` 不检查它们，但**沿用上次目标结果**（含快�
 - 不要在 `targets` 里写 `toc`/`tob` 键（校验会报错），它们属于 `versions.*`。
 - 不要给 `content_selector` 用带构建 hash 的 class（如 `content-KzCsn4`），
   站点重新构建就失效；用稳定 `id` 或属性包含选择器（`[class*=content]`）。
+- **提交/推送的铁律：不得包含隐私信息与凭据密钥**——个人隐私、API key、token、
+  私钥、本地调试痕迹一律禁止入库（详见 §9「提交与推送铁律」与 `SECURITY.md`）；
+  政策原文中的公开联系方式不算泄漏。
 
 ---
 
@@ -216,8 +219,17 @@ Cloudflare 挑战页 / 登录墙 / 404 / 纯空壳 / 空文档（空文档 = 连
 
 ## 9. 提交前自查清单
 
-**🔒 提交身份铁律（隐私红线，优先级与第 6 节数据红线同级）**：
+**🔒 提交与推送铁律：化名身份 + 隐私泄漏检验（每次 commit / push 前必须执行，优先级与第 6 节数据红线同级）**：
 
+- **隐私泄漏检验（每次 commit / push 必做，不是抽查）**：暂存内容与提交信息
+  必须自检三类泄漏——① 个人隐私（真实姓名、个人邮箱、电话、住址、证件号、
+  IP、账号）；② 凭据与密钥（API key、token、密码、私钥、cookie、会话串、
+  webhook 地址）；③ 内部信息（本机用户名、`/Users/...` 本地路径、调试日志、
+  未公开的内部系统地址）。政策原文（`key_clauses`、监控快照）中的公开联系方式
+  **不算**泄漏。机器强制层：`tests/test_scripts.py` 的 `TestSecretLeakGuard`
+  全仓扫描高置信度凭据模式 / 私人邮箱域名 / 密钥类文件名，CI 每次 push 全量
+  跑——本地 `git add` 后先自检一遍，推送后由 CI 兜底。若发现凭据已泄漏：
+  **立即作废并轮换**，不要指望删提交掩盖，并按 `SECURITY.md` 渠道报告。
 - **身份固定**：所有提交的 author/committer 必须是化名
   `Maverick Ping <13211079+838860610@users.noreply.github.com>`
   （仓库 git config 已配置；换机器/换工具提交前先核对
@@ -232,6 +244,7 @@ Cloudflare 挑战页 / 登录墙 / 404 / 纯空壳 / 空文档（空文档 = 连
 - **推送前自查**：
 
   ```bash
+  git diff --staged | grep -iE "本机用户名|私人邮箱|/Users/|api[_-]?key|token|secret"  # 暂存内容泄漏抽查
   git log origin/main..main --format="%an <%ae> | %cn <%ce>"   # 身份普查
   git log origin/main..main -p | grep -iE "本机用户名|私人邮箱|/Users/"  # 内容抽查
   # 定期全历史回扫（把占位符换成实际要排查的标识）：
@@ -250,3 +263,4 @@ Cloudflare 挑战页 / 登录墙 / 404 / 纯空壳 / 空文档（空文档 = 连
 - [ ] 提交信息用 `feat/fix/docs/chore` 前缀，说明"改了什么、为什么"（`CONTRIBUTING.md` 有格式）
 - [ ] `CHANGELOG.md` 的 `[Unreleased]` 已更新
 - [ ] 提交身份为化名 + noreply 邮箱，提交信息与内容不含任何个人隐私（见上方铁律）
+- [ ] 隐私泄漏检验已执行：`git diff --staged` 人工过目无个人信息/凭据/本地路径，`TestSecretLeakGuard` 扫描通过（本地或 CI）

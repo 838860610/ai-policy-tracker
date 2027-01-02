@@ -1,7 +1,7 @@
 {
   "id": "cohere",
   "name": "Cohere（Command / North）",
-  "company": "Cohere Inc.",
+  "company": "Cohere",
   "region": "全球",
   "icon": "🧭",
   "description": "Cohere 企业大模型 API 与 North：使用条款（2022-09-07 旧版）授予宽泛、不可撤销许可并可向第三方分享 API/Finetuning Data；隐私政策称试用/研究输入输出可能用于研发（去标识化），企业可合同控制训练。",

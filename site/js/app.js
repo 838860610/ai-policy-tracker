@@ -12,10 +12,11 @@
      排序键与 scripts/gen_readme_table.py 的 VENDOR_SORT 保持同步。 */
   var vendorOf = PT.vendorOf;
   var VENDOR_SORT = {
-    "阿里巴巴": "alibaba", "百川智能": "baichuan", "百度": "baidu", "华为": "huawei",
+    "阿里巴巴": "alibaba", "百川智能": "baichuan", "百度": "baidu",
+    "硅基流动": "guijiliu", "华为": "huawei",
     "阶跃星辰": "jieyue", "科大讯飞": "kedaxunfei", "快手": "kuaishou",
     "昆仑万维": "kunlun", "零一万物": "lingyi", "MiniMax": "minimax",
-    "商汤科技": "shangtang", "DeepSeek（深度求索）": "shendu", "腾讯": "tengxun",
+    "网易": "wangyi", "商汤科技": "shangtang", "DeepSeek（深度求索）": "shendu", "腾讯": "tengxun",
     "月之暗面（Moonshot AI）": "yue", "智谱AI": "zhipu", "字节跳动": "zijiedong",
     "Anthropic": "anthropic", "Google": "google", "OpenAI": "openai", "360": "360"
   };

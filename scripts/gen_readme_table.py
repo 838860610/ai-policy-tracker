@@ -40,7 +40,9 @@ def training_status(version):
         return "unknown"
     return policy_logic.training_conclusion(version)
 
-# 厂商归一化：company 字段前缀 → 统一厂商名
+# 厂商归一化：company 字段前缀 → 统一厂商名。
+# 数据层已约定 company 直接使用规范厂商名（见 CONTRIBUTING.md「拆分口径」），
+# 规则表主要作为防呆兜底：历史写法（长法定主体名/带括号后缀）也能归到正确厂商。
 VENDOR_RULES = [
     ("火山引擎", "字节跳动"),
     ("字节跳动", "字节跳动"),
@@ -49,6 +51,7 @@ VENDOR_RULES = [
     ("阿里巴巴", "阿里巴巴"),
     ("百度", "百度"),
     ("深度求索", "DeepSeek（深度求索）"),
+    ("DeepSeek", "DeepSeek（深度求索）"),
     ("OpenAI", "OpenAI"),
     ("Anthropic", "Anthropic"),
     ("Google", "Google"),
@@ -57,13 +60,17 @@ VENDOR_RULES = [
     ("科大讯飞", "科大讯飞"),
     ("快手", "快手"),
     ("MiniMax", "MiniMax"),
+    ("上海稀宇", "MiniMax"),
     ("阶跃星辰", "阶跃星辰"),
     ("昆仑万维", "昆仑万维"),
     ("商汤", "商汤科技"),
+    ("上海禹幻", "商汤科技"),
     ("360", "360"),
     ("华为", "华为"),
     ("百川", "百川智能"),
     ("零一万物", "零一万物"),
+    ("硅基流动", "硅基流动"),
+    ("网易", "网易"),
 ]
 
 # 厂商排序键（拼音），同厂商内按条目 id 稳定排序
@@ -71,6 +78,7 @@ VENDOR_SORT = {
     "阿里巴巴": "alibaba",
     "百川智能": "baichuan",
     "百度": "baidu",
+    "硅基流动": "guijiliu",
     "华为": "huawei",
     "阶跃星辰": "jieyue",
     "科大讯飞": "kedaxunfei",
@@ -78,6 +86,7 @@ VENDOR_SORT = {
     "昆仑万维": "kunlun",
     "零一万物": "lingyi",
     "MiniMax": "minimax",
+    "网易": "wangyi",
     "商汤科技": "shangtang",
     "DeepSeek（深度求索）": "shendu",
     "腾讯": "tengxun",
@@ -168,7 +177,8 @@ def build_table(products):
         lines.append(
             "| {name} | {vendor} | {toc_train} | {opt_out} | {tob_train} | {risk} |".format(
                 name=p.get("name", p["id"]),
-                vendor=p.get("company", "—"),
+                # 厂商列与首页分组一致：输出归一化厂商名，而不是 company 原文
+                vendor=vendor_of(p.get("company", "")) or "—",
                 toc_train=training_cell(toc) if toc else "—",
                 opt_out=opt_out_cell(toc.get("opt_out")),
                 tob_train=training_cell(tob) if tob else "—",

@@ -1,7 +1,7 @@
 {
   "id": "codebuddy",
   "name": "CodeBuddy（AI 编程助手）",
-  "company": "腾讯（腾讯云）",
+  "company": "腾讯",
   "region": "中国",
   "icon": "🧩",
   "description": "腾讯云 AI 编程助手（2026-12-17 隐私保护声明更名为《腾讯云 WorkBuddy Code 隐私保护声明》，官网 workbuddy.cn/code、联系邮箱 workbuddycode@tencent.com）。非代码输入输出默认参与模型优化，退出为设置内「WorkBuddy Code 设置-通用偏好-体验优化计划」开关；代码信息不存储、不用于其他未经授权场景（2.7.3）；个人免费版授予输入输出“模型服务优化”使用权（用户协议4）；企业版接入腾讯统一身份，企业为最终用户数据履行告知义务；2.6.2 浏览器指纹信息移除“用于个性化推荐”括注",

@@ -2811,5 +2811,78 @@ class TestSiteConsistency(unittest.TestCase):
         self.assertIn("policy-change-verify", content)
 
 
+class TestSecretLeakGuard(unittest.TestCase):
+    """隐私泄漏防线（铁律的机器强制层）。
+
+    AGENTS.md §9 与 SECURITY.md「提交与推送的隐私检查」规定：每次 commit/push
+    前必须自检提交内容不含个人隐私与凭据密钥。CI 每次 push 都跑全量测试，
+    本组用例因此等于推送级强制检查。
+
+    设计原则：只匹配高置信度模式（凭据格式、私人邮箱域名、密钥类文件名），
+    不做低置信度泛匹配（如 /Users/ 路径），避免把政策原文中的公开联系方式
+    （客服邮箱、热线等）误判为泄漏；低置信度痕迹由 AGENTS.md §9 的人工自查
+    命令覆盖。
+    """
+
+    # 高置信度凭据格式（公开政策原文中几乎不可能出现）
+    SECRET_PATTERNS = [
+        ("PEM 私钥块", re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----")),
+        ("AWS Access Key ID", re.compile(r"\bAKIA[0-9A-Z]{16}\b")),
+        ("GitHub token", re.compile(r"\bgh[pousr]_[A-Za-z0-9]{30,}\b")),
+        ("Slack token", re.compile(r"\bxox[baprs]-[A-Za-z0-9-]{10,}\b")),
+        ("Google API key", re.compile(r"\bAIza[0-9A-Za-z_-]{30,}\b")),
+        ("OpenAI key", re.compile(r"\bsk-[A-Za-z0-9]{20,}\b")),
+        ("OpenAI project key", re.compile(r"\bsk-proj-[A-Za-z0-9_-]{20,}\b")),
+        ("Stripe live key", re.compile(r"\b[sr]k_live_[A-Za-z0-9]{16,}\b")),
+    ]
+    # 私人邮箱域名：数据里的客服邮箱均为企业/平台域名，出现私人域名即可疑
+    PERSONAL_EMAIL = re.compile(
+        r"@(?:qq|foxmail|gmail|163|126|outlook|hotmail|icloud)\.(?:com|cn)\b", re.I)
+    # 不应入库的密钥/环境文件（按文件名匹配）
+    SECRET_FILENAMES = re.compile(
+        r"^(?:\.env(?:\.[^./]+)?|id_rsa|id_dsa|id_ed25519|id_ecdsa)(?:\.pub)?$"
+        r"|\.(?:pem|p12|pfx|keystore|kdbx)$")
+    # 显式白名单：仅限必须展示禁止模式的规范文档，须写明理由；当前为空
+    ALLOWLIST = set()
+
+    def _tracked_files(self):
+        out = subprocess.run(
+            ["git", "ls-files", "-z"], cwd=BASE_DIR,
+            capture_output=True, check=True)
+        return sorted(p for p in out.stdout.decode("utf-8", "ignore").split("\0") if p)
+
+    def test_no_secret_files_tracked(self):
+        """密钥/环境变量文件不得入库。"""
+        offenders = [p for p in self._tracked_files()
+                     if self.SECRET_FILENAMES.search(os.path.basename(p))]
+        self.assertEqual(offenders, [],
+                         "以下文件疑似密钥/环境文件，禁止入库：%s" % offenders)
+
+    def test_tracked_files_have_no_credential_patterns(self):
+        """全仓库（git track 范围）不得出现高置信度凭据模式。"""
+        hits = []
+        for rel in self._tracked_files():
+            if rel in self.ALLOWLIST:
+                continue
+            path = os.path.join(BASE_DIR, rel)
+            if not os.path.isfile(path):
+                continue
+            with open(path, "rb") as f:
+                raw = f.read()
+            if b"\x00" in raw:
+                continue  # 二进制文件跳过
+            text = raw.decode("utf-8", "ignore")
+            for label, pattern in self.SECRET_PATTERNS:
+                m = pattern.search(text)
+                if m:
+                    hits.append(f"{rel}: {label} ({m.group(0)[:8]}…)")
+            if self.PERSONAL_EMAIL.search(text):
+                m = self.PERSONAL_EMAIL.search(text)
+                hits.append(f"{rel}: 私人邮箱域名（{m.group(0)}）")
+        self.assertEqual(hits, [],
+                         "发现疑似隐私泄漏/凭据入库（处置：凭据立即作废轮换，"
+                         "而不是删提交；详见 SECURITY.md）：%s" % hits)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
