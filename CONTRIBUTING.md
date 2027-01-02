@@ -51,14 +51,33 @@ Questions are welcome via Issues — use the "数据纠错" template if you spot
 4. 如为实质变更：访问官方政策页面，更新 `site/data/policies/{id}.json`，同步 `last_verified` 与 `timeline`
 5. 核实并更新数据后，运行 `.venv/bin/python skills/policy-change-verify/scripts/policy_verify.py --resolve <product_id>` 同时清除队列项和页面告警
 
-### 2. 新增产品
+### 2. 拆分口径：何时单列产品条目（长期约定）
+
+首页与 README 汇总表是**一行对应 `products.json` 的一个 ID**，不是按公司合并展示；`company` 字段仅用于展示和搜索。同一厂商可以同时拥有多个条目（如智谱AI 的 `bigmodel`、`zcode`、`glm-coding-plan`、`zhipu-qingyan` 等 8 条；阶跃星辰的 `yuewen`、`stepfun-api`、`stepcode`）。
+
+判断「产品线发布 / 新协议」该单列还是回填现有条目，按以下三条口径执行：
+
+| 情形 | 处理方式 | 监控 | 示例 |
+|---|---|---|---|
+| **独立面向用户的产品/平台 + 独立政策或协议文件**（含独立运营主体、独立训练/留存/合规条款） | **单列新 ID**，写入独立 `policy_url` 与 `sources[]` | 正常纳入监控（`monitor` 默认为开） | `zcode` vs `bigmodel`、`doubao-api` vs `doubao`、`keling-api` vs `keling-ai`、`minimax-code` vs `minimax` |
+| **独立产品，但暂无独立政策**，按登录方式/套餐沿用已有产品条款 | **仍单列新 ID**，作为占位条目：`policy_url` 指向所沿用的官方政策，`monitor: false`，`sources[]` 记录产品文档且 `monitored: false` | 不重复抓取；前端显示「↪ 无独立政策」徽标，详情页按钮改为「查看沿用政策（无独立政策）」，不计入「未监控」异常 | `stepcode`（沿用 `yuewen` / `stepfun-api`）；`perplexity-for-engineering`、`cohere-north-code`、`grok-5-beta-api`（待补一手条款后转正式监控） |
+| **同一产品的功能/模型/版本迭代**，未形成独立产品形态或独立协议 | **不单列**，在现有条目 `timeline` / 描述中记录；若是替换原协议的版本升级，则切换 `policy_url` 并更新 `versions.*` | 沿用原目标 | Qoder QBot → `qoder-cn`；Claude 5.6 → `claude`；JetBrains Air Platform ToS v3.1 取代 v2.1 → `jetbrains-junie` |
+
+补充原则：
+
+- **以政策文件与产品形态为准，不以公司主体为准**。即使属于同一集团，只要有独立协议与独立条款，就应单列；反之同一协议覆盖多个入口时不重复建条目。
+- **占位条目（`monitor: false`）不是「未公开」**：沿用条款本身是公开且可核验的，只是该产品无专属政策；待其发布独立政策后，改为 `monitor` 开启并替换 `policy_url`，同时在 `timeline` 记录政策上线时间。
+- 新增占位条目同样必须加入 `products.json` 并重新生成全部产物（见下节），否则 sitemap / bundle 与索引不一致会导致 CI 红灯。
+
+### 3. 新增产品
 
 如需添加新的 AI 产品：
 
-1. 在 `site/data/policies/` 下创建 `{id}.json` 详细政策文件（id 用小写英文+连字符，如 `github-copilot.json`）
-2. 在 `site/data/products.json` 的 `products` 数组中加入该 ID（决定展示顺序）
-3. 确保所有必填字段都已填写
-4. 运行 `.venv/bin/python scripts/gen_readme_table.py` 重新生成 README 汇总表
+1. 先按上一节口径确认应「单列正式条目」「单列占位条目」还是「回填现有条目」
+2. 在 `site/data/policies/` 下创建 `{id}.json` 详细政策文件（id 用小写英文+连字符，如 `github-copilot.json`）；独立产品无独立政策时设 `"monitor": false`
+3. 在 `site/data/products.json` 的 `products` 数组中加入该 ID（决定展示顺序；**国内产品排在前面，海外产品排在后面**，组内沿用既有顺序）
+4. 确保所有必填字段都已填写
+5. 运行 `.venv/bin/python scripts/gen_readme_table.py` 重新生成 README 汇总表
 
 ### 增删产品后必须同步生成产物
 
@@ -80,7 +99,7 @@ Questions are welcome via Issues — use the "数据纠错" template if you spot
 
 > 注：`update_status.json` / `pending_verification.json` / `monitor_health.json` / `snapshots/` 由监控脚本每轮按当前索引重建；已删除产品或已移除监控目标的旧快照和队列项会在下一轮监控后清理（`monitor_health.json` 每轮整体重建，目标恢复后条目自动消失）。
 
-### 3. 提交 PR
+### 4. 提交 PR
 
 ```bash
 # 创建分支

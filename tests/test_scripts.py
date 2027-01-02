@@ -1207,7 +1207,7 @@ class TestPolicyLogic(unittest.TestCase):
                 self.assertEqual(v.get("training_status"),
                                  self.pl.infer_training_status(v),
                                  f"{pid}:{tier} 显式 training_status 与推导不一致")
-        self.assertEqual(checked, 99)
+        self.assertEqual(checked, 103)
 
     def test_opt_out_class_mapping(self):
         cases = [

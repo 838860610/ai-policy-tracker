@@ -99,7 +99,7 @@ def vendor_of(company):
 
 
 def sort_key(product, vendor):
-    return (VENDOR_SORT.get(vendor, vendor), product["id"])
+    return (VENDOR_SORT.get(vendor, vendor).lower(), product["id"])
 
 
 def load_products():

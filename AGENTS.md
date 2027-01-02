@@ -55,7 +55,7 @@
 
 | 路径 | 职责 |
 |------|------|
-| `site/data/products.json` | 产品 ID 索引（只定展示顺序，不存数据） |
+| `site/data/products.json` | 产品 ID 索引（只定展示顺序，不存数据；国内在前、海外在后） |
 | `site/data/policies/{id}.json` | **唯一人工真源**：政策字段、版本政策、监控配置、timeline |
 | `site/` | 站点根（`site/index.html` → `/`），含 `data/` `generated/` `js/` `css/` `docs/` `p/` |
 | `site/generated/` | 脚本产物，**入库**（首页与 Pages 直接读取，CI 提交） |
@@ -145,6 +145,7 @@ CI 跑 `--scope ci` 不检查它们，但**沿用上次目标结果**（含快�
 
 ## 6. 改数据的红线
 
+- **产品线拆分口径（长期约定，详见 `CONTRIBUTING.md`「拆分口径」）**：首页一行一个 `products.json` ID，不按公司合并。独立产品 + 独立政策/协议（含独立运营主体或独立条款）→ 单列并正常监控；独立产品但无独立政策、沿用既有条款 → 单列占位条目并设 `monitor: false`（前端显示「↪ 无独立政策」，不重复抓取、不计监控异常，如 `stepcode`）；同产品功能/模型迭代 → 不单列，记入 `timeline`；原协议版本替换 → 切换现有条目的 `policy_url` 与 `versions.*`。不要把「同公司」当作不单列的理由，也不要把「沿用条款的占位条目」误判为「未公开」。
 - **`key_clauses` 必须是政策原文摘录**，不要写评述、核对记录、占位文字；
   核实过程写进可选的 `verification_notes`。
 - 改 `policy_url` / `policy_link` 等 URL → 该目标会报 `changed` 进待核实队列，

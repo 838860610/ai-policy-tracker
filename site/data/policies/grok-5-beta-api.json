@@ -1,0 +1,61 @@
+{
+  "id": "grok-5-beta-api",
+  "name": "Grok 5 Beta API",
+  "company": "SpaceX Super Intelligence LLC（原 xAI）",
+  "region": "美国",
+  "icon": "🚀",
+  "description": "Grok 5 Beta API（2026-12-31 面向选定企业团队开放，576k 上下文）：企业 Beta 明确未经订单表（Order Form）许可不得用模型输出训练其他 AI 系统；专属企业条款一手原文待补，当前按占位条目沿用 x.ai 企业条款/AUP，monitor=false。",
+  "product_url": "https://x.ai/",
+  "policy_url": "https://x.ai/legal/privacy-policy",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "tob": {
+      "label": "企业 Beta（沿用 x.ai 条款，专属条款待补）",
+      "used_for_training": true,
+      "training_status": "unknown",
+      "training_note": "专属企业条款未取得一手原文，训练口径未明示；暂沿用 `xai-grok` 的 x.ai 条款/AUP 作为占位，设 monitor=false 避免重复抓取。企业 Beta 另行明确：未经 Order Form 明确许可，不得使用模型输出训练其他 AI 系统（用户侧限制，不代表平台侧训练承诺）。",
+      "default_state": "未明示（企业 Beta 专属训练条款待核）",
+      "opt_out": "未明示",
+      "opt_out_method": "专属企业条款待核；消费者档的登录状态开关不必然适用于企业 Beta",
+      "deidentified": false,
+      "data_retention": "未明确（专属企业条款待核；沿用 x.ai 企业协议与 DPA）",
+      "copyright": "未明确（企业 Beta 条款待核）",
+      "other_uses": "提供企业 Beta 模型推理；禁止未经 Order Form 许可用输出训练其他 AI 系统",
+      "risk_level": "yellow",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": false
+      },
+      "key_clauses": [
+        "When logged into our Service, you can select whether or not you want us to use your User Content to improve our products and services and train our models.（沿用 x.ai Consumer Terms 4；Grok 5 Beta API 企业条款待补）"
+      ],
+      "policy_link": "https://x.ai/legal/privacy-policy",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "toc_note": "仅面向选定企业团队开放的 Beta API，无个人消费者档；占位条目沿用 x.ai 条款。",
+  "timeline": [
+    {
+      "date": "2026-12-31",
+      "event": "Grok 5 Beta API 向选定企业团队开放（公开报道）：企业条款禁止未经 Order Form 明确许可用模型输出训练其他 AI 系统"
+    }
+  ],
+  "analysis_summary": "Grok 5 Beta API 企业线单列占位条目（monitor=false）：已核实的硬约束为禁止用输出训练其他 AI 系统（除非订单表许可）；平台侧训练与留存口径待一手企业条款补证。",
+  "key_findings": [
+    "按独立产品口径与 `xai-grok` 并列展示；消费者隐私政策与消费者条款仍由 `xai-grok` 覆盖。",
+    "一手企业条款链接未核实，故设 monitor=false 占位，不计「未监控」异常；补证后转正式监控。"
+  ],
+  "recommendations": [
+    "企业使用前索取并核对 Grok 5 Beta Order Form 与企业条款原文，确认输出训练限制与数据留存。",
+    "不要用 Beta 输出训练或蒸馏其他模型，除非订单表明确许可。"
+  ],
+  "monitor": false,
+  "sources": [
+    {
+      "id": "beta_launch_report",
+      "role": "news",
+      "url": "https://runtimewire.com/article/spacex-bars-grok-5-beta-customers-from-training-other-ai-on-its-outputs",
+      "monitored": false
+    }
+  ]
+}

@@ -16,9 +16,6 @@
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/qwenwork.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/bailian.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/deepseek.html</loc></url>
-  <url><loc>https://838860610.github.io/ai-policy-tracker/p/chatgpt.html</loc></url>
-  <url><loc>https://838860610.github.io/ai-policy-tracker/p/claude.html</loc></url>
-  <url><loc>https://838860610.github.io/ai-policy-tracker/p/gemini.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/wenxin-yiyan.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/qianfan.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/comate.html</loc></url>
@@ -28,7 +25,6 @@
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/bigmodel.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/autoclaw.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/aminer.html</loc></url>
-  <url><loc>https://838860610.github.io/ai-policy-tracker/p/zai.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/zcode.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/kimi.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/xunfei-xinghuo.html</loc></url>
@@ -48,6 +44,17 @@
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/nano-ai.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/qihoo-zhinao.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/xiaoyi.html</loc></url>
+  <url><loc>https://838860610.github.io/ai-policy-tracker/p/siliconflow.html</loc></url>
+  <url><loc>https://838860610.github.io/ai-policy-tracker/p/cysuo.html</loc></url>
+  <url><loc>https://838860610.github.io/ai-policy-tracker/p/huawei-codearts.html</loc></url>
+  <url><loc>https://838860610.github.io/ai-policy-tracker/p/codewave.html</loc></url>
+  <url><loc>https://838860610.github.io/ai-policy-tracker/p/xiaohuanxiong.html</loc></url>
+  <url><loc>https://838860610.github.io/ai-policy-tracker/p/stepcode.html</loc></url>
+  <url><loc>https://838860610.github.io/ai-policy-tracker/p/minimax-code.html</loc></url>
+  <url><loc>https://838860610.github.io/ai-policy-tracker/p/chatgpt.html</loc></url>
+  <url><loc>https://838860610.github.io/ai-policy-tracker/p/claude.html</loc></url>
+  <url><loc>https://838860610.github.io/ai-policy-tracker/p/gemini.html</loc></url>
+  <url><loc>https://838860610.github.io/ai-policy-tracker/p/zai.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/xai-grok.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/meta-ai.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/mistral.html</loc></url>
@@ -59,8 +66,6 @@
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/together-ai.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/fireworks-ai.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/replicate.html</loc></url>
-  <url><loc>https://838860610.github.io/ai-policy-tracker/p/siliconflow.html</loc></url>
-  <url><loc>https://838860610.github.io/ai-policy-tracker/p/cysuo.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/gate-ai.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/cursor.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/github-copilot.html</loc></url>
@@ -68,14 +73,13 @@
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/devin.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/replit.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/antigravity.html</loc></url>
-  <url><loc>https://838860610.github.io/ai-policy-tracker/p/huawei-codearts.html</loc></url>
-  <url><loc>https://838860610.github.io/ai-policy-tracker/p/codewave.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/opencode.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/sakana-code.html</loc></url>
-  <url><loc>https://838860610.github.io/ai-policy-tracker/p/xiaohuanxiong.html</loc></url>
-  <url><loc>https://838860610.github.io/ai-policy-tracker/p/stepcode.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/kiro.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/p/jetbrains-junie.html</loc></url>
+  <url><loc>https://838860610.github.io/ai-policy-tracker/p/grok-5-beta-api.html</loc></url>
+  <url><loc>https://838860610.github.io/ai-policy-tracker/p/cohere-north-code.html</loc></url>
+  <url><loc>https://838860610.github.io/ai-policy-tracker/p/perplexity-for-engineering.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/docs/methodology.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/docs/update-monitoring.html</loc></url>
   <url><loc>https://838860610.github.io/ai-policy-tracker/docs/data-pipeline.html</loc></url>

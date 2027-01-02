@@ -10,7 +10,7 @@
 
 ## 功能特性
 
-- **对比表格**：一目了然地查看 75 款主流 AI 产品（国内 49 + 海外 26）的数据使用政策
+- **对比表格**：一目了然地查看 79 款主流 AI 产品（国内 50 + 海外 29）的数据使用政策
 - **ToC/ToB 对比**：首页同时展示个人版和企业版，详情页可在两个版本间切换
 - **风险等级标注**：绿色（低风险）、黄色（中风险）、红色（高风险）直观标注，支持按风险筛选
 - **搜索**：支持按产品名称或公司搜索
@@ -147,9 +147,9 @@ ai-policy-tracker/
 ## 对比汇总表
 
 <!-- TABLE:START -->
-**风险分布**（按个人版条款，共 75 款）：🔴 高风险 22 款 · 🟡 中风险 33 款 · 🟢 低风险 0 款 · 未评定 20 款
+**风险分布**（按个人版条款，共 79 款）：🔴 高风险 23 款 · 🟡 中风险 33 款 · 🟢 低风险 0 款 · 未评定 23 款
 
-国内平台（49 款产品，按厂商拼音排序）：
+国内平台（50 款产品，按厂商拼音排序）：
 
 | 产品 | 厂商 | 个人版训练 | 退出机制 | 企业版训练 | 风险等级 |
 |------|------|-----------|---------|-----------|---------|
@@ -199,39 +199,43 @@ ai-policy-tracker/
 | 即梦 AI（Dreamina） | 字节跳动（脸萌科技） | ✅ 是（可退出） | 联系关闭（仅限模型优化用途） | ✅ 是（可退出） | 🔴 高 |
 | Trae（AI IDE） | 字节跳动 | ✅ 是 | 指引路径 | ❌ 否 | 🟡 中 |
 | 商汤小浣熊 RaccoonWork（代码小浣熊 / 办公小浣熊） | 上海禹幻科技有限公司（商汤科技关联） | ❌ 默认否 | — | — | 🟡 中 |
+| MiniMax Code 企业版 | 上海稀宇科技有限公司（MiniMax） | — | — | ⚠️ 疑似是 | — |
 | 百度词元所（Cysuo / Token Exchange） | 北京百度网讯科技有限公司（百度智能云） | — | — | ⚠️ 疑似是 | — |
 | 硅基流动 SiliconFlow | 北京硅基流动科技股份有限公司 | — | — | ❌ 否 | — |
 | 网易 CodeWave（SDD） | 杭州网易智企科技有限公司 | — | — | ❓ 未明确 | — |
 
-海外平台（26 款产品，按厂商排序）：
+海外平台（29 款产品，按厂商排序）：
 
 | 产品 | 厂商 | 个人版训练 | 退出机制 | 企业版训练 | 风险等级 |
 |------|------|-----------|---------|-----------|---------|
 | Amazon Bedrock / Nova / Ergo（AWS） | Amazon Web Services, Inc. | — | — | ❓ 未明确 | — |
 | Kiro（AWS） | Amazon Web Services, Inc. | — | — | ❓ 未明确 | — |
 | OpenCode | Anomaly（OpenCode） | ❌ 否 | — | — | 🟡 中 |
+| Claude | Anthropic | ✅ 是（可退出） | ✅ 支持 | ❌ 否 | 🔴 高 |
 | Cursor | Anysphere, Inc. | ❌ 否 | — | — | 🟡 中 |
 | Devin（Cognition） | Cognition AI, Inc. | ✅ 是（可退出） | ✅ 支持 | ❌ 否 | 🔴 高 |
 | Windsurf（Cognition） | Cognition AI, Inc. | ✅ 是（可退出） | ✅ 支持 | — | 🔴 高 |
 | Cohere（Command / North） | Cohere Inc. | — | — | ⚠️ 疑似是 | — |
+| Cohere North Code | Cohere Inc.（加拿大） | — | — | ⚠️ 疑似是 | — |
 | Fireworks AI | Fireworks.ai, Inc. | — | — | ❌ 否 | — |
 | Gate.AI | Gate（巴拿马） | — | — | ❌ 否 | — |
 | GitHub Copilot | GitHub, Inc.（Microsoft） | ✅ 是（可退出） | ✅ 支持 | ❌ 否 | 🔴 高 |
-| JetBrains Junie | JetBrains s.r.o. | ✅ 是（可退出） | ✅ 支持 | — | 🟡 中 |
+| Google Antigravity | Google LLC | ✅ 是（可退出） | ✅ 支持 | ❌ 否 | 🔴 高 |
+| Gemini | Google | ✅ 是（可退出） | 设置开关（对话训练、音频/Live 改进分设） | ❌ 否 | 🟡 中 |
+| JetBrains Junie | JetBrains s.r.o. | ❌ 默认否 | 无需退出（明确同意才可开启） | — | 🟡 中 |
 | Meta AI / Meta Model API（Muse） | Meta Platforms, Inc. | ✅ 是（可退出） | 未明示退出机制 | ✅ 是 | 🔴 高 |
 | Microsoft Copilot（个人版 / Microsoft 365 Copilot） | Microsoft Corporation | ✅ 是（可退出） | ✅ 支持 | ❌ 否 | 🟡 中 |
 | Mistral AI（Le Chat / Vibe / La Plateforme） | Mistral AI | ✅ 是（可退出） | ✅ 支持 | ❌ 否 | 🟡 中 |
+| ChatGPT | OpenAI | ✅ 是（可退出） | ✅ 支持 | ❌ 否 | 🔴 高 |
 | OpenRouter | OpenRouter, Inc. | — | — | ✅ 是（可退出） | — |
 | Perplexity（含 Perplexity for Engineering） | Perplexity AI, Inc. | ✅ 是（可退出） | 未明示退出机制 | — | 🔴 高 |
+| Perplexity for Engineering | Perplexity AI, Inc. | ✅ 是（可退出） | 未明示退出机制 | — | 🔴 高 |
 | Replicate | Replicate, LLC | — | — | ⚠️ 疑似是 | — |
 | Replit（Agent / App Builder） | Replit, Inc. | ⚠️ 疑似是 | 未明示退出机制 | — | 🔴 高 |
 | Sakana Code（Sakana AI） | Sakana AI K.K. | ✅ 是（可退出） | ✅ 支持 | — | 🔴 高 |
+| Grok 5 Beta API | SpaceX Super Intelligence LLC（原 xAI） | — | — | ❓ 未明确 | — |
 | Grok（xAI / SpaceX Super Intelligence） | SpaceX Super Intelligence LLC（原 xAI） | ✅ 是（可退出） | ✅ 支持 | — | 🟡 中 |
 | Together AI | Together Computer, Inc. | — | — | ❌ 否 | — |
-| Claude | Anthropic | ✅ 是（可退出） | ✅ 支持 | ❌ 否 | 🔴 高 |
-| Google Antigravity | Google LLC | ✅ 是（可退出） | ✅ 支持 | ❌ 否 | 🔴 高 |
-| Gemini | Google | ✅ 是（可退出） | 设置开关（对话训练、音频/Live 改进分设） | ❌ 否 | 🟡 中 |
-| ChatGPT | OpenAI | ✅ 是（可退出） | ✅ 支持 | ❌ 否 | 🔴 高 |
 | Z.ai（智谱全球 AI 助手） | 智谱AI | ✅ 是（可退出） | ✅ 支持 | ❌ 否 | 🟡 中 |
 <!-- TABLE:END -->
 
@@ -286,7 +290,7 @@ python3 -m venv .venv
 
 站点若在 GitHub runner 上**根本连不上**（连接层失败，而非 JS 挑战），可用 `monitor_scope: "local"` 标记，改由 `./scripts/local_monitor.sh` 在本地跑并以本地结果为准；CI 用 `--scope ci` 跳过它们，但会**沿用上次目标状态**（含快照引用与 `last_checked`），仅加 `skipped_this_run`。本地 `--scope local` 反过来沿用所有非 local 目标，不把 CI 已检查目标重新标为本轮未检查；本地轮次只更新 `meta.last_local_run`，保留 `meta.last_run` 作为最近完整 CI 时间。两个方向都不会清空状态或 pending，健康连续轮次与 `last_seen` 不虚增，也不会把覆盖率写缩水或误删快照。页面把 local 目标的 CI 跳过显示为“由本地监控负责”，不再计作监控异常。
 
-**当前在用 1 个 local 目标**：`codewave:main`（网易 CodeWave 隐私政策页在 GitHub runner 上 TLS/连接层被拒，改由本地 Playwright 渲染并跑 `./scripts/local_monitor.sh`）；其余 107 个目标在 CI 监控（75 款产品，另 1 款 `stepcode` 为无独立政策的占位条目，标记 `monitor: false`）。原 `trae:main`（个人版隐私政策）曾因入口 `www.trae.cn/privacy-policy` 对美国 runner 出口 IP 返回 403 而标为 local；实测该 403 来自字节自有 CDN（无 `cf-ray`、非 Cloudflare 挑战页），但该 URL 会 302 重定向到 `https://docs.trae.cn/ide_privacy-policy`，后者在 runner 上 `requests` 即可正常抓取完整正文。2026-12-02 已换源至新 URL 并取消 local 标记，回归 CI——**遇连接层失败时，先排查能否换到静态可读的等价入口，再考虑 local**。`monitor_scope: local` 作为备用机制保留。
+**当前在用 1 个 local 目标**：`codewave:main`（网易 CodeWave 隐私政策页在 GitHub runner 上 TLS/连接层被拒，改由本地 Playwright 渲染并跑 `./scripts/local_monitor.sh`）；其余 109 个目标在 CI 监控（75 款产品；另 4 款 `stepcode`、`grok-5-beta-api`、`cohere-north-code`、`perplexity-for-engineering` 为无独立政策的占位条目，标记 `monitor: false`）。原 `trae:main`（个人版隐私政策）曾因入口 `www.trae.cn/privacy-policy` 对美国 runner 出口 IP 返回 403 而标为 local；实测该 403 来自字节自有 CDN（无 `cf-ray`、非 Cloudflare 挑战页），但该 URL 会 302 重定向到 `https://docs.trae.cn/ide_privacy-policy`，后者在 runner 上 `requests` 即可正常抓取完整正文。2026-12-02 已换源至新 URL 并取消 local 标记，回归 CI——**遇连接层失败时，先排查能否换到静态可读的等价入口，再考虑 local**。`monitor_scope: local` 作为备用机制保留。
 
 抓取方式支持按目标配置：`targets.main` / `versions.*` / `sources[]` 条目可单独设置 `fetch_method`（`requests` / `browser`）、`content_selector`、`wait_for_selector`、`min_body_chars`、`monitor_scope`，不需要为一个站点把整产品都切成浏览器抓取。默认使用 `requests`，仅配置为 `browser` 的目标启用 Playwright，不会自动兜底，也不承诺零漏报。`--no-browser` 混合产品只检查 requests 目标，被跳过的 browser 目标沿用旧状态；整产品全 browser 时也沿用旧目标状态，只有从未检查过时才产品级 `skipped`。`--products` / `--only` 局部重试合并旧状态、标记未检查目标且不清理孤儿快照，不等于完成全量监控。处置流程：
 

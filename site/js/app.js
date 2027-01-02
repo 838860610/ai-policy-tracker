@@ -291,15 +291,19 @@
       return;
     }
 
-    // 按厂商分组，厂商按拼音排序，组内按 id
+    // 按厂商分组：国内厂商排在海外之前，同组内按拼音/字母排序；组内产品沿用索引顺序
     var groups = {};
     var order = {};
+    var domestic = {};
     filtered.forEach(function (p) {
       var v = vendorOf(p.company);
       (groups[v] = groups[v] || []).push(p);
-      order[v] = VENDOR_SORT[v] || v;
+      order[v] = String(VENDOR_SORT[v] || v).toLowerCase();
+      if (p.region === "中国") domestic[v] = true;
     });
     var vendors = Object.keys(groups).sort(function (a, b) {
+      var da = domestic[a] ? 0 : 1, db = domestic[b] ? 0 : 1;
+      if (da !== db) return da - db;
       return order[a] < order[b] ? -1 : order[a] > order[b] ? 1 : 0;
     });
 

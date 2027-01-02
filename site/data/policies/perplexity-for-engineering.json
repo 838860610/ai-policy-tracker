@@ -1,0 +1,63 @@
+{
+  "id": "perplexity-for-engineering",
+  "name": "Perplexity for Engineering",
+  "company": "Perplexity AI, Inc.",
+  "region": "美国",
+  "icon": "🛠️",
+  "description": "Perplexity for Engineering（2026-12-17 上线）：随 Pro/Max 与自服务 Enterprise 提供的多模型编码智能体（macOS App/CLI、Code Mode、Teammates）；无独立条款，按订阅档沿用 Perplexity 消费者隐私声明或 Enterprise 条款/DPA，monitor=false 占位由 `perplexity` 覆盖监控。",
+  "product_url": "https://www.perplexity.ai/",
+  "policy_url": "https://www.perplexity.ai/hub/legal/privacy-notice",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "toc": {
+      "label": "Pro / Max 订阅（沿用 Perplexity 消费者隐私声明）",
+      "used_for_training": true,
+      "training_status": "default_on_opt_out",
+      "training_note": "无独立条款，沿用 `perplexity` 消费者隐私声明（2027-01-01）：prompts/queries/uploads 与输出可能用于「改进或创建服务与产品，包括我们的 AI 模型」，未提供独立训练退出开关，仅一般同意撤回/删除账户等权利。若以 Enterprise/API 订阅使用，则适用 Enterprise Terms 与 DPA（企业数据不入训、上传文件 7 天删除）。",
+      "default_state": "默认可能用于改进/创建 AI 模型（消费者档；企业档不入训）",
+      "opt_out": "未明示退出机制",
+      "opt_out_method": "消费者隐私声明无独立训练退出开关，仅提供同意撤回、反对/限制处理、删除账户等一般权利；企业档依 DPA",
+      "deidentified": false,
+      "data_retention": "消费者档按隐私声明必要期限；Enterprise/API 上传文件 7 天删除（沿用 `perplexity`）",
+      "copyright": "按现有 Perplexity 条款（沿用 `perplexity`）",
+      "other_uses": "提供编码智能体服务、改进或创建服务与产品（含 AI 模型）",
+      "risk_level": "red",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": false
+      },
+      "key_clauses": [
+        "Improve or create services and products, including our AI models.（沿用 Perplexity Privacy Notice · How We Use Data，Last updated 2027-01-01）",
+        "This notice does not apply to data collected through Perplexity's Enterprise and API offerings where we act as a service provider or processor（沿用 Perplexity Privacy Notice · Scope，Last updated 2027-01-01）",
+        "We do not use the content of emails to create, train, improve, or fine-tune AI models.（沿用 Perplexity Privacy Notice · Email Assistant，Last updated 2027-01-01）"
+      ],
+      "policy_link": "https://www.perplexity.ai/hub/legal/privacy-notice",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "tob_note": "Enterprise/API 订阅适用 Perplexity Enterprise Terms 与 DPA（企业数据不入训、上传文件 7 天删除），由现有 `perplexity` 条目监控覆盖。",
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "event": "Perplexity for Engineering 上线（公开报道）：macOS App 与 CLI、Code Mode、中途切换模型、12 个工程 Teammates，沿用现有消费者/企业条款"
+    }
+  ],
+  "analysis_summary": "Perplexity for Engineering 独立占位条目（monitor=false）：无独立条款，按订阅档沿用 `perplexity` 消费者隐私声明（可能用于模型改进且无独立退出开关）或 Enterprise DPA（不入训）。",
+  "key_findings": [
+    "按独立产品口径与 `perplexity` 并列展示，政策正文仍由 `perplexity` 监控覆盖，不重复抓取。",
+    "训练口径随订阅分档相反：Pro/Max 走消费者隐私声明；Enterprise/API 走 DPA 不入训。"
+  ],
+  "recommendations": [
+    "处理私有代码时优先使用 Enterprise/API 订阅并核对 DPA，避免消费者档数据进入模型改进用途。",
+    "若后续发布 Engineering 专属条款，改 monitor 为开并替换 policy_url。"
+  ],
+  "monitor": false,
+  "sources": [
+    {
+      "id": "launch_report",
+      "role": "news",
+      "url": "https://testedactually.com/news/perplexity-for-engineering-launch",
+      "monitored": false
+    }
+  ]
+}

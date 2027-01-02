@@ -9,6 +9,11 @@
 
 ## [Unreleased]
 
+### Changed
+
+- **页面排序改为国内优先、海外靠后**：`site/data/products.json` 按地区稳定重排（中国 50 款在前、美国/全球 29 款在后，组内保持原顺序）；首页 `site/js/app.js` 厂商分组排序增加地区桶（含国内产品的厂商组优先，组内厂商按拼音/字母排序，海外厂商名统一小写比较，修正 Anthropic/Google/OpenAI 排在 SpaceX 之后的问题）；`scripts/gen_readme_table.py` 海外排序键同步小写化，README 海外表顺序与页面一致；`ASSET_VERSION` 递增并在 `CONTRIBUTING.md`、`AGENTS.md` 记录「国内在前、海外在后」排序约定；重生成 bundle/79 个产品页/sitemap/feed/API，全量测试与 `--check` 通过
+- **按固化拆分口径处理原 6 条现有条目变更点（75 → 79 个产品）**：独立产品 + 独立协议单列正式条目 `minimax-code`（MiniMax Code 企业版两份专属协议、独立运营主体上海稀宇科技有限公司）；独立产品暂无一手专属条款单列 `monitor=false` 占位条目 `grok-5-beta-api`、`cohere-north-code`、`perplexity-for-engineering`（前端「↪ 无独立政策」，不重复抓取、不计监控异常）；`jetbrains-junie` 切换 `policy_url` 至 JetBrains Air Platform ToS v3.1（2026-12-15 生效，取代 v2.1）并更新默认不训练口径与 timeline；`antigravity` 补第 6 条官方现行文本（2026-12-01 核验）逐字引文与时间线。同步在 `CONTRIBUTING.md`「2. 拆分口径」与 `AGENTS.md` §6 固化长期拆分约定；重生成 bundle/79 个产品页/sitemap/feed/API/README 汇总表，全量校验通过。`jetbrains-junie` 换链触发的下轮 `changed` 需在监控后 `--resolve`
+
 ### Fixed
 
 - **核实 2026-12-21 监控轮 20 项待变更并修复 Z.ai 抓取降级**：13 个产品 20 个目标经 diff 与线上原文核实，实质更新入库（腾讯元宝运营活动条款 1.8.1–1.8.4；ima 专属 copilot 与 AI 速记/声纹；WorkBuddy 隐私指引设置入口/个性化推荐/套餐积分；CodeBuddy 更名 WorkBuddy Code；Trae 运营主体变更为北京春田知韵；扣子更名 TRAE 轻量版并新增账号关联；Gemini 个人版新增 Google 信息/主动帮助、企业版标准团队方案与 Notebook 留存；可灵AI 运营主体与 1.2.2 模型训练/优化表述、用户协议 10.1.2/10.1.4；可灵 API 付费协议重写并新增 API 隐私政策监控源；MiniMax 海螺设备标识/时限调整、开放平台新增 1.11.2 去标识化训练条款与用户协议 AI 标识规则；SkyProduction 运营主体变更），噪音项（ChatGPT 措辞/重译、Gemini 主站 UI 残留、阶跃 .md frontmatter、WorkBuddy 服务协议更名）按非实质处理；`zai:main` 由 SPA 空壳 `chat.z.ai` 换源至 `docs.z.ai/legal-agreement/terms-of-use`（2026-12-05 版），健康队列清零；`keling-api` 新增 `source_api_privacy` 监控源（目标数 70→71，文档同步），全部 `--resolve` 清零并重新生成产物

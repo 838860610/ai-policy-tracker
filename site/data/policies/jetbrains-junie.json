@@ -4,58 +4,63 @@
   "company": "JetBrains s.r.o.",
   "region": "全球",
   "icon": "🧠",
-  "description": "JetBrains Junie 编程智能体（JetBrains AI）：AI 条款承诺不训练除非同意，但产品数据通知称详细代码相关数据可用于训练（个人非商业可能默认收集，商业须明确同意，保留 1 年）；AI 条款仍为 EAP 版本（2025-05-19）。",
+  "description": "JetBrains Junie 编程智能体（JetBrains Air Platform ToS v3.1，2026-12-15 生效）：承诺除非用户明确同意，不使用 Inputs/Data/Outputs/Suggestions 训练可提取用户内容的语言模型，AI 子承包商承担同等义务；假名化行为数据（不含输入/输出内容）可用于产品改进，EAP 需同意增强遥测；Product Data Collection Notice v1.5 的详细代码相关数据口径仍需并行核对。",
   "product_url": "https://www.jetbrains.com/junie/",
-  "policy_url": "https://www.jetbrains.com/legal/docs/terms/jetbrains-ai/",
+  "policy_url": "https://www.jetbrains.com/legal/docs/terms/jetbrains-ai-release",
   "last_verified": "2027-01-02",
   "versions": {
     "toc": {
-      "label": "个人/组织（JetBrains AI 条款）",
-      "used_for_training": true,
-      "training_status": "default_on_opt_out",
-      "training_note": "AI 条款承诺不将 Inputs/Data/Outputs 用于训练 JetBrains AI，除非用户同意；但产品数据通知称详细代码相关数据（含发送给 LLM 的完整输入与响应）可用于产品改进和训练 AI 模型，商业用户须事先明确知情同意（组织需公司级许可），个人非商业可能默认收集，保留 1 年——两套官方文件存在口径张力。",
-      "default_state": "口径冲突：AI 条款承诺不训练除非同意；产品数据通知称详细代码数据可用于训练（个人非商业可能默认收集）",
-      "opt_out": "设置开关",
-      "opt_out_method": "在产品设置中关闭详细代码相关数据共享；商业用户须事先明确知情同意，组织需公司级许可",
+      "label": "个人/组织（JetBrains Air Platform ToS v3.1）",
+      "used_for_training": false,
+      "training_status": "default_off_opt_in",
+      "training_note": "v3.1 §4(d) 承诺除非用户明确同意，不使用 Inputs、Data、Outputs、Suggestions 训练任何可从中提取用户内容的语言模型；§4(e) 要求 AI Subcontractors 承担同等不训练义务；§4(c) 允许使用不含输入/输出/建议内容的假名化行为数据做产品改进，安全/AUP 监控可有限期存储相关内容；EAP 版本需明确同意增强遥测，不同意须立即停用。Product Data Collection Notice v1.5 的“详细代码相关数据可用于训练”口径仍需并行复核。",
+      "default_state": "默认不训练（除非用户明确同意；EAP 另需同意增强遥测）",
+      "opt_out": "无需退出（明确同意才可开启）",
+      "opt_out_method": "默认不训练，无需退出；如曾明确同意训练须按官方渠道撤回；不同意 EAP 增强遥测须立即停用 EAP 版本",
       "deidentified": true,
-      "data_retention": "详细代码相关数据保留 1 年；输入输出由 AI 服务提供商有限期存储；其他按 DPA/隐私声明；数据存 EEA",
-      "copyright": "用户保留输入权利；输出按条款",
-      "other_uses": "提供 AI 功能、产品改进、模型训练（须同意/特定许可）",
+      "data_retention": "Cloud Sessions 数据不保证保存任何特定期限，用户须及时在 JetBrains 服务之外自行备份；安全与 AUP 监控下可有限期存储；支持请求数据保密并按支持目的处理；Product Data Collection Notice v1.5 对详细代码相关数据仍载 1 年留存（待复核是否同步修订）。",
+      "copyright": "用户保留 Inputs 与 Data 的所有权及知识产权；Suggestions 与 Outputs 视为用户 Data，JetBrains 不主张权利",
+      "other_uses": "提供 JetBrains Air Platform 服务、安全与 AUP 监控、法律合规、基于不含输入/输出/建议内容的假名化行为数据改进产品",
       "risk_level": "yellow",
       "criteria": {
         "retention_clear_30": false,
         "copyright_user": true
       },
       "key_clauses": [
-        "We undertake that We will not use Your Inputs, Data, and Outputs for training JetBrains AI unless You agree to it.（JetBrains AI EAP Terms of Service §5(c)，Effective 2025-05-19）",
-        "Detailed code-related data can be used for product improvement and training AI models. We do not collect Detailed code-related data from our commercial users unless explicit, informed consent has been obtained in advance.（Product Data Collection and Usage Notice §1(f)，Version 1.5，2026-06-01）",
-        "We apply a 1-year data retention period for this data.（Product Data Collection and Usage Notice §1(f)）"
+        "We undertake that We will not use Your Inputs, Data, Outputs, and Suggestions to train any language models that generate code, text, or another type of data from which Your Inputs, Data, Outputs, or Suggestions could be extracted, unless You expressly agree to it.（JetBrains Air Platform Terms of Service v3.1 §4(d)，Effective 2026-12-15）",
+        "We will ensure that all AI Subcontractors commit not to use Your Inputs, Data, Outputs, and Suggestions for the training of their AI models at least to the same extent as We commit not to do so under these Terms.（JetBrains Air Platform Terms of Service v3.1 §4(e)，Effective 2026-12-15）",
+        "The usage data used for this purpose does not include the content of Your Inputs, Outputs, or Suggestions.（JetBrains Air Platform Terms of Service v3.1 §4(c)(i)，Effective 2026-12-15）",
+        "Detailed code-related data can be used for product improvement and training AI models. We do not collect Detailed code-related data from our commercial users unless explicit, informed consent has been obtained in advance.（Product Data Collection and Usage Notice §1(f)，Version 1.5，2026-06-01；与 v3.1 并行复核）"
       ],
-      "policy_link": "https://www.jetbrains.com/legal/docs/terms/jetbrains-ai/",
+      "policy_link": "https://www.jetbrains.com/legal/docs/terms/jetbrains-ai-release",
       "last_verified": "2027-01-02"
     }
   },
   "timeline": [
     {
-      "date": "2025-05-19",
-      "event": "JetBrains AI EAP Terms of Service v2.0 生效"
+      "date": "2026-12-15",
+      "event": "JetBrains Air Platform Terms of Service v3.1 生效，取代 JetBrains AI ToS v2.1（2025-09-30）与 AI Credits Terms v1.0；新增 Agentic Behavior / AI Agent / AI Credit 定义，§4(d) 明确默认不训练（除非明示同意），§4(e) 要求 AI 子承包商同等不训练"
     },
     {
       "date": "2026-06-01",
       "event": "Product Data Collection Notice v1.5 更新"
+    },
+    {
+      "date": "2025-05-19",
+      "event": "JetBrains AI EAP Terms of Service v2.0 生效"
     }
   ],
-  "analysis_summary": "JetBrains Junie 编程智能体（JetBrains AI）：AI 条款承诺不训练除非同意，但产品数据通知称详细代码相关数据可用于训练（个人非商业可能默认收集，商业须明确同意，保留 1 年）；AI 条款仍为 EAP 版本（2025-05-19）。",
+  "analysis_summary": "JetBrains Junie 编程智能体：Air Platform ToS v3.1（2026-12-15）明确默认不训练除非用户明示同意，并要求子承包商同等承诺；假名化行为数据不含输入/输出内容可用于产品改进；Product Data Collection Notice v1.5 的详细代码相关数据口径仍需并行复核。",
   "key_findings": [
-    "AI 条款：不训练除非同意；但产品数据通知允许详细代码相关数据用于训练（个人非商业可能默认收集）——两套文件口径存在张力，需核实是否同一数据流。",
-    "详细代码相关数据保留 1 年；输入输出由 AI 服务提供商有限期存储；其他按 DPA 与隐私声明。",
-    "新增：现有清单无 JetBrains。AI 条款仍是 EAP 版本，需确认 GA 正式条款；合并时标注“不训练承诺 vs 详细代码数据可用于训练”的冲突。"
+    "协议版本替换：Air Platform ToS v3.1 取代原 EAP 条款 v2.1 与 AI Credits Terms v1.0，默认不训练承诺写入 §4(d)，显著缓解此前 EAP 条款滞后问题。",
+    "§4(c) 允许假名化行为数据（不含输入/输出/建议内容）改进产品；§4(b) EAP 版本需同意增强诊断/遥测，不同意须立即停用；用户须监督 Agentic Behavior 并自担后果。",
+    "Product Data Collection Notice v1.5 仍载“详细代码相关数据可用于训练 AI 模型”（商业用户须事先明确同意，保留 1 年），与 v3.1 需并行核对是否同一数据流，故暂维持黄色。"
   ],
   "recommendations": [
     "使用前核对官方最新条款；涉及敏感数据/代码时优先选用明确不训练或可退出训练的档位。",
-    "关注条款日期与退出机制：本条目 last_verified=2027-01-02，后续由监控脚本跟踪变更。"
+    "关注条款日期与退出机制：本条目 last_verified=2027-01-02；policy_url 已切换至 v3.1，下轮监控触发的 changed 需按官方原文核实后 --resolve。"
   ],
-  "tob_note": "未设独立 ToB 块：个人/组织均适用 JetBrains AI 条款，企业另行签署 DPA/协议。",
+  "tob_note": "未设独立 ToB 块：个人/组织均适用 JetBrains Air Platform ToS v3.1，企业另行签署 DPA/协议；AI Credits Terms v1.0 已于 2026-12-15 被 v3.1 取代。",
   "sources": [
     {
       "id": "data_notice",

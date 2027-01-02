@@ -1,0 +1,68 @@
+{
+  "id": "minimax-code",
+  "name": "MiniMax Code 企业版",
+  "company": "上海稀宇科技有限公司（MiniMax）",
+  "region": "中国",
+  "icon": "💻",
+  "description": "MiniMax Code 企业版（Coding & Work 双模式、MCode Team、Agent 沙盒与浏览器代理）：独立企业版隐私政策与用户协议；去标识化输入/输出/行为信息可能用于模型训练，可联系撤回；禁止用输出蒸馏/训练竞品模型、禁止倒卖 API Key；对外托管空间须自行履行 AI 标识与备案义务。",
+  "product_url": "https://code.minimax.cn/enterprise_home/",
+  "policy_url": "https://code.minimax.cn/enterprise_home/doc/zh/enterprise-privacy-policy.html",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "tob": {
+      "label": "企业客户/团队（企业版隐私政策 + 用户协议）",
+      "used_for_training": true,
+      "training_status": "inferred",
+      "training_note": "隐私政策 1.7.2：经安全加密技术处理、去标识化且无法重新识别特定个人的前提下，可能将输入内容、输出内容、行为信息用于模型训练；1.7.4 可通过第七条联系方式撤回授权。1.12 区分客户数据与账号个人信息，企业负责客户数据来源与终端用户同意。",
+      "default_state": "默认可能用于训练（限加密、去标识化且无法重识别的输入/输出/行为信息；可联系撤回）",
+      "opt_out": "需邮件联系撤回",
+      "opt_out_method": "按隐私政策第七条联系方式（contact@minimax.io / PIPO@minimax.cn）撤回授权；撤回前已进行的处理不受影响",
+      "deidentified": true,
+      "data_retention": "仅在为提供服务之目的所必需的期间内保留；注销账号或主动删除且保存期限届满、无需法定留存时删除、销毁或匿名化；备份因安全与技术原因可能无法立即清除，删除后隔离至可清除或匿名化；未给出统一具体天数。境内运营个人信息存储于中国境内。",
+      "copyright": "在用户与公司之间，用户拥有对任务数据的所有权利和权益（用户协议 4.7(2)）",
+      "other_uses": "提供 AI 对话与 Agent 服务、模型训练与优化、内容审核、安全风控；客户对外托管空间由客户独立运营并承担 AI 标识与备案义务",
+      "risk_level": "red",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": true
+      },
+      "key_clauses": [
+        "1.7.2 在经安全加密技术处理、去标识化且无法重新识别特定个人的前提下，我们可能会将输入内容、输出内容、行为信息进行分析和用于模型训练，以不断调整优化模型效果和产品体验。（MiniMax Code 企业版隐私政策，2026-12-20 生效）",
+        "1.7.4 如您不同意前述授权使用，您可以通过第七条约定的联系方式向我们撤回授权。（MiniMax Code 企业版隐私政策，2026-12-20 生效）",
+        "4.7（2）Agent 对任务数据的处理：我们将为向您提供服务之目的处理任务数据。在您与我们之间，您拥有对任务数据的所有权利和权益。（MiniMax Code 企业版用户协议，2027-01-05 生效）",
+        "6.5 利用本服务及其输出内容，通过模型蒸馏、合成数据训练等方式开发、训练、微调与 MiniMax 构成竞争关系的基础大模型或同类人工智能基础服务；使用 MiniMax Code 企业版开发基础模型或实施其他与我方存在竞争的行为。（MiniMax Code 企业版用户协议，2027-01-05 生效）"
+      ],
+      "policy_link": "https://code.minimax.cn/enterprise_home/doc/zh/enterprise-privacy-policy.html",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "toc_note": "面向企业、事业单位、社会团体及其他组织及其授权成员的产品，未设独立个人消费者条款；团队成员个人信息按企业版隐私政策处理。",
+  "timeline": [
+    {
+      "date": "2027-01-05",
+      "event": "《MiniMax Code 企业版用户协议》生效（2026-12-29 更新）：6.5 禁止竞品模型蒸馏/训练、爬虫与倒卖 API Key；4.5 客户对外托管空间须自行履行深度合成/生成式 AI 显著标识与算法或大模型备案义务"
+    },
+    {
+      "date": "2026-12-20",
+      "event": "《MiniMax Code 企业版隐私政策》生效（2026-12-13 更新）：1.7.2 去标识化输入/输出/行为信息可能用于模型训练，1.7.4 可联系撤回授权；1.3.4 浏览器代理在登录/消费决策/支付前主动停止由用户接管"
+    }
+  ],
+  "analysis_summary": "MiniMax Code 企业版（独立运营主体上海稀宇科技有限公司）：两份专属协议；去标识化输入/输出/行为信息可能用于模型训练并可联系撤回，客户数据由企业负责合法性；禁竞品蒸馏/爬虫/倒卖 Key，对外托管空间须自行 AI 标识备案。",
+  "key_findings": [
+    "按独立产品 + 独立协议单列，与 `minimax`（海螺 AI / 开放平台，上海稀宇极智科技）并列展示、分别监控。",
+    "1.7.2 训练用途限于加密去标识化且无法重识别的输入/输出/行为信息，1.7.4 支持联系撤回授权。",
+    "4.5 客户对外托管或发布的应用/空间为独立运营者与责任主体，须自行履行 AI 显著标识与合规备案义务；6.5 禁止以输出蒸馏/合成数据训练竞品基础模型。"
+  ],
+  "recommendations": [
+    "企业部署前核对两份专属协议及 DPA（4.7），明确任务数据与账号个人信息的边界。",
+    "涉及敏感代码时审慎使用浏览器代理与本地文件夹授权，并按 1.7.4 预留训练撤回路径；对外发布空间须自查标识与备案合规。"
+  ],
+  "sources": [
+    {
+      "id": "enterprise_terms",
+      "role": "policy",
+      "url": "https://code.minimax.cn/enterprise_home/doc/zh/enterprise-terms-of-service.html",
+      "monitored": true
+    }
+  ]
+}

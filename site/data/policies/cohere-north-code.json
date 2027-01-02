@@ -1,0 +1,62 @@
+{
+  "id": "cohere-north-code",
+  "name": "Cohere North Code",
+  "company": "Cohere Inc.（加拿大）",
+  "region": "全球",
+  "icon": "🧩",
+  "description": "Cohere North Code（2026-12-17 发布的企业级 AI 软件开发平台）：基于 OpenCode/T3 Code 与 cubic 技术，提供模型/工具/命令/MCP 白名单、人工审批、预算上限与审计日志；沿用 Cohere Enterprise Data Commitments（30 天自动删除、可申请 ZDR），专属条款原文待核，monitor=false 占位。",
+  "product_url": "https://cohere.com/",
+  "policy_url": "https://cohere.com/privacy",
+  "last_verified": "2027-01-02",
+  "versions": {
+    "tob": {
+      "label": "企业客户（沿用 Cohere 企业数据承诺，占位）",
+      "used_for_training": true,
+      "training_status": "inferred",
+      "training_note": "沿用 `cohere` 的企业条款与隐私政策口径：企业用户可控制平台如何使用其数据进行训练，并可要求 DPA（Cohere Privacy Policy §2.3）；North Code 企业数据承诺据公开报道为记录 30 天后自动删除、可申请零数据留存（ZDR）。专属一手承诺/合同原文待核，设 monitor=false 占位。",
+      "default_state": "由企业合同/DPA 与训练控制设置决定（沿用 `cohere` 企业档）",
+      "opt_out": "合同约定",
+      "opt_out_method": "企业用户可控制训练并申请 DPA / 零数据留存（ZDR）；具体以 North Code 企业协议为准",
+      "deidentified": true,
+      "data_retention": "企业数据记录 30 天后自动删除，可申请 ZDR（公开报道；沿用 Cohere 企业数据承诺）；本地智能体会话保存在开发者机器",
+      "copyright": "按企业协议与 Cohere 条款（沿用 `cohere`）",
+      "other_uses": "代码生成/修改、PR 审查、漏洞检测、审计与用量治理",
+      "risk_level": "yellow",
+      "criteria": {
+        "retention_clear_30": false,
+        "copyright_user": false
+      },
+      "key_clauses": [
+        "For Enterprise Users: Enterprise Users can control how we train on their data and can request a DPA if personal information will be processed in the course of using Cohere Products.（沿用 Cohere Privacy Policy §2.3，Last Updated 2026-05-01）",
+        "COHERE WILL NOT SHARE A CUSTOM MODEL WITH ANY THIRD PARTY BUT MAY SHARE FINETUNING DATA USED TO FINETUNE OR TRAIN A CUSTOM MODEL WITH THIRD PARTIES.（沿用 Cohere Terms of Use §4.2，Last updated 2022-09-07）"
+      ],
+      "policy_link": "https://cohere.com/privacy",
+      "last_verified": "2027-01-02"
+    }
+  },
+  "toc_note": "面向大型组织的企业级平台，无个人消费者档；占位条目沿用 `cohere` 企业条款。",
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "event": "Cohere North Code 发布（公开报道）：基于 OpenCode / T3 Code 与 cubic 技术，沿用 Enterprise Data Commitments（30 天自动删除、可申请 ZDR）"
+    }
+  ],
+  "analysis_summary": "Cohere North Code 企业编程平台单列占位条目（monitor=false）：沿用 Cohere 企业条款与数据承诺；专属一手协议与 ZDR 适用细则待核。",
+  "key_findings": [
+    "按独立产品口径与 `cohere`（Command / North 平台级条款）并列展示，政策正文仍由 `cohere` 监控覆盖。",
+    "集中控制平面支持模型/工具/命令/MCP 白名单、人工审批、预算上限与审计日志；本地会话存开发者机器，提示词与代码只发往组织批准的模型端点。"
+  ],
+  "recommendations": [
+    "企业签约时索取 North Code 专属 Enterprise Data Commitments 与 DPA 原文，核实 30 天删除与 ZDR 的适用范围。",
+    "注意 `cohere` 的平台级使用条款仍停留在 2022-09-07 版本，企业侧应以单独协议为准。"
+  ],
+  "monitor": false,
+  "sources": [
+    {
+      "id": "launch_report",
+      "role": "news",
+      "url": "https://www.ai-digest-1.com/zh/news/cohere-north-code-enterprise-ai-development-29386",
+      "monitored": false
+    }
+  ]
+}
