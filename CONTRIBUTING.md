@@ -10,7 +10,7 @@ The rest of this guide is in Chinese. The essentials:
 
 1. **One file per product**: `site/data/policies/{id}.json` is the single source of truth (name, company, per-version policy fields, timeline, cited clauses). `site/data/products.json` only lists product IDs in display order.
 2. **Every claim needs evidence**: quote the official policy verbatim in `key_clauses`, and set `last_verified` to the date you checked.
-3. **Before opening a PR**, run (after `./start.sh` or `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt`):
+3. **Before opening a PR**, run (after `./start.sh` or `python3 -m venv .venv && .venv/bin/pip install -r scripts/requirements.txt`):
 
    ```bash
    .venv/bin/python scripts/validate_data.py              # must report 0 errors
@@ -241,9 +241,9 @@ git push origin update/xxx-policy
 ```bash
 # 首次：创建虚拟环境并安装依赖（或直接跑 ./start.sh 自动完成）
 python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
+.venv/bin/pip install -r scripts/requirements.txt
 # 只有需要本地抓取 browser 目标时才安装
-.venv/bin/pip install -r requirements-browser.txt
+.venv/bin/pip install -r scripts/requirements-browser.txt
 .venv/bin/playwright install chromium
 
 # 数据结构校验（0 错误才可提交）

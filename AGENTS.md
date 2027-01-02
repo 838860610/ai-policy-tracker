@@ -9,13 +9,15 @@
 
 ## 1. 环境与常用命令
 
+> 依赖清单放在 `scripts/requirements.txt` 与 `scripts/requirements-browser.txt`，**不要移回仓库根目录**：ESA Pages 的框架检测只看根目录是否有 `requirements.txt`（或 `pyproject.toml` / `Pipfile`），命中即判为 `python / server` 并走 Python/Go builder，导致 `ENTRYPOINT_NOT_FOUND`；`esa.jsonc` 覆盖不了这一步。
+
 **所有 Python 命令必须用项目虚拟环境 `.venv/bin/python`**，不要用系统 `python3`——
 新版 Python 禁止直接 pip 装包到系统环境，且系统环境没有 `requests` / `bs4` / `pypdf`。
 
 ```bash
 ./start.sh                       # 首次运行：建 .venv、装依赖、起本地服务（默认 8080）
-.venv/bin/python -m pip install -r requirements.txt          # 基础依赖
-.venv/bin/pip install -r requirements-browser.txt && .venv/bin/playwright install chromium
+.venv/bin/python -m pip install -r scripts/requirements.txt          # 基础依赖
+.venv/bin/pip install -r scripts/requirements-browser.txt && .venv/bin/playwright install chromium
                                  # 仅在需要抓 browser 目标（反爬 / JS 渲染）时安装
 ```
 

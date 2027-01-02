@@ -44,7 +44,7 @@ cd ai-policy-tracker
 python3 -m http.server 8080 --directory site
 
 # For policy monitoring with browser-rendered pages:
-.venv/bin/pip install -r requirements-browser.txt
+.venv/bin/pip install -r scripts/requirements-browser.txt
 .venv/bin/playwright install chromium
 ```
 

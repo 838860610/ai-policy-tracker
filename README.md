@@ -123,14 +123,14 @@ ai-policy-tracker/
 │   ├── gen_api.py          # 只读数据 API 生成脚本
 │   ├── notify_webhook.py   # 监控变更通知脚本
 │   ├── gen_og_image.py     # 社交分享卡片生成脚本
-│   └── extract_clauses.py  # 条款提取工具
+│   ├── extract_clauses.py  # 条款提取工具
+│   ├── requirements.txt    # Python 基础依赖（放 scripts/ 避免 ESA 误判为 Python 应用）
+│   └── requirements-browser.txt  # 可选浏览器抓取依赖
 ├── skills/                 # 本地政策变更核实 skill
 ├── tests/                  # 回归测试（unittest，无第三方依赖）
 ├── .github/
 │   ├── workflows/          # CI/CD 工作流
 │   └── ISSUE_TEMPLATE/     # Issue 模板
-├── requirements.txt
-├── requirements-browser.txt
 ├── start.sh                # 一键启动（venv + 依赖 + 本地服务）
 ├── README.md
 ├── CONTRIBUTING.md         # 贡献指南
@@ -253,10 +253,10 @@ ai-policy-tracker/
 
 # 方式二：手动创建虚拟环境
 python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
+.venv/bin/pip install -r scripts/requirements.txt
 
 # 需要抓取 Cloudflare/反爬页面时安装浏览器依赖
-.venv/bin/pip install -r requirements-browser.txt
+.venv/bin/pip install -r scripts/requirements-browser.txt
 .venv/bin/playwright install chromium
 
 # 运行监控脚本（每周一由 CI 自动跑；也可本地手动）

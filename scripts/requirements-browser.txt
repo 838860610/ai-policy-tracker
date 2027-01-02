@@ -1,6 +1,6 @@
 # 可选依赖：仅当产品 fetch_method=browser（如 ChatGPT / OpenAI 政策页被 Cloudflare 拦截）时需要。
 # 安装：
-#   pip install -r requirements-browser.txt
+#   pip install -r scripts/requirements-browser.txt
 #   playwright install chromium        # 下载无头浏览器二进制（约 150MB）
 # 注意：官方下载 CDN（cdn.playwright.dev）在部分区域会被墙（307 跳转到不可达主机）。
 #       若安装失败，改用国内镜像：

@@ -144,10 +144,10 @@ SPA 页面正文异步渲染，单次抓取可能只出一半正文或只剩页�
 
 # 方式二：手动创建
 python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt   # requests + beautifulsoup4 + pypdf + markdown
+.venv/bin/pip install -r scripts/requirements.txt   # requests + beautifulsoup4 + pypdf + markdown
 
 # 需要抓取浏览器渲染/反爬页面时
-.venv/bin/pip install -r requirements-browser.txt
+.venv/bin/pip install -r scripts/requirements-browser.txt
 .venv/bin/playwright install chromium
 ```
 

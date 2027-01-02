@@ -24,11 +24,11 @@ AI 政策更新监控脚本
   ./start.sh                                    # 自动创建 .venv 并安装依赖
   # 或手动：
   python3 -m venv .venv
-  .venv/bin/pip install -r requirements.txt    # requests + beautifulsoup4 + pypdf
+  .venv/bin/pip install -r scripts/requirements.txt    # requests + beautifulsoup4 + pypdf
 
   无头浏览器抓取（可选，仅 fetch_method=browser 的产品需要，如 ChatGPT/OpenAI
   政策页被 Cloudflare 拦截）：
-    pip install -r requirements-browser.txt && playwright install chromium
+    pip install -r scripts/requirements-browser.txt && playwright install chromium
   CI（monitor.yml）也会安装 playwright 并监控这类产品；本地若未装 playwright，
   可用 --no-browser 跳过它们（避免 chatgpt 被判 failed）。
 

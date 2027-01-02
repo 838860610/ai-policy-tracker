@@ -17,7 +17,7 @@ if [ ! -x .venv/bin/python ]; then
 fi
 
 echo "检查/安装依赖 ..."
-.venv/bin/python -m pip install --quiet -r requirements.txt
+.venv/bin/python -m pip install --quiet -r scripts/requirements.txt
 
 # 服务就绪后自动打开浏览器（macOS: open / Linux: xdg-open），失败不影响服务
 (

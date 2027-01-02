@@ -6,7 +6,7 @@
 统计数字从 site/data/policies/*.json 实时计算（按个人版风险），与 README 汇总表同口径，
 重新生成即可保持同步：.venv/bin/python scripts/gen_og_image.py
 
-依赖 Pillow（维护用一次性依赖，未列入 requirements.txt 以保持运行依赖精简）：
+依赖 Pillow（维护用一次性依赖，未列入 scripts/requirements.txt 以保持运行依赖精简）：
   .venv/bin/pip install pillow
 """
 

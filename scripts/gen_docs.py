@@ -11,7 +11,7 @@
   .venv/bin/python scripts/gen_docs.py           # 重新生成全部文档页
   .venv/bin/python scripts/gen_docs.py --check   # 仅检查是否已最新（CI 用）
 
-依赖：markdown（见 requirements.txt）
+依赖：markdown（见 scripts/requirements.txt）
 """
 
 import html as html_lib
@@ -151,7 +151,7 @@ def render_markdown(text):
     try:
         import markdown
     except ImportError:
-        raise SystemExit("缺少依赖 markdown，请先安装：.venv/bin/pip install -r requirements.txt")
+        raise SystemExit("缺少依赖 markdown，请先安装：.venv/bin/pip install -r scripts/requirements.txt")
     rendered = markdown.markdown(
         text,
         extensions=["tables", "fenced_code", "sane_lists", "nl2br"],
